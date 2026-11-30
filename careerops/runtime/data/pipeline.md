@@ -618,4 +618,27 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/fe-fundinfo/jobs/senior-business-development-manager-dissemination-distribution_paris_fu4cw3qf | FE Fundinfo | Senior Business Development Manager (Dissemination & Distribution) | Paris, France | posted: 2026-11-26
 - [ ] https://www.welcometothejungle.com/en/companies/alma/jobs/account-executive-smb-italy_milan_ALMA_1VpeYV0 | Alma | Inbound Account Executive SMB - Italy | Milan, Italy | posted: 2026-11-27
 
+- [ ] https://www.welcometothejungle.com/en/companies/salesforce-1/jobs/enterprise-account-executive-apromore-regrello_paris_nvknw4tp | Salesforce | Enterprise Account Executive (Apromore & Regrello) | Paris, France | posted: 2026-11-29
+- [ ] https://www.welcometothejungle.com/en/companies/datasite/jobs/account-executive-southern-europe-grata_paris_dewwbu73 | Datasite | Account Executive (Southern Europe, Grata) | Paris, France | posted: 2026-11-29
+- [ ] https://www.welcometothejungle.com/en/companies/mongodb/jobs/senior-enterprise-account-executive_paris_jxtxnlus | MongoDB | Senior Enterprise Account Executive | Paris, France | posted: 2026-11-28
+- [ ] https://www.welcometothejungle.com/en/companies/alma/jobs/senior-account-executive-mid-market-italy_milan | Alma | Senior Account Executive Mid-Market - Italy | Milan, Italy | posted: 2026-11-29
+- [ ] https://www.welcometothejungle.com/en/companies/tandem-health-global-sas/jobs/senior-account-executive-hospitals_paris | Tandem Health | Senior Account Executive - Hospitals | Paris, France | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/torq/jobs/regional-sales-manager-france_paris_kdjyziut | Torq | Regional Sales Manager (France) | Paris, France, Remote | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/doctrine/jobs/key-account-manager_paris_DOCTR_48DYdGr | Doctrine | Key Account Manager | Paris, France | posted: 2026-11-29
+- [ ] https://www.welcometothejungle.com/en/companies/gojob/jobs/key-account-manager-industrie-h-f-cdi-normandie-76-27_evreux | Gojob | Key Account Manager Industrie H/F - (CDI) - Normandie (76/27) | Évreux, France | posted: 2026-11-27
+- [ ] https://www.welcometothejungle.com/en/companies/gojob/jobs/key-account-manager-industrie-h-f-hauts-de-france-59-62_arras | Gojob | Key Account Manager Industrie H/F - Hauts-de-France (59/62) | Arras, France | posted: 2026-11-27
+- [ ] https://www.welcometothejungle.com/en/companies/up-coop/jobs/key-account-manager-gennevilliers-h-f_gennevilliers | Upcoop | Key account manager Gennevilliers H/F | Gennevilliers, France | posted: 2026-11-27
+- [ ] https://www.welcometothejungle.com/en/companies/vectra-ai/jobs/technical-account-manager_paris_jfoxeofc | Vectra AI | Technical Account Manager | Paris, France, Remote | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/wpp-media/jobs/account-director-seo-f-h-cdi_paris | WPP Media | Account Director SEO - F/H - CDI | Paris, France | posted: 2026-11-29
+- [ ] https://www.welcometothejungle.com/en/companies/wpp-media/jobs/influence-account-director-h-f-cdi_paris | WPP Media | Influence Account Director H/F - CDI | Paris, France | posted: 2026-11-28
+- [ ] https://www.welcometothejungle.com/en/companies/semperis/jobs/large-enterprise-sales-director-france_paris_3ddinrhl | Semperis | Large Enterprise Sales Director (France) | Paris, France, Remote | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/cynet-security/jobs/strategic-account-executive-dach_hem_5vezqttg | Cynet Security | Strategic Account Executive (DACH) | Hem, France, Remote | 75000 EUR | posted: 2026-11-28
+- [ ] https://www.welcometothejungle.com/en/companies/nabla/jobs/customer-success-specialist-france_paris | Nabla | Customer Success Specialist - France | Paris, France | posted: 2026-11-28
+- [ ] https://www.welcometothejungle.com/en/companies/foodflow-1/jobs/offre-customer-success-manager-foodtech_paris | FoodFlow | Customer Success Manager - Paris & IDF | Paris, France | 30000-55000 EUR | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/klaro/jobs/customer-success-manager-senior-csm_paris_KLARO_e8AJRgY | Klaro | Customer Success Manager Senior (CSM) | Paris, France | 40000-60000 EUR | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/malou/jobs/sales-account-executive-u-s-expansion-based-in-new-york-city_paris | Malou | Sales Account Executive – U.S. Expansion (based in New York City) | Paris, France | 120000-150000 USD | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/vizzia/jobs/regional-sales-manager_paris | Vizzia | Regional Sales Director / Responsable Commercial·e Régional·e - SaaS | Paris, France | posted: 2026-11-19
+- [ ] https://www.welcometothejungle.com/en/companies/alma/jobs/account-executive-mid-market-italy_milan_ALMA_8Oq11d7 | Alma | Account Executive Mid-Market - Italy | Milan, Italy | posted: 2026-11-29
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/senior-account-executive-payments_paris | Lightspeed | Senior Account Executive, Payments | Paris, France | posted: 2026-11-28
+
 ## Processed

@@ -641,4 +641,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/alma/jobs/account-executive-mid-market-italy_milan_ALMA_8Oq11d7 | Alma | Account Executive Mid-Market - Italy | Milan, Italy | posted: 2026-11-29
 - [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/senior-account-executive-payments_paris | Lightspeed | Senior Account Executive, Payments | Paris, France | posted: 2026-11-28
 
+- [ ] https://www.welcometothejungle.com/en/companies/easypicky/jobs/customer-success-manager_montpellier_EASYP_ko5kgXo | Easypicky | Customer Success Manager 🇬🇧 | Montpellier, France | 40000-55000 EUR | posted: 2026-12-01
+- [ ] https://www.welcometothejungle.com/en/companies/salesforce-1/jobs/account-executive-general-business-east-of-france_paris_xvubqlqd | Salesforce | Account Executive (General Business, East of France) | Paris, France, Remote | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/dartagnan/jobs/senior-account-executive-m-f-d_JG_g2xkzZ7 | JustRelate Group | Senior Account Executive (m/f/d) | Paris, France | posted: 2026-12-01
+- [ ] https://www.welcometothejungle.com/en/companies/planet-1/jobs/corporate-sales-director_paris_6qprto6z | Planet | Corporate Sales Director | Paris, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/mobipolis/jobs/responsable-grands-comptes-f-h_meudon_MOBIP_Nl7aKp7 | Mobipolis | Responsable grands comptes (F/H) | Meudon, France | 45000-59000 EUR | posted: 2026-12-01
+- [ ] https://www.welcometothejungle.com/en/companies/licorne-society/jobs/account-executive-europe-vente-terrain-h-f_paris | Licorne Society | Account Executive Europe – Vente terrain (H/F) | Paris, France | posted: 2026-12-01
+- [ ] https://www.welcometothejungle.com/en/companies/fever/jobs/account-executive_paris_ic5espzh | Fever | Account Executive | Paris, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/siemens-france/jobs/technical-account-manager-f-h_courbevoie | SIEMENS FRANCE | Technical Account Manager f/h | Courbevoie, France | posted: 2026-12-01
+- [ ] https://www.welcometothejungle.com/en/companies/mucho/jobs/03308fc4-4312-469d-8ce1-1d3a3355c753 | Mūcho | Account Executive | Paris, France | 58000-61000 EUR | posted: 2026-12-01
+
 ## Processed

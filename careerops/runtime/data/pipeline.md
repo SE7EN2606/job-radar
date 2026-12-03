@@ -651,4 +651,26 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/siemens-france/jobs/technical-account-manager-f-h_courbevoie | SIEMENS FRANCE | Technical Account Manager f/h | Courbevoie, France | posted: 2026-12-01
 - [ ] https://www.welcometothejungle.com/en/companies/mucho/jobs/03308fc4-4312-469d-8ce1-1d3a3355c753 | Mūcho | Account Executive | Paris, France | 58000-61000 EUR | posted: 2026-12-01
 
+- [ ] https://www.welcometothejungle.com/en/companies/joko/jobs/account-executive-enterprise-card-linked-intermediate-level_paris | Joko | Account Executive, Enterprise (Card-Linked, intermediate level) | Paris, France | 78300-94800 EUR | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/mytraffic/jobs/senior-ai-account-executive-france-m-f_paris | MYTRAFFIC | Enterprise AI Account Executive – France (M/F) | Paris, France | 180000-190000 EUR | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/h-company/jobs/account-executive-enterprise_paris | H Company | Account Executive - Enterprise | Paris, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/mendo-1/jobs/founding-account-executive-iberian-marlet_paris | Mendo | Founding Account Executive · Iberian Market | Paris, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/mendo-1/jobs/founding-account-executive-uk-market_paris | Mendo | Founding Account Executive · UK Market | Paris, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/wiz/jobs/technical-account-manager_paris_uanub64w | Wiz | Technical Account Manager | Paris, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/trainline-1/jobs/technical-account-manager_paris_hi2p7uae | Trainline | Technical Account Manager | Paris, France | 60000-63000 GBP | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/gojob/jobs/key-account-manager-en-logistique-h-f-cdi-flins-78_flins-sur-seine | Gojob | Key Account Manager en Logistique H/F - (CDI) - Flins (78) | Flins-sur-Seine, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/volkswagen-financial-services/jobs/key-account-manager-h-f-est_roissy-en-france | Volkswagen Financial Services | Key Account Manager H/F - Est | Roissy-en-France, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/thales/jobs/cloud-customer-success-engineer-f-h_la-ciotat_THALE_rwlQARO | Thales | Cloud Customer Success Engineer (F/H) | La Ciotat, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/toutapprendre/jobs/customer-success-manager_boulogne-billancourt | Mozaik | Customer Success Manager | Boulogne-Billancourt, France | 28000-33000 EUR | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/c-evidentia/jobs/customer-success_levallois-perret | C'Evidentia | 🚀 Chargé(e) Expérience Client – Customer Success (H/F) | Levallois-Perret, France | 34000-38000 EUR | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/furious-squad/jobs/directeur-projet-prod-agence-conseil-customer-success-manager_FS_rjm1WDZ | Furious Squad | Directeur Projet / Prod (Agence & Conseil) – Customer Success Manager | Paris, France, Remote | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/dawex/jobs/senior-customer-success-manager_lyon_z3hshmsq | Dawex | Senior Customer Success Manager | Lyon, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/jobglober/jobs/account-executive-b2b-grands-comptes-h-f_paris | JOBGLOBER | Account Executive B2B – Grands Comptes (H/F) | Paris, France | 90000-105000 EUR | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/query-juriste/jobs/account-executive-manager-smb-french-market-paris_paris | Lexroom | Account Executive Manager / SMB / French Market (Paris) | Paris, France | 110000-130000 EUR | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/empowill/jobs/account-executive-senior-logiciel-rh-paris_paris | Empowill | Account Executive Senior - Logiciel RH - Paris | Paris, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/ringover-group/jobs/account-executive-smb_montrouge_RG_Lldz98A | RINGOVER GROUP | Account Executive SMB | Montrouge, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/mytraffic/jobs/ai-senior-account-executive-italy-m-f_paris | MYTRAFFIC | Senior Account Executive AI - Italy (M/F) | Paris, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/each-one/jobs/account-executive-h-f-x-cdi_paris | each One | Account Executive H/F/X - CDI | Paris, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/anaplan/jobs/account-executive-new-business_paris_iotrcqqx | Anaplan | Account Executive (New Business) | Paris, France | posted: 2026-12-03
+
 ## Processed

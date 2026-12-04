@@ -673,4 +673,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/each-one/jobs/account-executive-h-f-x-cdi_paris | each One | Account Executive H/F/X - CDI | Paris, France | posted: 2026-12-02
 - [ ] https://www.welcometothejungle.com/en/companies/anaplan/jobs/account-executive-new-business_paris_iotrcqqx | Anaplan | Account Executive (New Business) | Paris, France | posted: 2026-12-03
 
+- [ ] https://www.welcometothejungle.com/en/companies/witco/jobs/account-executive-enterprise-et-secteur-public-fr-en_paris | Witco | Account Executive Enterprise et Secteur Public (FR/EN) | Paris, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/axa-climate/jobs/account-executive-mid-market-enterprise_paris | AXA Climate | Account Executive – Mid-Market & Enterprise | Paris, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/lacoste/jobs/key-account-manager-travel-retail-emea-h-f_paris | Lacoste | KEY ACCOUNT MANAGER TRAVEL RETAIL EMEA H/F | Paris, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/hunteed/jobs/senior-key-account-manager-motorsport_roche_fobeuff6 | Hunteed | Senior Key Account Manager – Motorsport | Roche, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/mooncard/jobs/customer-success-manager-marches-publics-h-f-cdi_paris_MOONC_KR0Dm9R | Mooncard | Customer Success Manager Marchés Publics (H/F - CDI) | Paris, France | 50000 EUR | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/septeo/jobs/customer-success-manager-logiciel-notaire-h-f_montpellier | Septeo | Customer Success Manager - Logiciel Notaire H/F | Montpellier, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/localranker/jobs/customer-success-manager-grands-comptes-account-manager-saas-b2b | Localranker | Customer Success Manager Grands Comptes – Account Manager (SaaS B2B) | Vannes, France, Remote | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/scoreplay-inc/jobs/senior-customer-success-manager-dach_paris | ScorePlay | Senior Customer Success Manager, DACH | Paris, France, Remote | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/quantilia/jobs/expert-esg_nice | Quantilia | Middle Office & Customer Success H/F | Nice, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/orano/jobs/responsable-grands-comptes-ingenierie-et-projets-nucleaires-f-h_pierrelatte | Orano | Responsable Grands Comptes - Ingénierie et Projets Nucléaires F/H | Pierrelatte, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/mayday/jobs/senior-account-executive-usu-solutions-french-market_paris | Mayday (Part of USU) | Senior Account Executive · USU Solutions · French Market | Paris, France | 120000-150000 EUR | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/366/jobs/directrice-directeur-de-clientele_boulogne-billancourt | 366 | Directrice/Directeur de clientèle | Boulogne-Billancourt, France | posted: 2026-12-01
+- [ ] https://www.welcometothejungle.com/en/companies/elax-energie/jobs/account-executive-responsable-commercial-bailleurs-sociaux-h-f_paris | Elax Energie | Account Executive Entreprise (Secteur public & énergie) H/F | Paris, France | 50000-70000 EUR | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/partoo/jobs/account-executive-expansion-dach-cdi-full-remote-or-paris-or-lisbon-m-f-d_paris | Partoo | Account Executive Expansion DACH - CDI - Full Remote or Paris or Lisbon - M/F/D | Paris, France | 87700-120500 EUR | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/kenko/jobs/account-executive-sante-prevoyance_paris | Kenko | Account Executive mid-market (Santé & prévoyance) | Paris, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/ringover-group/jobs/account-executive-saas-mexico-full-remote_bogota | RINGOVER GROUP | Account Executive SaaS– México (full remote) | Bogota, D.C., Colombia | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/hexa/jobs/account-executive-plato-backed-by-hexa-default_paris | Hexa | Account Executive @Plato (backed by Hexa) | Paris, France | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/mytraffic/jobs/ai-senior-account-executive-us-retail-market-m-f_paris | MYTRAFFIC | Senior AI Account Executive – US Retail Market (M/F) | Paris, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/ideel-garden/jobs/account-executive_paris | Ideel Garden | Account Executive | Paris, France | posted: 2026-12-03
+
 ## Processed

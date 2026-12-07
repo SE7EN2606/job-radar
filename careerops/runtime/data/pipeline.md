@@ -693,4 +693,26 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/mytraffic/jobs/ai-senior-account-executive-us-retail-market-m-f_paris | MYTRAFFIC | Senior AI Account Executive – US Retail Market (M/F) | Paris, France | posted: 2026-12-04
 - [ ] https://www.welcometothejungle.com/en/companies/ideel-garden/jobs/account-executive_paris | Ideel Garden | Account Executive | Paris, France | posted: 2026-12-03
 
+- [ ] https://www.welcometothejungle.com/en/companies/gitguardian/jobs/enterprise-account-executive-switzerland-english-german-speaker_paris_GITGU_LOZ70gQ | GitGuardian | Enterprise Account Executive, Switzerland (English & German Speaker) | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/gitguardian/jobs/enterprise-account-executive-france-paris_paris | GitGuardian | Enterprise Account Executive, France (Paris) | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/gitguardian/jobs/enterprise-account-executive-dach-german-english-speaker_paris | GitGuardian | Enterprise Account Executive, DACH (German & English speaker) | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/rca/jobs/key-account-manager-xp-saas-comptable-h-f_paris | RCA | Key Account Manager – xp SAAS Comptable H/F | Paris, France | posted: 2026-12-05
+- [ ] https://www.welcometothejungle.com/en/companies/global-e/jobs/enterprise-customer-success-manager_paris_s3glxjdd | Global-e | Enterprise Customer Success Manager | Paris, France | posted: 2026-12-05
+- [ ] https://www.welcometothejungle.com/en/companies/hublo/jobs/account-executive-public-healthcare-m-f-d_paris | Hublo | Account Executive - Public healthcare (m/f/d) | Paris, France | 65000-80000 EUR | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/hublo/jobs/team-lead-customer-success-hublo-planning-f-h-n_paris | Hublo | Team Lead Customer Success - Hublo Planning (f/h/n) | Paris, France | 60000-70000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/episto/jobs/customer-success-manager-charge-d-etudes-cdi_paris | Episto | Chargé(e) d'études - Customer Success Manager (CDI) | Paris, France | posted: 2026-12-06
+- [ ] https://www.welcometothejungle.com/en/companies/pappers/jobs/customer-success-manager_paris | Pappers | Customer Success Manager | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/pappers/jobs/business-developer_paris_PAPPE_GWaZlR5 | Pappers | Customer Success Manager H/F | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/dastra-1/jobs/customer-success-manager_paris | Dastra | Customer Success Manager | Paris, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/flatpay/jobs/conseiller-e-client-h-f_saint-ouen-sur-seine | Flatpay | Customer Success Agent (H/F) | Saint-Ouen-sur-Seine, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/yeswehack/jobs/customer-success-manager-paris-ou-rennes_YESWE_8Dw57Nx | YESWEHACK | Customer Success Manager (Paris ou Rennes) | Cesson-Sévigné, France | posted: 2026-12-04
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/field-account-executive_montpellier_LIGHT_qmaqweV | Lightspeed | Field Account Executive | Montpellier, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/naboo/jobs/account-executive_paris_NABOO_Z97gJXy | Naboo | Account Executive - UK | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/client-director-cee_paris | muchbetter.ai | Account Executive - CEE Market | Paris, France | 60000-100000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/client-director-nordics_paris | muchbetter.ai | Account Executive - Nordics Market | Paris, France | 60000-100000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/client-director-uk_paris | muchbetter.ai | Account Executive - UK Market | Paris, France | 60000-100000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/client-director-southern-europe_paris | muchbetter.ai | Account Executive - Southern Europe Market | Paris, France | 60000-100000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/quadient/jobs/account-executive-order-to-cash-h-f_paris | Quadient | Account Executive Order to Cash H/F | Paris, France | posted: 2026-12-05
+- [ ] https://www.welcometothejungle.com/en/companies/transperfect/jobs/account-executive_paris_s7ghg4nr | TransPerfect | Account Executive | Paris, France | posted: 2026-12-07
+
 ## Processed

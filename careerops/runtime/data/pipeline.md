@@ -715,4 +715,29 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/quadient/jobs/account-executive-order-to-cash-h-f_paris | Quadient | Account Executive Order to Cash H/F | Paris, France | posted: 2026-12-05
 - [ ] https://www.welcometothejungle.com/en/companies/transperfect/jobs/account-executive_paris_s7ghg4nr | TransPerfect | Account Executive | Paris, France | posted: 2026-12-07
 
+- [ ] https://www.welcometothejungle.com/en/companies/malt/jobs/key-account-manager-paris_paris_MALT_Ambprqw | Malt | Key Account Manager | Paris, France | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/patrowl/jobs/customer-success-manager-csm_paris_PATRO_y1bekRQ | Patrowl | Customer Success Manager (CSM) | Paris, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/malt/jobs/key-account-manager-public-sector_paris | Malt | Key Account Manager - Public Sector | Paris, France | 75000 | posted: 2026-11-13
+- [ ] https://www.welcometothejungle.com/en/companies/pluxee-france/jobs/cdi-key-account-manager-h-f_paris | Pluxee France | CDI - Key Account Manager (KAM) H/F - Grands Comptes | Paris, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/safran/jobs/sales-director-europe-f-h_uzel | Safran | Sales Director - Europe F/H | Uzel, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/alma/jobs/enterprise-account-executive-italy_milan_xsp6j3qy | Alma | Enterprise Account Executive - Italy | Milan, Italy | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/direction-du-numerique-des-ministeres-sociaux/jobs/responsable-de-portefeuille-numerique-solidarites-customer-success-manager-f-h_montrouge | Direction du numérique des ministères sociaux | Responsable de portefeuille numérique Solidarités / Customer success manager F/H | Montrouge, France | 55000-70000 EUR | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/bluelink/jobs/airline-customer-success-advisor-with-spanish_prague | BlueLink | Airline Customer Success Advisor with Spanish | Prague, Czech Republic | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/bluelink/jobs/airline-customer-success-advisor-with-german_prague | BlueLink | Airline Customer Success Advisor with German | Prague, Czech Republic | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/bluelink/jobs/airline-customer-success-advisor-with-portuguese_prague | BlueLink | Airline Customer Success Advisor with Portuguese | Prague, Czech Republic | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/dealt/jobs/customer-success-manager-btob_levallois-perret | Dealt | Customer Success Manager BtoB | Levallois-Perret, France | 55000-65000 EUR | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/memority/jobs/customer-success-manager_puteaux_MEMOR_5ONWL22 | Memority | Customer Success Manager | Puteaux, France | 60000-75000 EUR | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/licorne-society/jobs/head-of-customer-success-saas-b2b_paris | Licorne Society | Head of Customer Success - SaaS B2B IA | Paris, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/malt/jobs/customer-success-public-sector_paris | Malt | Customer Success Public Sector | Paris, France | posted: 2026-11-28
+- [ ] https://www.welcometothejungle.com/en/companies/staffme/jobs/account-executive-grands-comptes-senior-h-f | Staffme | Account Executive - CDI (H/F) | Paris, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/pattern/jobs/sales-account-executive_bordeaux_PATTE_xo08yb5 | PATTERN | Sales Account Executive | Bordeaux, France | 27000-30000 EUR | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/murfy/jobs/sales-account-executive-photovoltaique-f-h_paris_MURFY_6r1b4e7 | Murfy | Sales / Account Executive Photovoltaïque F/H | Paris, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/leeto/jobs/account-executive-h-f_paris_LEETO_Y5Y1yqe | Leeto | Account Executive (H/F) | Paris, France | 35000-50000 EUR | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/iguan/jobs/fe0b682f-1635-463a-b9bb-033075b70464 | Able | Senior Account Executive, Private Equity SaaS(H/F) | Paris, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/query-juriste/jobs/account-executive-smb-french-market-paris_paris | Lexroom | Account Executive / SMB / French Market (Paris) | Paris, France | 55000 EUR | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/client-director-dach_paris | muchbetter.ai | Account Executive - DACH Market | Paris, France | 60000-100000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/dedalus/jobs/global-business-development-manager_antony | Dedalus | Global Business Development Manager | Antony, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/pluxee-france/jobs/cdi-account-executive-h-f-nantes_nantes | Pluxee France | CDI - Account Executive H/F - Bordeaux | Bordeaux, France | posted: 2026-12-08
+- [ ] https://www.welcometothejungle.com/en/companies/malt/jobs/account-manager-junior_paris | Malt | Account Executive Mid Market | Paris, France | posted: 2026-12-01
+
 ## Processed

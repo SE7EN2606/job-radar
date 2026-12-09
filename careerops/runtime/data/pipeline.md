@@ -740,4 +740,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/pluxee-france/jobs/cdi-account-executive-h-f-nantes_nantes | Pluxee France | CDI - Account Executive H/F - Bordeaux | Bordeaux, France | posted: 2026-12-08
 - [ ] https://www.welcometothejungle.com/en/companies/malt/jobs/account-manager-junior_paris | Malt | Account Executive Mid Market | Paris, France | posted: 2026-12-01
 
+- [ ] https://www.welcometothejungle.com/en/companies/wpp-media/jobs/account-director-media-f-h-cdi_paris | WPP Media | Account Director Media F/H (CDI) | Paris, France | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/hublo/jobs/account-executive-enterprise-x-f-m_paris_HUBLO_ZalZKDJ | Hublo | Account Executive Enterprise (x/f/m) | Paris, France | 65000-100000 EUR | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/kong/jobs/enterprise-account-executive-france_paris_q7y5twbq | Kong | Enterprise Account Executive (France) | Paris, France | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/lectra/jobs/account-executive-saas-plm-trilingual-french-spanish-english_cestas | Lectra | Account Executive SaaS (PLM - Trilingual French, Spanish, English) | Cestas, France | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/pluxee-france/jobs/cdi-account-executive-ae-h-f-avantages-salaries-incentives-paris_paris | Pluxee France | CDI - Account Executive (AE) H/F - Avantages Salariés (Incentives) - Paris | Paris, France | posted: 2026-12-08
+
 ## Processed

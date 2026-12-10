@@ -746,4 +746,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/lectra/jobs/account-executive-saas-plm-trilingual-french-spanish-english_cestas | Lectra | Account Executive SaaS (PLM - Trilingual French, Spanish, English) | Cestas, France | posted: 2026-12-09
 - [ ] https://www.welcometothejungle.com/en/companies/pluxee-france/jobs/cdi-account-executive-ae-h-f-avantages-salaries-incentives-paris_paris | Pluxee France | CDI - Account Executive (AE) H/F - Avantages Salariés (Incentives) - Paris | Paris, France | posted: 2026-12-08
 
+- [ ] https://www.welcometothejungle.com/en/companies/kraaft/jobs/key-account-manager-kam-grands-comptes-btp_paris | Kraaft | Key Account Manager (KAM) – Grands comptes BTP | Paris, France | 55000-65000 EUR | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/insider/jobs/customer-success-manager-martech-saas_paris_vqempdud | Insider | Customer Success Manager (Martech SaaS) | Paris, France | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/zuora/jobs/enterprise-account-executive_paris_62b4ymyj | Zuora | Enterprise Account Executive | Paris, France | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/kaisa/jobs/senior-account-executive_paris_wrptoytl | Kaisa | Senior Account Executive | Paris, France | 65000-80000 EUR | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/la-fabrique-by-ca/jobs/kls-customer-success-manager_paris | La Fabrique by CA | KLS - Customer Success Manager | Paris, France | 540000 EUR | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/361/jobs/customer-success-manager_lyon | Groupe 361 | Customer Success Manager H/F | Lyon, France | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/kraaft/jobs/customer-success-manager-low-touch_paris | Kraaft | 💙 Customer Success Manager - Low Touch 💛 | Paris, France | 35000-40000 EUR | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/yokitup/jobs/customer-success-manager_paris | Yokitup | Customer Success Manager Français / Anglais | Paris, France | 35000-38000 EUR | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/sysco-france/jobs/responsable-grands-comptes-partenariats-h-f_le-kremlin-bicetre | Sysco France | Responsable Grands Comptes & Partenariats H/F | Le Kremlin-Bicêtre, France | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/jint/jobs/sales-account-executive-sae_paris | Jint | Sales Account Executive - SaaS B2B / Ai (SAE) | Paris, France | 60000-90000 EUR | posted: 2026-12-10
+
 ## Processed

@@ -757,4 +757,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/sysco-france/jobs/responsable-grands-comptes-partenariats-h-f_le-kremlin-bicetre | Sysco France | Responsable Grands Comptes & Partenariats H/F | Le Kremlin-Bicêtre, France | posted: 2026-12-10
 - [ ] https://www.welcometothejungle.com/en/companies/jint/jobs/sales-account-executive-sae_paris | Jint | Sales Account Executive - SaaS B2B / Ai (SAE) | Paris, France | 60000-90000 EUR | posted: 2026-12-10
 
+- [ ] https://www.welcometothejungle.com/en/companies/apiday/jobs/customer-success-manager_paris_APIDA_M4qodkQ | APIDAY | Senior Customer Success Manager | Paris, France | 51000-60000 EUR | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/ebury-1/jobs/key-account-director_porto_oekif46r | Ebury | Key Account Director | Porto, Portugal | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/klaviyo/jobs/large-enterprise-account-executive_paris_nt3clmuf | Klaviyo | Large Enterprise Account Executive | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/klaviyo/jobs/mid-enterprise-account-executive_paris_62ovnwcc | Klaviyo | Mid Enterprise Account Executive | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/monday-com/jobs/enterprise-account-executive_paris_xin3ndmg | monday.com | Enterprise Account Executive | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/sonarsource/jobs/enterprise-account-executive-spanish-and-italian-speaker_london_ysjcthlq | SonarSource | Enterprise Account Executive (Spanish and Italian Speaker) | Geneva, Switzerland | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/nexthink/jobs/enterprise-account-executive-net-new-logos_paris_bppedtob | Nexthink | Enterprise Account Executive (Net new logos) | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/phenix-1/jobs/customer-success-manager-marseille_marseille_PHENI_dJQ4Yba | Phenix | Customer Success Manager - Marseille | Marseille, France | 31-35000 EUR | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/manty/jobs/customer-success-specialist_paris | Manty | Customer Success Manager | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/mediarithmics/jobs/customer-success-manager-cdp_MEDIA_rd4AwrO | mediarithmics | Customer Success Manager CDP | Lille, France | 50000-55000 EUR | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/payflows/jobs/customer-success-manager_paris_PAYFL_70jOZwd | Payflows | Customer Success Manager | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/payflows/jobs/customer-success-specialist_paris | Payflows | Customer Success Specialist | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/cureety-sas/jobs/customer-success-support-region-normandie-h-f_rouen | Cureety | Customer success & support région Normandie- H/F | Rouen, France | 35000-45000 EUR | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/groupe-tf1/jobs/customer-success-quality-manager-h-f_boulogne-billancourt_rdvmmak5 | Groupe TF1 | Customer Success & Quality Manager H/F | Boulogne-Billancourt, France | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/beetween/jobs/customer-success-manager-saas-h-f_rennes | Beetween | Customer Success Manager SaaS (H/F) | Rennes, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/groupe-covea/jobs/global-account-manager-f-h_paris | Groupe Covéa (MAAF, MMA, GMF) | Global Account Manager F/H | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/lemlist/jobs/senior-sales-senior-account-executive-french-speaker_paris_LEMPI_GRr0V5A | lemlist | Senior Sales / Senior Account Executive - French speaker | Paris, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/nopillo/jobs/sales-h-f_paris | Nopillo | Account Executive (H/F) | Paris, France | 42000 EUR | posted: 2026-12-11
+
 ## Processed

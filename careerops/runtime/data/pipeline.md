@@ -776,4 +776,26 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/lemlist/jobs/senior-sales-senior-account-executive-french-speaker_paris_LEMPI_GRr0V5A | lemlist | Senior Sales / Senior Account Executive - French speaker | Paris, France | posted: 2026-12-11
 - [ ] https://www.welcometothejungle.com/en/companies/nopillo/jobs/sales-h-f_paris | Nopillo | Account Executive (H/F) | Paris, France | 42000 EUR | posted: 2026-12-11
 
+- [ ] https://www.welcometothejungle.com/en/companies/sendinblue/jobs/account-executive-enterprise-fr_paris | Brevo | Account Executive Enterprise - French speaker | Paris, France | posted: 2026-12-13
+- [ ] https://www.welcometothejungle.com/en/companies/salesforce-1/jobs/enterprise-account-executive-data-foundation-mulesoft-informatica_paris_wz7wfuzo | Salesforce | Enterprise Account Executive (Data Foundation, MuleSoft + Informatica) | Paris, France, Remote | posted: 2026-12-12
+- [ ] https://www.welcometothejungle.com/en/companies/salesforce-1/jobs/cloud-account-executive_paris_3yyoci2a | Salesforce | Cloud Account Executive | Paris, France | posted: 2026-12-12
+- [ ] https://www.welcometothejungle.com/en/companies/rise-up/jobs/sales-executive-enterprise_paris | Rise Up | Account Executive - Enterprise | Paris, France | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/mongodb/jobs/inside-sales-account-executive_paris_4knvbywb | MongoDB | Inside Sales Account Executive | Paris, France | posted: 2026-12-12
+- [ ] https://www.welcometothejungle.com/en/companies/yeswehack/jobs/account-executive-saas-cybersecurite_puteaux_YESWE_7LbALlg | YESWEHACK | Account Executive (Saas/Cybersécurité) | Puteaux, France | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/salesforce-1/jobs/customer-success-manager_paris_mc7uqsst | Salesforce | Customer Success Manager | Paris, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/atlas-copco/jobs/responsable-grands-comptes-segment-aero-h-f_frepillon_n3qbkj3h | Atlas Copco Group | Responsable Grands Comptes - Segment AERO (H/F) | Frépillon, France | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/accenture-france/jobs/ecosystem-business-development-director-f-h_paris | Accenture France | Ecosystem Business Development Director - F/H | Paris, France | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/bespoke/jobs/directeur-de-clientele-media-performance-senior-f-h-cdi-levallois_levallois-perret | Bespoke | Directeur de Clientèle/Commercial Media (F/H) | Levallois-Perret, France | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/field-account-executive_biarritz | Lightspeed | Field Account Executive | Biarritz, France, Remote | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/field-account-executive_toulouse | Lightspeed | Field Account Executive | Toulouse, France, Remote | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/field-account-executive_nantes | Lightspeed | Field Account Executive | Nantes, France, Remote | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/field-account-executive_strasbourg | Lightspeed | Field Account Executive | Strasbourg, France, Remote | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/field-account-executive_bordeaux | Lightspeed | Field Account Executive | Bordeaux, France, Remote | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/filigran/jobs/senior-account-executive-france-benelux_paris_iej3zctf | Filigran | Senior Account Executive, France & Benelux | Paris, France, Remote | posted: 2026-12-12
+- [ ] https://www.welcometothejungle.com/en/companies/zeplug/jobs/cdi-account-executive-b2c-f-h_annemasse | TOHMO | CDI - Account Executive B2C - F/H | Annemasse, France | posted: 2026-12-13
+- [ ] https://www.welcometothejungle.com/en/companies/septeo/jobs/account-executive-h-f_dardilly | Septeo | Account Executive H/F | Dardilly, France | posted: 2026-12-12
+- [ ] https://www.welcometothejungle.com/en/companies/walkme/jobs/account-executive_paris_6qqlkiyu | WalkMe | Account Executive | Paris, France | posted: 2026-12-12
+- [ ] https://www.welcometothejungle.com/en/companies/superprof/jobs/account-executive-senior-cible-cse-b2b-h-f_paris_SUPER_5yLRz9L | Superprof | ACCOUNT EXECUTIVE SENIOR – CIBLE CSE – B2B (H/F) | Paris, France | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/up-coop/jobs/account-executive-conquete-h-f_gennevilliers | Upcoop | Account Executive Toulouse H/F | Gennevilliers, France | posted: 2026-12-12
+
 ## Processed

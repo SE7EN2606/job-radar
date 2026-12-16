@@ -798,4 +798,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/superprof/jobs/account-executive-senior-cible-cse-b2b-h-f_paris_SUPER_5yLRz9L | Superprof | ACCOUNT EXECUTIVE SENIOR – CIBLE CSE – B2B (H/F) | Paris, France | posted: 2026-12-14
 - [ ] https://www.welcometothejungle.com/en/companies/up-coop/jobs/account-executive-conquete-h-f_gennevilliers | Upcoop | Account Executive Toulouse H/F | Gennevilliers, France | posted: 2026-12-12
 
+- [ ] https://www.welcometothejungle.com/en/companies/monday-com/jobs/enterprise-account-manager_paris_on4yhydt | monday.com | Enterprise Account Manager | Paris, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/innov8-group/jobs/key-account-manager-junior-dji-h-f_courbevoie | Innov8 Group | Key Account Manager H/F | Courbevoie, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/ebury-1/jobs/fx-sales-director_porto_6jwc5jqz | Ebury | FX Sales Director | Porto, Portugal | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/vocca/jobs/account-executive-enterprise-100-170k-ote-uncap-bspce_paris | Vocca | Account Executive - Enterprise - €100–170K OTE (Uncap) + BSPCE | Paris, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/dashdoc/jobs/senior-account-executive_nantes | Dashdoc | Senior Account Executive | Nantes, France | 70000-90000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/dashdoc/jobs/account-executive-nantes_nantes | Dashdoc | Account Executive Nantes | Nantes, France | 40000-60000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/assessfirst/jobs/customer-success-manager_paris_ASSES_OAM9omj | AssessFirst | Customer Success Manager | Paris, France, Remote | 84000 | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/naboo/jobs/customer-success-manager_paris_NABOO_Dj45ZGM | Naboo | Customer Success Manager | Paris, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/diago/jobs/customer-success-manager-csm_paris_DIAGO_Morqgdg | diago | Customer Success Manager (CSM) | Paris, France | 40000-50000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/ecair/jobs/customer-success-manager_paris_ECAIR_AbzdRRw | Ecair | Customer Success Manager | Paris, France | 40000-50000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/aikido/jobs/account-executive_fr_a56xfscs | Aikido | Account Executive | Paris, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/sancare/jobs/2b1c9f0f-9ce7-415e-80f9-4be36383b684 | Sancare | Account Executive | Paris, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/reflect/jobs/business-developper-sales_paris | Reflect | Account Executive - AI startup | Paris, France | 60000-90000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/may-fr/jobs/account-executive_paris | May | Account Executive | Paris, France | 50000-75000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/zenior/jobs/account-executive-hospitals-cdi-paris-idf_paris_ZENIO_q0p3JgN | Zenior | Account Executive Hospitals (CDI), Paris/IDF | Paris, France | posted: 2026-12-14
+
 ## Processed

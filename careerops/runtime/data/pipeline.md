@@ -814,4 +814,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/may-fr/jobs/account-executive_paris | May | Account Executive | Paris, France | 50000-75000 EUR | posted: 2026-12-15
 - [ ] https://www.welcometothejungle.com/en/companies/zenior/jobs/account-executive-hospitals-cdi-paris-idf_paris_ZENIO_q0p3JgN | Zenior | Account Executive Hospitals (CDI), Paris/IDF | Paris, France | posted: 2026-12-14
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8972130002 | GitLab | Strategic Account Executive, France | Remote, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/reelevant/jobs/customer-success-manager-strategique_paris | Reelevant | Customer Success Manager Stratégique | Paris, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/pigment/jobs/customer-success-manager-scaled-team_paris | PIGMENT | Customer Success Manager, Scaled Team | Paris, France | posted: 2026-12-16
+
 ## Processed

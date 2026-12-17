@@ -818,4 +818,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/reelevant/jobs/customer-success-manager-strategique_paris | Reelevant | Customer Success Manager Stratégique | Paris, France | posted: 2026-12-16
 - [ ] https://www.welcometothejungle.com/en/companies/pigment/jobs/customer-success-manager-scaled-team_paris | PIGMENT | Customer Success Manager, Scaled Team | Paris, France | posted: 2026-12-16
 
+- [ ] https://www.welcometothejungle.com/en/companies/ovrsea/jobs/account-executive-milano_milan | OVRSEA | Account Executive - Italy (Milano) | Milan, Italy | 38000 EUR | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/dolead/jobs/account-executive-new-business-france_paris | Dolead | Account Executive – New Business France | Paris, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/train-sweat-eat/jobs/account-executive-b2b_biot | Trainsweateat | Account Executive B2B | Biot, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/diot-siaci/jobs/directeur-de-clientele-hbjo-h-f_paris | Diot Siaci | Directeur de Clientèle HBJO H/F | Paris, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/dashdoc/jobs/account-executive-h-f_paris | Dashdoc | Senior Account Executive (H/F) | Paris, France | 70000-90000 EUR | posted: 2026-12-17
+
 ## Processed

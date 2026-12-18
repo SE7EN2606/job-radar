@@ -824,4 +824,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/diot-siaci/jobs/directeur-de-clientele-hbjo-h-f_paris | Diot Siaci | Directeur de Clientèle HBJO H/F | Paris, France | posted: 2026-12-16
 - [ ] https://www.welcometothejungle.com/en/companies/dashdoc/jobs/account-executive-h-f_paris | Dashdoc | Senior Account Executive (H/F) | Paris, France | 70000-90000 EUR | posted: 2026-12-17
 
+- [ ] https://www.welcometothejungle.com/en/companies/semji/jobs/customer-success-manager_lyon | Semji | Customer Success Manager | Lyon, France | 47000-52000 EUR | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/volta/jobs/enterprise-account-executive-it_milano | Volta software | Enterprise Account Executive | Milan, Italy | 50000-100000 EUR | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/lonsdale/jobs/key-account-director-international_paris | Lonsdale | Key Account Director International (H/F) | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/tripica/jobs/sales-director-logiciel-secteur-telecom-h-f_paris | triPica | Sales Director, secteur Telecom H/F | Paris, France | 67000-82000 EUR | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/hyperline/jobs/fr-account-executive-paris_paris | Hyperline | DACH Account Executive (Paris) | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/workday/jobs/account-executive-platform_paris_ob2yrdlb | Workday | Account Executive (Platform) | Paris, France, Remote | 84700-127100 EUR | posted: 2026-12-18
+
 ## Processed

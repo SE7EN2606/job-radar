@@ -831,4 +831,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/hyperline/jobs/fr-account-executive-paris_paris | Hyperline | DACH Account Executive (Paris) | Paris, France | posted: 2026-12-18
 - [ ] https://www.welcometothejungle.com/en/companies/workday/jobs/account-executive-platform_paris_ob2yrdlb | Workday | Account Executive (Platform) | Paris, France, Remote | 84700-127100 EUR | posted: 2026-12-18
 
+- [ ] https://www.welcometothejungle.com/en/companies/licorne-society/jobs/key-account-manager-france-nutrition-sportive-b2b_paris | Licorne Society | Key Account Manager France – Nutrition sportive B2B | Paris, France | 60000-70000 EUR | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/clasquin/jobs/overseas-operational-key-account-manager-responsable-operationnel-de-compte-strategique-h-f_CLASQ_133zzgx | CLASQUIN | Overseas Operational Key Account Manager / Responsable Opérationnel de Compte Stratégique H/F | Roissy-en-France, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/ebury-1/jobs/key-account-director_milan_opqao4t4 | Ebury | Key Account Director | Milan, Italy | posted: 2026-12-19
+- [ ] https://www.welcometothejungle.com/en/companies/septeo/jobs/customer-success-manager-hotellerie-mice-h-f_paris | Septeo | Customer Success Manager - Hôtellerie & MICE H/F | Paris, France | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/walter-learning/jobs/customer-success-specialist_marseille | Walter Learning | Customer success specialist | Marseille, France | 31000-42000 EUR | posted: 2026-12-20
+- [ ] https://www.welcometothejungle.com/en/companies/walter-learning/jobs/customer-success-specialist_aix-en-provence | Walter Learning | Customer success specialist | Aix-en-Provence, France | 31000-42000 EUR | posted: 2026-12-20
+- [ ] https://www.welcometothejungle.com/en/companies/dift/jobs/customer-success-manager-associations-et-collectes-chez-dift_paris | Dift | Customer Success & AI Operations Manager chez Dift | Paris, France | 38000-45000 EUR | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/zeplug/jobs/responsable-grands-comptes-b2b-property-asset-managers-f-h_paris_TOHMO_ZzYXOVp | TOHMO | Responsable Grands Comptes B2B Property & Asset Managers F/H | Paris, France | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/septeo/jobs/commercial-terrain-digital-hospitality-f-h_paris | Septeo | Sales Account Executive F/H | Paris, France | posted: 2026-11-23
+- [ ] https://www.welcometothejungle.com/en/companies/stockoss/jobs/account-executive_paris_STOCK_a7dAmG8 | Stockoss | Account Executive | Paris, France | 50000-70000 EUR | posted: 2026-12-18
+
 ## Processed

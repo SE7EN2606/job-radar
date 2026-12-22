@@ -842,4 +842,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/septeo/jobs/commercial-terrain-digital-hospitality-f-h_paris | Septeo | Sales Account Executive F/H | Paris, France | posted: 2026-11-23
 - [ ] https://www.welcometothejungle.com/en/companies/stockoss/jobs/account-executive_paris_STOCK_a7dAmG8 | Stockoss | Account Executive | Paris, France | 50000-70000 EUR | posted: 2026-12-18
 
+- [ ] https://www.welcometothejungle.com/en/companies/deskare-1/jobs/account-executive-saas-mid-market-enterprise-h-f_paris | Deskare | Account Executive SaaS Mid-Market & Enterprise (H/F) | Paris, France | 50000-80000 EUR | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/darktrace/jobs/account-executive-expansion_paris_tb3ujns6 | Darktrace | Account Executive (Expansion) | Paris, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/monday-com/jobs/territory-account-executive-iberia-enterprise_paris_wd44x5hi | monday.com | Territory Account Executive - Iberia, Enterprise | Paris, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/c-clerc/jobs/4c0366ca-0aae-41b3-a804-9839f04dd487 | C-Clerc | Customer Success Manager (H/F) CDI Janvier 2027 - Paris 8e | Paris, France | 35000-45000 EUR | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/palo-alto-networks-1/jobs/enterprise-customer-success-manager_paris_s5m77da7 | Palo Alto Networks | Enterprise Customer Success Manager | Paris, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/keywords-studios/jobs/customer-success-manager-video-games_warsaw_yx5txc2j | Keywords Studios | Customer Success Manager (Video Games) | Warsaw, Poland, Remote | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/mypos-france/jobs/customer-success-specialist_paris_uifhdw2q | myPOS France | Customer Success Specialist | Paris, France | posted: 2026-12-21
+
 ## Processed

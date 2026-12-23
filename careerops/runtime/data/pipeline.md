@@ -850,4 +850,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/keywords-studios/jobs/customer-success-manager-video-games_warsaw_yx5txc2j | Keywords Studios | Customer Success Manager (Video Games) | Warsaw, Poland, Remote | posted: 2026-12-22
 - [ ] https://www.welcometothejungle.com/en/companies/mypos-france/jobs/customer-success-specialist_paris_uifhdw2q | myPOS France | Customer Success Specialist | Paris, France | posted: 2026-12-21
 
+- [ ] https://www.welcometothejungle.com/en/companies/bluelink/jobs/airline-customer-success-advisor-with-dutch_prague | BlueLink | Airline Customer Success Advisor with Dutch | Prague, Czech Republic | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/loyoly/jobs/csm-senior-international-customer-success-manager_paris | Loyoly | CSM Senior FR (Customer Success Manager) | Paris, France | 45000-65000 EUR | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/thales/jobs/charge-de-clientele-f-h_chambray-les-tours_THALE_8x2pRyx | Thales | Customer Success Operations Partner (F/H) | Chambray-lès-Tours, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/lemlist/jobs/senior-sales-senior-account-executive_paris | lemlist | Senior Sales / Senior Account Executive | Paris, France | posted: 2026-12-23
+- [ ] https://www.welcometothejungle.com/en/companies/youtrust/jobs/account-executive_paris_YOUTR_WayVQyY | Youtrust | Account Executive | Paris, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/doctrine/jobs/account-executive-secteur-public_paris_DOCTR_j9rVNA6 | Doctrine | Account Executive - Secteur Public | Paris, France | posted: 2026-12-22
+
 ## Processed

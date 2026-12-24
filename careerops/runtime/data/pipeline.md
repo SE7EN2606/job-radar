@@ -857,4 +857,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/youtrust/jobs/account-executive_paris_YOUTR_WayVQyY | Youtrust | Account Executive | Paris, France | posted: 2026-12-22
 - [ ] https://www.welcometothejungle.com/en/companies/doctrine/jobs/account-executive-secteur-public_paris_DOCTR_j9rVNA6 | Doctrine | Account Executive - Secteur Public | Paris, France | posted: 2026-12-22
 
+- [ ] https://www.welcometothejungle.com/en/companies/pentera/jobs/regional-sales-manager_paris_bipt6xq2 | Pentera | Regional Sales Manager | Paris, France, Remote | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/suse/jobs/future-account-executive-emea-join-the-suse-talent-community_se_4esltxab | SUSE | Future Account Executive EMEA: Join the SUSE Talent Community | Sweden | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/suse/jobs/future-account-executive-emea-join-the-suse-talent-community_pt_2xrfik4p | SUSE | Future Account Executive EMEA: Join the SUSE Talent Community | Portugal | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/suse/jobs/future-account-executive-emea-join-the-suse-talent-community_ch_ovk4m4nr | SUSE | Future Account Executive EMEA: Join the SUSE Talent Community | Switzerland | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/suse/jobs/future-account-executive-emea-join-the-suse-talent-community_fr_dfyven5x | SUSE | Future Account Executive EMEA: Join the SUSE Talent Community | France | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/korben/jobs/customer-success-manager-h-f_paris | KORBEN | Customer Success Manager (H/F) | Paris, France | 38 EUR | posted: 2026-12-23
+- [ ] https://www.welcometothejungle.com/en/companies/orano/jobs/responsable-grands-comptes-ingenierie-et-projets-nucleaires-f-h_pierrelatte_ORANO_zMQlZ43 | Orano | Responsable Grands Comptes Projets Nucléaires F/H | Pierrelatte, France | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/manutan/jobs/responsable-commercial-en-charge-des-comptes-strategiques-kam-h-f_gonesse | Manutan Group | Responsable commercial en charge des comptes stratégiques (KAM) H/F | Gonesse, France | 50000-55000 EUR | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/box/jobs/senior-partner-sales-account-executive_paris_3jab6usb | Box | Senior Partner Sales Account Executive | Paris, France | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/foodflow-1/jobs/account-executive-saas-foodtech-h-f_paris | FoodFlow | Account Executive SaaS - FoodTech (H/F) | Paris, France | 35000-60000 EUR | posted: 2026-12-23
+- [ ] https://www.welcometothejungle.com/en/companies/advizeo/jobs/account-executive-italy_milan | advizeo | Account Executive - Italy | Milan, Italy | posted: 2026-12-23
+
 ## Processed

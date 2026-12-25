@@ -869,4 +869,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/foodflow-1/jobs/account-executive-saas-foodtech-h-f_paris | FoodFlow | Account Executive SaaS - FoodTech (H/F) | Paris, France | 35000-60000 EUR | posted: 2026-12-23
 - [ ] https://www.welcometothejungle.com/en/companies/advizeo/jobs/account-executive-italy_milan | advizeo | Account Executive - Italy | Milan, Italy | posted: 2026-12-23
 
+- [ ] https://www.welcometothejungle.com/en/companies/motul/jobs/business-development-manager-additives-m-f_aubervilliers | Motul | Business Development Manager - Additives M/F | Aubervilliers, France | posted: 2026-12-25
+- [ ] https://www.welcometothejungle.com/en/companies/filhet-allard/jobs/directeur-de-clientele-protection-sociale-h-f_lyon | Filhet-Allard | Directeur de clientèle Protection sociale H/F | Lyon, France | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/ab-tasty/jobs/account-executive-commercial-france-m-f-d_paris | AB Tasty | Account Executive - Commercial - France M/F/D | Paris, France | posted: 2026-12-25
+
 ## Processed

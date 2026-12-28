@@ -29,6 +29,16 @@ test('a failed read is retried after three days, at most three times', () => {
   assert.equal(needsDescription({ descriptionAttempts: 3, descriptionCheckedAt: '2026-11-01T08:00:00Z' }, now), false);
 });
 
+test('remote roles are read before office roles', async () => {
+  const jobs = [
+    { applyUrl: 'https://example.com/office', location: 'Paris, France', datePosted: '2026-11-19' },
+    { applyUrl: 'https://example.com/remote', location: 'Paris, France, Remote', datePosted: '2026-11-01' }
+  ];
+  const seen = [];
+  await enrich(jobs, { extract: async url => { seen.push(url); return long; }, concurrency: 1 });
+  assert.deepEqual(seen, ['https://example.com/remote', 'https://example.com/office']);
+});
+
 test('respects the per-run cap', async () => {
   const jobs = Array.from({ length: 5 }, (_, i) => ({ applyUrl: 'https://example.com/' + i }));
   const r = await enrich(jobs, { extract: async () => long, max: 2, concurrency: 1 });

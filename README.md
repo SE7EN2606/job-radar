@@ -29,6 +29,13 @@ The owner account now has two separate discovery lanes:
 
 Both feeds load into the **owner** Opportunities view, which deduplicates matching URLs and preserves the original job ID when available to retain local Yes/No decisions. The owner defaults to "Recently discovered". "Posting date" sorts only actual known posting dates; where absent, "Seen" is clearly labeled. The "New this week" and "EU/EMEA remote only" filters are optional.
 
+### Today, criteria and applications
+
+- **Today's best matches** lists jobs first seen since yesterday (or 7 / 30 days) that meet the active criteria, best first, with the reasons for each score. It warns when a scan is more than 30 hours old. It is computed in the browser from the published scan files; nothing personal is published.
+- **Your criteria** shows what is applied, with three levels: *Strict* (every criterion confirmed by the ad), *Balanced* (hide only what the ad rules out) and *Wide* (also office roles in the countries listed under work locations). Logic and tests: `scanner/matching.mjs`, `tests/matching.test.mjs`.
+- **Apply for this job** copies one brief (ad, CV, gaps, writing rules) to paste into an assistant, offers a quick letter and CV, and reminds you to follow up 7 days after you log an application. Nothing is submitted automatically.
+- Decisions are always kept in the browser. If the `GITHUB_TOKEN` in Vercel expires, the page says so instead of losing them.
+
 ### Requirement checks and filters
 
 `scanner/requirements.mjs` reads each job ad and extracts neutral facts, each with the sentence it came from:

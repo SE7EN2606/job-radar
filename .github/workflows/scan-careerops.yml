@@ -3,7 +3,10 @@ name: Scan jobs with Career Ops
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 6 * * 1-5"
+    # Every day, twice: GitHub often starts scheduled runs hours late, and the
+    # second run covers the day when the first one fails.
+    - cron: "17 3 * * *"
+    - cron: "47 11 * * *"
   push:
     paths:
       - "careerops/portals.yml"
@@ -21,14 +24,24 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 55
     env:
       CAREER_OPS_SHA: 20b9fd3a9c86d28c847e021f4dbbe93ce9a39a00
     steps:
+      # A runner sometimes cannot reach github.com for several minutes (run 58
+      # failed that way before any scan code ran), so wait and try again.
       - name: Checkout Job Radar
+        id: checkout
+        continue-on-error: true
         uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
+
+      - name: Wait before retrying the checkout
+        if: steps.checkout.outcome == 'failure'
+        run: sleep 240
+
+      - name: Checkout Job Radar (second attempt)
+        if: steps.checkout.outcome == 'failure'
+        uses: actions/checkout@v5
 
       - name: Set up Node
         uses: actions/setup-node@v5
@@ -37,7 +50,12 @@ jobs:
 
       - name: Checkout pinned Career Ops engine
         run: |
-          git clone --filter=blob:none https://github.com/career-ops-hq/career-ops.git /tmp/career-ops
+          for attempt in 1 2 3; do
+            rm -rf /tmp/career-ops
+            git clone --filter=blob:none https://github.com/career-ops-hq/career-ops.git /tmp/career-ops && break
+            [ "$attempt" = 3 ] && exit 1
+            sleep $((attempt * 60))
+          done
           cd /tmp/career-ops
           git checkout "$CAREER_OPS_SHA"
           npm install --ignore-scripts --no-audit --no-fund
@@ -92,9 +110,12 @@ jobs:
           # Scanner outputs can be produced while other workflows commit.
           # Rebase conflicts on generated TSV/JSON are not resolvable by git.
           # Re-stage the latest local scan snapshot onto the latest main tip.
+          # The index must be reset too: with --soft it still held every file as
+          # it was when the scan started, so the commit undid whatever had been
+          # pushed to main in the meantime (this reverted index.html on 18 Nov).
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            git reset --soft origin/main
+            git reset -q origin/main
             git add data/careerops-jobs.json careerops/runtime/data/scan-history.tsv careerops/runtime/data/pipeline.md careerops/runtime/receipt.json 2>/dev/null || true
             if git diff --cached --quiet; then
               echo "No Career Ops changes to publish"

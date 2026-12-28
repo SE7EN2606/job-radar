@@ -20,10 +20,13 @@ export default async function handler(req, res) {
     const profileId=String(req.query?.profileId||"");
     if(profileId&&!/^[a-zA-Z0-9_-]{4,90}$/.test(profileId))return res.status(400).json({error:"Invalid profile ID"});
     const workflow=profileId&&profileId!=="owner"?"scan-profile.yml":WORKFLOW;
-    const response = await fetch(
-      `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflow}/runs?branch=main&per_page=50`,
-      { headers }
-    );
+    const url=`https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${workflow}/runs?branch=main&per_page=50`;
+    let response = await fetch(url, { headers });
+    // The repository is public: an expired token must not hide the scan status.
+    if (response.status === 401 && headers.Authorization) {
+      const { Authorization, ...anonymous } = headers;
+      response = await fetch(url, { headers: anonymous });
+    }
 
     if (!response.ok) {
       const body = await response.text();

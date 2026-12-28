@@ -58,10 +58,13 @@ export function needsDescription(job, now) {
   return !Number.isFinite(last) || now - last > RETRY_AFTER_MS;
 }
 
+const isRemote = job => Number(/remote|home[- ]based|anywhere|worldwide|europe|emea|t[eé]l[eé]travail/i.test(job.location || ''));
+
 export async function enrich(jobs, { extract, max = 150, budgetMs = 600000, concurrency = 3, now = Date.now() } = {}) {
   const queue = jobs
     .filter(j => needsDescription(j, now))
-    .sort((a, b) => (Date.parse(b.datePosted || b.firstSeenAt || '') || 0) - (Date.parse(a.datePosted || a.firstSeenAt || '') || 0))
+    // Remote roles first: they are the ones shown by default, so they need checks most.
+    .sort((a, b) => isRemote(b) - isRemote(a) || (Date.parse(b.datePosted || b.firstSeenAt || '') || 0) - (Date.parse(a.datePosted || a.firstSeenAt || '') || 0))
     .slice(0, max);
   const started = Date.now();
   let ok = 0, failed = 0;

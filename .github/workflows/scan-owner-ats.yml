@@ -2,7 +2,7 @@ name: Refresh owner IT/SaaS sales ATS opportunities
 on:
   workflow_dispatch:
   schedule:
-    - cron: "35 7,12,17 * * 1-5"
+    - cron: "35 7,12,17 * * *"
   push:
     paths:
       - "scanner/owner_ats.mjs"

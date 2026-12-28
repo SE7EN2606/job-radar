@@ -48,6 +48,10 @@ export default async function handler(req,res){
 
     if(!response.ok){
       const body=await response.text();
+      if(response.status===401) return res.status(503).json({
+        code:"token_expired",
+        error:"The GitHub token stored in Vercel is no longer valid, so this decision is only saved in this browser."
+      });
       return res.status(response.status).json({
         error:"GitHub rejected the state update workflow.",
         details:body.slice(0,1000)

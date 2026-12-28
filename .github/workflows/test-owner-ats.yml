@@ -4,15 +4,19 @@ on:
     paths:
       - "scanner/owner_ats.mjs"
       - "scanner/requirements.mjs"
+      - "scanner/matching.mjs"
       - "tests/owner-ats.test.mjs"
       - "tests/requirements.test.mjs"
+      - "tests/matching.test.mjs"
       - ".github/workflows/test-owner-ats.yml"
   pull_request:
     paths:
       - "scanner/owner_ats.mjs"
       - "scanner/requirements.mjs"
+      - "scanner/matching.mjs"
       - "tests/owner-ats.test.mjs"
       - "tests/requirements.test.mjs"
+      - "tests/matching.test.mjs"
       - ".github/workflows/test-owner-ats.yml"
 jobs:
   test:
@@ -23,4 +27,4 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: "24"
-      - run: node --test tests/owner-ats.test.mjs tests/requirements.test.mjs
+      - run: node --test tests/owner-ats.test.mjs tests/requirements.test.mjs tests/matching.test.mjs

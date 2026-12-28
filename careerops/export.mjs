@@ -45,7 +45,8 @@ function allowedLocation(location){
  if(overseas.test(l))return false;
  const remote=/\b(remote|home.?office|home[- ]based|t[eé]l[eé]travail|anywhere|worldwide)\b/i.test(l);
  const europe=/\b(europe|european|emea|eea|dach|eu\b|cet\b)\b/i;
- if(remote&&europe.test(l))return true;
+ // "Europe" or "EMEA" on its own (Cloudbeds) is a region-wide hire, not an office.
+ if(europe.test(l)&&(remote||/^[\s(]*(europe|emea|eu|european union)[\s)]*$/i.test(l)))return true;
  // Explicitly worldwide remote (no overseas region named above) includes Estonia;
  // the dashboard still checks the ad for country-of-residence rules.
  if(/\b(worldwide|anywhere)\b/i.test(l))return true;

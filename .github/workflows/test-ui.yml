@@ -3,12 +3,16 @@ on:
   push:
     paths:
       - "index.html"
+      - "scanner/requirements.mjs"
+      - "scanner/matching.mjs"
       - "tests/ui-smoke.mjs"
       - "tests/owner-view-smoke.mjs"
       - ".github/workflows/test-ui.yml"
   pull_request:
     paths:
       - "index.html"
+      - "scanner/requirements.mjs"
+      - "scanner/matching.mjs"
       - "tests/ui-smoke.mjs"
       - ".github/workflows/test-ui.yml"
 jobs:

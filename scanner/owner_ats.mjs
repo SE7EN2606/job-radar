@@ -89,7 +89,7 @@ export const BOARDS = [
 export function titleMatch(raw) {
  const title=String(raw||'').toLowerCase();
  if(/(?:\b(?:bdr|sdr)\b|sales development rep|business development representative|internship|intern\b|working student|junior\b|graduate|apprentice|trainee|talent community|join our talent)/i.test(title))return false;
- return /\b(?:account executive|account manager|account director|account management|key accounts?|strategic accounts?|sales executive|enterprise sales|commercial sales|sales director|sales manager|commercial director|commercial manager|sales lead|sales specialist|sales engineer|solutions? sales|business solutions manager|business development manager|business development director|regional sales|territory sales|customer success manager|customer success director|customer success lead|client partner|partner manager|partnerships manager|channel account|channel sales|alliances manager|revenue director|head of sales|sales leader|renewals? manager|customer growth|account growth|responsable grands comptes|directeur commercial|directeur de clientèle|directeur des ventes|ingénieur commercial|ing[eé]nieur d'affaires|commercial grands comptes)\b/i.test(title);
+ return /\b(?:account executive|account manager|account director|account management|key accounts?|strategic accounts?|sales executive|enterprise sales|commercial sales|sales director|sales manager|commercial director|commercial manager|sales lead|sales specialist|sales engineer|solutions? sales|business solutions manager|business development manager|business development director|regional sales|territory sales|customer success manager|customer success director|customer success lead|customer success|client success|csm|renewals?|renewal specialist|relationship manager|partner success|customer partner|client partner|partner manager|partnerships manager|channel account|channel sales|alliances manager|revenue director|head of sales|sales leader|renewals? manager|customer growth|account growth|responsable grands comptes|directeur commercial|directeur de clientèle|directeur des ventes|ingénieur commercial|ing[eé]nieur d'affaires|commercial grands comptes)\b/i.test(title);
 }
 // Locale discovery MUST fail closed. Unknown "Remote", "Anywhere" or
 // unqualified "Global" is not an invitation to work from the EU.
@@ -109,12 +109,19 @@ export function locationClass(location,title='',isRemote=false){
  if(ELIGIBLE_LOCAL.test(loc))return {include:true,code:remote?'eligible-country-remote':'eligible-office',bonus:remote?13:8,warning:remote?'Remote work may be restricted to the specified country.':''};
  // A German/other European office is intentionally excluded unless remote;
  // existing profile rules have not authorized relocation there.
- if(remote&&EUROPE_COUNTRY.test(loc))return {include:true,code:'country-limited-remote',bonus:3,warning:'Country-limited European remote. Living in Estonia may be ineligible.'};
+ if(remote&&EUROPE_COUNTRY.test(loc))return {include:true,code:'country-limited-remote',bonus:3,warning:'Country-limited European remote; eligibility from Estonia unconfirmed.'};
  return {include:false,code:'unverified-location',bonus:0,warning:'European hiring location was not confirmed.'};
 }
-const stripHtml=html=>String(html||'').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ')
- .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ')
- .replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
+const decodeEntities=s=>String(s||'').replace(/&nbsp;|&#160;|&#xa0;/gi,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>')
+ .replace(/&quot;/g,'"').replace(/&#39;|&rsquo;|&lsquo;|&#x27;/g,"'").replace(/&ndash;|&mdash;/g,'-').replace(/&amp;/g,'&');
+// Greenhouse returns entity-escaped HTML (&lt;p&gt;), so decode first, then strip.
+// Block boundaries become line breaks so headings and bullets stay separate
+// sentences for the requirement analyzer.
+export const stripHtml=html=>decodeEntities(decodeEntities(html))
+ .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ')
+ .replace(/<br\s*\/?>/gi,'\n').replace(/<\/(?:p|li|div|h[1-6]|ul|ol|tr|section)>/gi,'\n').replace(/<li[^>]*>/gi,'\n• ')
+ .replace(/<[^>]+>/g,' ')
+ .replace(/[ \t]+/g,' ').replace(/ *\n[ \n]*/g,'\n').trim();
 function validDate(value){
  if(!value)return '';
  const d=new Date(value);
@@ -194,7 +201,10 @@ export function parseBoardPayload(source,data){
  }
  if(!Array.isArray(data.jobs))throw Error('No jobs array');
  return data.jobs.filter(j=>j.isListed!==false).map(j=>({
-  title:j.title,location:j.location||j.primaryLocation?.name||'',
+  title:j.title,
+  // Ashby lists extra hiring countries in secondaryLocations; keep them so the
+  // country check sees "France; Austria; Belgium..." rather than just "France".
+  location:[j.location||j.primaryLocation?.name||'',...(Array.isArray(j.secondaryLocations)?j.secondaryLocations.map(x=>x?.location||x?.name||''):[])].filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).join('; '),
   url:j.jobUrl||j.applyUrl||'',description:stripHtml(j.descriptionHtml||j.descriptionPlain||''),
   publishedAt:j.publishedDate||j.publishedAt||'',updatedAt:j.updatedAt||'',
   isRemote:j.isRemote===true||j.workplaceType==='Remote',

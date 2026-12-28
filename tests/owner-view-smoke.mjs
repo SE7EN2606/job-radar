@@ -27,6 +27,20 @@ try{
  await page.route('**/data/owner-ats-jobs.json*',route=>route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(payload(currentJobs))}));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>document.querySelector('#scanMeta')?.textContent.includes('IT/SaaS ATS:'));
+ await page.waitForFunction(()=>typeof reqLib==='object'&&reqLib!==null);
+ // Requirement filters: an office-only Paris role fails "office days outside Tallinn" and is hidden, with a count.
+ await page.locator('#jobSearch').fill('Mock IT');
+ await page.waitForFunction(()=>document.querySelector('#hfWork')?.checked===true);
+ await page.waitForFunction(()=>![...document.querySelectorAll('#jobs .row.data')].some(x=>x.textContent.includes('Mock IT France')));
+ const hfStatus=await page.locator('#hardFilterStatus').textContent();
+ if(!/1 office days/.test(hfStatus))throw Error('Hard filter status should count the hidden Paris role: '+hfStatus);
+ const franceCheck=await page.evaluate(()=>jobCheck(allProfileJobs().find(j=>j.id==='ownerats-testfrance')).result.hard.work);
+ if(franceCheck!=='fail')throw Error('Paris office role should fail the Tallinn work-mode check');
+ if(!(await page.locator('#jobs .row.data').first().locator('.pill').first().textContent()).trim())throw Error('Posted-on pill missing');
+ // The remaining checks cover other features, so switch the requirement filters off.
+ await page.evaluate(()=>{for(const [id] of HARD_FILTERS)document.getElementById(id).checked=false;onHardFilterChange()});
+ await page.locator('#jobSearch').fill('');
+ console.log('PASS requirement filters hide office-only roles and report counts');
  const facts=await page.evaluate(()=>({
   active:activeProfileId,mode:sortBy.value,roles:profile().roles,
   matches:allProfileJobs().filter(j=>j.company.startsWith('Mock IT')).map(j=>({id:j.id,company:j.company,fit:practicalFit(j)})),

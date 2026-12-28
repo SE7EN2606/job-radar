@@ -33,38 +33,94 @@ title_filter:
     - "Responsable Grands Comptes"
     - "Comptes Stratégiques"
     - "Directeur de Clientèle"
+    # Relationship / renewal titles (plain "Account Manager" was missing, so
+    # e.g. "Account Manager (Client Development & Renewals)" was rejected).
+    - "Account Manager"
+    - "Account Management"
+    - "Renewal"
+    - "CSM"
+    - "Client Success"
+    - "Client Partner"
+    - "Customer Partner"
+    - "Relationship Manager"
+    - "Partner Success"
+    - "Responsable de comptes"
+    - "Responsable Clients"
   negative:
     - "Business Development Representative"
     - "Sales Development Representative"
     - "SDR"
     - "BDR"
     - "Junior"
+    - "Intern"
+    - "Internship"
+    - "Working Student"
+    - "Alternance"
+    - "Apprenti"
+    - "Stagiaire"
+    - "word:Stage"
+    - "Talent Pool"
+    - "Talent Community"
+    # Territories outside Europe (remote boards label most jobs "Anywhere")
+    - "AMER"
+    - "Americas"
+    - "North America"
+    - "LATAM"
+    - "APAC"
+    - "ANZ"
+    - "Japan"
+    - "Korea"
+    - "Singapore"
+    - "Australia"
+    - "Canada"
+    - "United States"
+    - "word:US"
+    - "Southeast"
+    - "Midwest"
+    - "East Coast"
+    - "West Coast"
+    - "Federal"
 
-# Keep the scanner broad enough for remote roles but reject countries Greg has
-# explicitly excluded from physical work/relocation.
+# Location rules (Career Ops: case-insensitive substring match).
+# Order: block_hard rejects; block rejects unless an always_allow phrase also
+# matches; then the location must contain an allow phrase.
+# Greg lives in Tallinn and can't relocate, so remote formats get through here
+# and the dashboard's requirement check decides from the job ad itself
+# (office days, languages, country of residence), with quotes.
 location_filter:
   strict: true
-  # Office locations remain selective. Remote country-restricted jobs are
-  # discoverable but must be checked for actual Estonia/France eligibility.
   always_allow:
     - "Remote Europe"
     - "Europe Remote"
     - "Remote - Europe"
     - "Remote, Europe"
+    - "Remote (Europe)"
     - "EMEA Remote"
     - "Remote EMEA"
+    - "Remote - EMEA"
+    - "Remote, EMEA"
+    - "Home based - EMEA"
     - "Remote EU"
     - "EU Remote"
+    - "EU/UK"
+    - "European Union"
+    - "Anywhere in Europe"
     - "Germany (Remote)"
     - "Germany Remote"
     - "Remote - Germany"
     - "Remote Germany"
     - "Germany - Remote"
-  allow:
-    - "France"
-    - "Paris"
     - "Estonia"
     - "Tallinn"
+    # Multi-city listings that include France (e.g. Hostaway's French-speaking
+    # 100% remote role lists London, Dublin, Paris...). The dashboard checks the ad.
+    - "France"
+    - "Paris"
+  allow:
+    - "Estonia"
+    - "Tallinn"
+    - "France"
+    - "Paris"
     - "Sweden"
     - "Stockholm"
     - "Switzerland"
@@ -93,27 +149,40 @@ location_filter:
     - "Porto"
     - "Luxembourg"
     - "Monaco"
-    - "Remote Europe"
-    - "Europe Remote"
-    - "Remote - Europe"
-    - "Remote, Europe"
-    - "EU Remote"
-    - "Remote EU"
-    - "EMEA Remote"
-    - "Remote EMEA"
+    # Remote-board and ATS wording for Europe-wide or worldwide remote
+    - "Europe"
+    - "EMEA"
+    - "Anywhere"
+    - "Worldwide"
+    - "Home based"
+    - "CET"
   block_hard:
-    - "United Kingdom"
-    - "UK"
-    - "England"
-    - "London"
     - "United States"
     - "USA"
+    - "North America"
+    - "Americas"
+    - "LATAM"
+    - "APAC"
     - "India"
     - "Japan"
     - "Brazil"
     - "Australia"
     - "Canada"
+    - "Singapore"
+    - "South Korea"
+    - "Israel"
+    - "Dubai"
+    - "United Arab Emirates"
+    - "Saudi"
+    - "Mexico"
+    - "Philippines"
   block:
+    # UK roles need London office days or UK residence; still allowed when an
+    # always_allow phrase like "EU/UK" or "Remote - EMEA" also appears.
+    - "United Kingdom"
+    - "UK"
+    - "England"
+    - "London"
     - "Germany"
     - "Austria"
     - "Spain"
@@ -128,7 +197,9 @@ location_filter:
     - "Slovakia"
   remote_title_fallback: true
 
-max_posting_age_days: 30
+# Employer boards only list open roles, and evergreen roles (Canonical, Cloudbeds,
+# Wrike's Estonia CSM) stay open for months: a 30-day cap hid them.
+max_posting_age_days: 120
 preferred_languages: [en, fr]
 
 scan_history:
@@ -136,18 +207,125 @@ scan_history:
   recheck_after_days: 30
 
 tracked_companies:
+  # Boards verified on 20 Nov 2026 against each employer's public ATS API.
+  # --- Existing
   - name: GitLab
     careers_url: https://job-boards.greenhouse.io/gitlab
     provider: greenhouse
-
   - name: TeamViewer
     careers_url: https://careers.teamviewer.com/jobs
     provider: teamtailor
-
   - name: Akeneo
     careers_url: https://careers.akeneo.com/jobs
     provider: teamtailor
 
+  # --- Tallinn / Baltics employers (English-speaking commercial teams)
+  - name: Wrike
+    careers_url: https://job-boards.greenhouse.io/wrike
+  - name: Veriff
+    careers_url: https://job-boards.greenhouse.io/veriff
+  - name: Testlio
+    careers_url: https://job-boards.greenhouse.io/testlio
+  - name: DoiT
+    careers_url: https://job-boards.greenhouse.io/doitintl
+  - name: Glia
+    careers_url: https://jobs.ashbyhq.com/glia
+  - name: Lokalise
+    careers_url: https://job-boards.greenhouse.io/lokalise
+  - name: Modash
+    careers_url: https://apply.workable.com/modash
+
+  # --- Retail / ecommerce / product-data SaaS (your ProductsUp, SoCloz, Nosto background)
+  - name: Wiser Solutions
+    careers_url: https://jobs.smartrecruiters.com/WiserSolutions
+  - name: Contentsquare
+    careers_url: https://jobs.lever.co/contentsquare
+  - name: Lengow
+    careers_url: https://apply.workable.com/lengow
+  - name: Mirakl
+    careers_url: https://job-boards.greenhouse.io/mirakl
+  - name: commercetools
+    careers_url: https://job-boards.greenhouse.io/commercetools
+  - name: Bloomreach
+    careers_url: https://job-boards.greenhouse.io/bloomreach
+  - name: Salsify
+    careers_url: https://job-boards.greenhouse.io/salsify
+  - name: Syndigo
+    careers_url: https://job-boards.greenhouse.io/syndigo
+  - name: Contentful
+    careers_url: https://job-boards.greenhouse.io/contentful
+  - name: Klaviyo
+    careers_url: https://job-boards.greenhouse.io/klaviyo
+  - name: Yotpo
+    careers_url: https://job-boards.greenhouse.io/yotpo
+  - name: Constructor
+    careers_url: https://jobs.ashbyhq.com/constructor
+  - name: VTEX
+    careers_url: https://job-boards.greenhouse.io/vtex
+  - name: RELEX Solutions
+    careers_url: https://job-boards.greenhouse.io/relex
+  - name: Trustpilot
+    careers_url: https://job-boards.greenhouse.io/trustpilot
+  - name: Bazaarvoice
+    careers_url: https://jobs.lever.co/bazaarvoice
+  - name: Channable
+    careers_url: https://channable.recruitee.com
+  - name: ChannelEngine
+    careers_url: https://channelengine.recruitee.com
+  - name: Sendcloud
+    careers_url: https://sendcloud.teamtailor.com
+  - name: Voyado
+    careers_url: https://voyado.teamtailor.com
+  - name: Bigblue
+    careers_url: https://jobs.lever.co/bigblue
+  - name: Productsup
+    careers_url: https://productsup.pinpointhq.com
+  - name: Creative Force
+    careers_url: https://creativeforce.pinpointhq.com
+  - name: Duvo
+    careers_url: https://jobs.ashbyhq.com/duvo
+
+  # --- Hospitality / travel tech (renewal-heavy portfolios, French-speaking roles)
+  - name: Mews
+    careers_url: https://job-boards.greenhouse.io/mewssystems
+  - name: Cloudbeds
+    careers_url: https://job-boards.greenhouse.io/cloudbeds
+  - name: Lighthouse
+    careers_url: https://job-boards.greenhouse.io/lighthouse
+  - name: SiteMinder
+    careers_url: https://jobs.ashbyhq.com/siteminder
+  - name: Hostaway
+    careers_url: https://hostaway.recruitee.com
+  - name: Deliverect
+    careers_url: https://jobs.lever.co/deliverect
+  - name: Lightspeed
+    careers_url: https://jobs.ashbyhq.com/lightspeedhq
+
+  # --- Remote-friendly employers with French-speaking or EMEA account roles
+  - name: Canonical
+    careers_url: https://job-boards.greenhouse.io/canonical
+  - name: SentinelOne
+    careers_url: https://job-boards.greenhouse.io/sentinellabs
+  - name: Auditdata
+    careers_url: https://auditdata.recruitee.com
+  - name: Learnlight
+    careers_url: https://apply.workable.com/learnlight
+  - name: Smartling
+    careers_url: https://job-boards.greenhouse.io/smartling
+  - name: Phrase
+    careers_url: https://jobs.ashbyhq.com/phrase
+  - name: Pigment
+    careers_url: https://jobs.lever.co/pigment
+  - name: Pleo
+    careers_url: https://jobs.ashbyhq.com/pleo
+  - name: Siteimprove
+    careers_url: https://jobs.eu.lever.co/siteimprove
+  - name: Celonis
+    careers_url: https://job-boards.greenhouse.io/celonis
+  - name: Collibra
+    careers_url: https://job-boards.greenhouse.io/collibra
+  - name: Oyster
+    careers_url: https://jobs.ashbyhq.com/oyster
 
 job_boards:
   - name: Welcome to the Jungle
@@ -175,4 +353,35 @@ job_boards:
         - "sales account manager"
         - "responsable commercial informatique"
       max_hits: 400
+    enabled: true
+
+  # Remote job boards: board-wide feeds, narrowed by the title and location
+  # filters above. Many list "Europe", "EMEA" or "Worldwide" remote roles.
+  - name: Himalayas
+    provider: himalayas
+    max_pages: 20
+    enabled: true
+  - name: Remotive
+    provider: remotive
+    enabled: true
+  # Off: labels nearly every job "Anywhere in the World", and in a test scan
+  # its sales roles were US territories (AMER, Southeast, Small Group).
+  - name: We Work Remotely
+    provider: weworkremotely
+    enabled: false
+  - name: Working Nomads
+    provider: workingnomads
+    enabled: true
+  - name: Jobicy
+    provider: jobicy
+    enabled: true
+  - name: NoDesk
+    provider: nodesk
+    enabled: true
+  - name: The Hub
+    provider: thehub
+    max_pages: 10
+    thehub:
+      countryCode: EU
+      includeRemote: true
     enabled: true

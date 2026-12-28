@@ -43,9 +43,12 @@ function allowedLocation(location){
  // No permissive fallback for generic "Remote" without European location.
  const overseas=/\b(united states|usa|u\.s\.a?\.?|us[ -]only|us[ -]remote|us[ -]based|north america|america|asia|apac|india|japan|china|hong kong|taiwan|korea|philippines|vietnam|thailand|malaysia|singapore|indonesia|pakistan|bangladesh|israel|uae|dubai|turkey|türkiye|australia|new zealand|canada|brazil|mexico|argentina|colombia|latin america|latam|africa|egypt|south africa|california|new york|san francisco|los angeles|seattle|boston|chicago|austin|texas|toronto|vancouver|mumbai|bengaluru|tokyo|sydney|melbourne)\b/i;
  if(overseas.test(l))return false;
- const remote=/\b(remote|home.?office|t[eé]l[eé]travail)\b/i.test(l);
- const europe=/\b(europe|european|emea|eea|dach|eu\b)\b/i;
+ const remote=/\b(remote|home.?office|home[- ]based|t[eé]l[eé]travail|anywhere|worldwide)\b/i.test(l);
+ const europe=/\b(europe|european|emea|eea|dach|eu\b|cet\b)\b/i;
  if(remote&&europe.test(l))return true;
+ // Explicitly worldwide remote (no overseas region named above) includes Estonia;
+ // the dashboard still checks the ad for country-of-residence rules.
+ if(/\b(worldwide|anywhere)\b/i.test(l))return true;
  const allowedOffice=/\b(france|paris|lyon|marseille|montpellier|toulouse|bordeaux|lille|nantes|nice|strasbourg|rennes|estonia|tallinn|sweden|stockholm|gothenburg|malmö|malmo|switzerland|suisse|schweiz|zurich|zürich|geneva|genève|lausanne|basel|bern|zug|milan|milano|turin|torino|bologna|verona|venice|venezia|prague|praha|slovenia|ljubljana|warsaw|warszawa|portugal|lisbon|lisboa|porto|luxembourg|monaco)\b/i;
  if(allowedOffice.test(l))return true;
  // Germany (plus other European countries) only when explicitly remote:
@@ -100,13 +103,23 @@ const byUrl=new Map();
 for(const line of lines){
   const row=parseLine(line);
   if(!/^https?:\/\//.test(row.url)||!row.title||!row.company) continue;
-  // Keep records that Career Ops accepted into its pipeline, plus previously
-  // seen live records. Drop explicit filter/expired statuses.
-  if(/filtered|expired|closed|blacklist/i.test(row.status||''))continue;
+  // Only keep records Career Ops accepted ("added"). Its scan history also
+  // logs every rejected listing (skipped_title, skipped_location, skipped_age,
+  // ...); exporting those put ~1,300 rejected roles in the dashboard.
+  if(String(row.status||'').trim()!=='added')continue;
   const when=Date.parse(row.posted_at||row.first_seen||'');
-  if(Number.isFinite(when)&&Date.now()-when>45*86400000)continue;
+  // Matches max_posting_age_days in portals.yml: evergreen roles stay open for months.
+  if(Number.isFinite(when)&&Date.now()-when>120*86400000)continue;
   byUrl.set(row.url,row);
 }
+
+// Keep job-ad text already read by enrich-descriptions.mjs on earlier runs.
+const previousText=new Map();
+try{
+  for(const j of JSON.parse(fs.readFileSync(outputPath,'utf8')).jobs||[]){
+    if(j.applyUrl&&(j.description||j.descriptionCheckedAt))previousText.set(j.applyUrl,j);
+  }
+}catch{}
 
 const jobs=[];
 for(const row of byUrl.values()){
@@ -144,7 +157,10 @@ for(const row of byUrl.values()){
     companyUrl:'https://'+domain(row.url),
     datePosted:row.posted_at||'',
     firstSeenAt:row.first_seen||'',
-    description:'',
+    description:previousText.get(row.url)?.description||'',
+    descriptionStatus:previousText.get(row.url)?.descriptionStatus||'',
+    descriptionCheckedAt:previousText.get(row.url)?.descriptionCheckedAt||'',
+    ...(previousText.get(row.url)?.descriptionAttempts?{descriptionAttempts:previousText.get(row.url).descriptionAttempts}:{}),
     verificationStatus:'unverified',
     locationEligibility:/remote/i.test(row.location||'')?'Check permitted countries; remote does not mean Estonia eligible':'Check work location and employment authorization',
     trustScore:row.trust_score||'',

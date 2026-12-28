@@ -8,6 +8,7 @@ on:
     paths:
       - "careerops/portals.yml"
       - "careerops/export.mjs"
+      - "careerops/enrich-descriptions.mjs"
       - ".github/workflows/scan-careerops.yml"
 
 permissions:
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     env:
       CAREER_OPS_SHA: 20b9fd3a9c86d28c847e021f4dbbe93ce9a39a00
     steps:
@@ -57,7 +58,7 @@ jobs:
         run: |
           set +e
           cd /tmp/career-ops
-          node scan.mjs --json --verify --since 30 > "$GITHUB_WORKSPACE/careerops/runtime/receipt.json"
+          node scan.mjs --json --verify --since 120 > "$GITHUB_WORKSPACE/careerops/runtime/receipt.json"
           code=$?
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then
@@ -68,6 +69,20 @@ jobs:
       - name: Export Career Ops jobs for Job Radar
         run: |
           node careerops/export.mjs careerops/runtime data/careerops-jobs.json
+
+      # Read each new posting once (ATS API first, then a read-only headless
+      # render) so the dashboard can check hybrid days, languages, countries
+      # and requirement gaps. Failures leave jobs "not checked"; never fatal.
+      - name: Read job descriptions for new Career Ops leads
+        continue-on-error: true
+        env:
+          CAREER_OPS_DIR: /tmp/career-ops
+          CAREER_OPS_ROOT: ${{ github.workspace }}/careerops/runtime
+          CAREER_OPS_PORTALS: ${{ github.workspace }}/careerops/portals.yml
+          ENRICH_MAX: "150"
+          ENRICH_BUDGET_MS: "600000"
+        run: |
+          node careerops/enrich-descriptions.mjs data/careerops-jobs.json
 
       - name: Commit Career Ops results
         run: |

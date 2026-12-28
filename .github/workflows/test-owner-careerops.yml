@@ -3,12 +3,16 @@ on:
   push:
     paths:
       - "careerops/export.mjs"
+      - "careerops/enrich-descriptions.mjs"
       - "tests/owner-careerops-export.test.mjs"
+      - "tests/careerops-enrich.test.mjs"
       - ".github/workflows/test-owner-careerops.yml"
   pull_request:
     paths:
       - "careerops/export.mjs"
+      - "careerops/enrich-descriptions.mjs"
       - "tests/owner-careerops-export.test.mjs"
+      - "tests/careerops-enrich.test.mjs"
       - ".github/workflows/test-owner-careerops.yml"
 jobs:
   test:
@@ -19,4 +23,4 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: "24"
-      - run: node --test tests/owner-careerops-export.test.mjs
+      - run: node --test tests/owner-careerops-export.test.mjs tests/careerops-enrich.test.mjs

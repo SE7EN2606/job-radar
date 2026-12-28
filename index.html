@@ -334,6 +334,21 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
 
 #ownerFreshScanLink{display:inline-block;font-size:11px;color:#495acc;font-weight:740;margin-top:4px}
 #ownerFreshScanLink[hidden]{display:none}
+/* Requirement filters and checks */
+.hard-filters{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;border:1px solid #e1e7f0;background:#fff;padding:8px 14px;border-radius:10px;margin:-8px 0 18px}
+.hard-filters-label{font-size:10px;font-weight:750;color:#68768b;text-transform:uppercase;letter-spacing:.05em;margin-right:2px}
+.hard-filters-status{flex-basis:100%;font-size:12px;color:#68768b;padding-bottom:4px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.link-btn{background:none;border:0;padding:2px 0;color:var(--accent);font:inherit;font-size:12px;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.link-btn:hover{color:#2238b5}
+.link-btn:focus-visible,.nearby-toggle input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.check-list{display:flex;flex-direction:column;gap:10px}
+.check-row{display:grid;grid-template-columns:18px 1fr;gap:8px;align-items:start;font-size:13px;line-height:1.4}
+.check-icon{font-weight:900;text-align:center;line-height:1.4}
+.check-head{font-weight:650;color:#21324b;overflow-wrap:anywhere}
+.check-row q{display:block;margin-top:3px;color:#68768b;font-size:12px;font-style:italic;overflow-wrap:anywhere}
+.check-sub{color:#8592a6;font-size:11px;margin-top:2px}
+.check-note{font-size:12px;margin:0 0 10px}
+@media(max-width:700px){.hard-filters{gap:2px 12px}.hard-filters .nearby-toggle{min-height:32px}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
@@ -397,6 +412,16 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
    <label class="nearby-toggle"><input type="checkbox" id="withinRadius" onchange="renderCurrent()"> Only within radius</label><label class="nearby-toggle"><input type="checkbox" id="newThisWeek" onchange="renderCurrent()"> New this week</label><label class="nearby-toggle"><input type="checkbox" id="europeRemoteOnly" onchange="renderCurrent()"> EU/EMEA remote only</label>
    <span id="distanceStatus" class="muted" role="status">Straight-line km · not driving distance</span>
   </div>
+  <div class="hard-filters" role="group" aria-labelledby="hardFiltersLabel">
+   <span class="hard-filters-label" id="hardFiltersLabel">Hide roles that</span>
+   <label class="nearby-toggle"><input type="checkbox" id="hfWork" onchange="onHardFilterChange()"> <span id="hfWorkLabel">need office days outside my cities</span></label>
+   <label class="nearby-toggle"><input type="checkbox" id="hfLanguage" onchange="onHardFilterChange()"> need a language I don't speak</label>
+   <label class="nearby-toggle"><input type="checkbox" id="hfCountry" onchange="onHardFilterChange()"> require living in another country</label>
+   <label class="nearby-toggle"><input type="checkbox" id="hfIndustry" onchange="onHardFilterChange()"> are in a hidden industry</label>
+   <label class="nearby-toggle"><input type="checkbox" id="hfGaps" onchange="onHardFilterChange()"> have requirement gaps</label>
+   <label class="nearby-toggle"><input type="checkbox" id="hfRelationship" onchange="onHardFilterChange()"> aren't renewal / relationship-led</label>
+   <div class="hard-filters-status"><span id="hardFilterStatus" role="status">Loading requirement checks…</span><button type="button" class="link-btn" onclick="showRequirementSettings()">Edit my requirements</button></div>
+  </div>
   <div class="toolbar">
     <div class="tabs">
       <button class="chip active" data-tab="opportunities" onclick="switchTab('opportunities',this)">Opportunities</button>
@@ -458,6 +483,18 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
  <label>Excluded work locations<textarea id="pExcluded" rows="3"></textarea></label>
  <label>Minimum annual base salary (€)<input id="pSalary" type="number" min="0" step="1000"></label>
  <label>Search requirements / hard exclusions<textarea id="pRules" rows="4"></textarea></label><label>Candidate evaluation instructions (used AFTER discovery, not as search keywords)<textarea id="pPrompt" rows="9" placeholder="How to judge experience and mandatory requirements once jobs are found"></textarea></label></div>
+ <div class="section" id="requirementSettings"><h3>Requirement checks</h3><p class="muted">Each job ad is checked against these answers to hide roles you can't take and list gaps. Stored in this browser only.</p><div class="profileFields">
+  <label>Languages you speak, with level<input id="pLanguages" placeholder="French: native; English: fluent; German: elementary" maxlength="300"></label>
+  <label>Cities where you can work on-site or hybrid<input id="pOnsiteCities" placeholder="e.g. Tallinn" maxlength="300"></label>
+  <label>Countries you can work remotely from (add EU to accept EU-wide roles)<input id="pRemoteCountries" placeholder="e.g. Estonia; EU" maxlength="300"></label>
+  <label>Industries to hide<input id="pExcludedIndustries" placeholder="e.g. Cybersecurity; Public sector; Hospitality" maxlength="400"></label>
+  <label>Years of relevant experience<input id="pYears" type="number" min="0" max="50" step="1"></label>
+  <label>Have you managed people (direct reports)?<select id="pManaged"><option value="">Not answered</option><option value="yes">Yes</option><option value="no">No</option></select></label>
+  <label>Technical or engineering background?<select id="pTechnical"><option value="">Not answered</option><option value="yes">Yes</option><option value="no">No</option></select></label>
+  <label>Sales methods you have really used<input id="pMethods" placeholder="e.g. MEDDICC; SPIN" maxlength="200"></label>
+  <label>Skills and domains you have<textarea id="pSkillsHave" rows="2" placeholder="e.g. retail; ecommerce; product data; insurance software"></textarea></label>
+  <label>Requirements you don't meet (always counted as gaps)<textarea id="pSkillsLacking" rows="2" placeholder="e.g. hotel operations; FinOps; IT infrastructure"></textarea></label>
+ </div></div>
  <div class="section linkedin-import">
   <h3>LinkedIn candidate profile</h3>
   <p class="muted">JobSpy searches LinkedIn JOBS, not the candidate's LinkedIn account. Import a LinkedIn profile PDF with permission or paste profile text below. Files are read inside this browser, not uploaded to GitHub.</p>
@@ -510,11 +547,13 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
     <div class="kv"><span class="muted">Location</span><span id="dLocation"></span></div>
     <div class="kv"><span class="muted">Date posted</span><span id="dDate"></span></div>
     <div class="kv"><span class="muted">Salary</span><span id="dSalary"></span></div>
-    <div class="kv"><span class="muted">Source</span><span id="dSource"></span></div>
+    <div class="kv"><span class="muted">Posted on</span><span id="dPostedOn"></span></div>
+    <div class="kv"><span class="muted">Found via</span><span id="dSource"></span></div>
     <div class="kv"><span class="muted">Company domain</span><span id="dDomain"></span></div>
     <div class="kv"><span class="muted">Job ad</span><span id="dLink"></span></div>
   </div>
 
+  <div class="section"><h3>Requirement check</h3><p class="muted check-note" id="dCheckNote"></p><div id="dChecks" class="check-list"></div></div>
   <div class="section"><h3>Pros</h3><div id="dPros"></div></div>
   <div class="section"><h3>Cons / risks</h3><div id="dCons"></div></div>
   <div class="section"><h3>Suggested CV tweaks</h3><div class="diff" id="dDiff"></div></div>
@@ -646,7 +685,8 @@ function suggestedApplicationAnswer(label,j){
 
 
 const PROFILE_STORAGE='jobRadarLocalProfilesV1';
-const defaultOwner={id:'owner',name:'My profile',roles:'Strategic Account Manager; Enterprise Account Manager; Key Account Manager; Enterprise Customer Growth; Enterprise Account Executive; Strategic Account Executive; Senior Account Executive; Commercial Account Executive; Account Director; Global Account Manager; Major Account Executive; IT Sales Executive; Senior Enterprise Sales Executive; Business Development Manager; Business Development Director; Solutions Sales Specialist; Business Solutions Manager; Regional Sales Manager; Sales Director; Enterprise Customer Success Manager; Channel Account Manager; Partner Manager; Alliances Manager',experience:'10+ years enterprise SaaS; ecommerce, retail, strategic relationships, French and English',locations:'France; Estonia; Sweden; Switzerland; northern Italy; Prague; Slovenia; Warsaw; Portugal; Luxembourg; Monaco',excluded:'Finland; Norway; Denmark; Netherlands; Slovakia; Balkans except Slovenia; Spain; Austria; Germany on-site; UK; Ireland; Malta; Cyprus; Belgium',salary:'90000',homeCity:'Tallinn, Estonia',distanceRadius:150,rules:'Prioritize renewals and account expansion; exclude mandatory consulting experience and hunter-only roles'};
+const defaultOwner={id:'owner',name:'My profile',roles:'Strategic Account Manager; Enterprise Account Manager; Key Account Manager; Enterprise Customer Growth; Enterprise Account Executive; Strategic Account Executive; Senior Account Executive; Commercial Account Executive; Account Director; Global Account Manager; Major Account Executive; IT Sales Executive; Senior Enterprise Sales Executive; Business Development Manager; Business Development Director; Solutions Sales Specialist; Business Solutions Manager; Regional Sales Manager; Sales Director; Enterprise Customer Success Manager; Channel Account Manager; Partner Manager; Alliances Manager',experience:'10+ years enterprise SaaS; ecommerce, retail, strategic relationships, French and English',locations:'France; Estonia; Sweden; Switzerland; northern Italy; Prague; Slovenia; Warsaw; Portugal; Luxembourg; Monaco',excluded:'Finland; Norway; Denmark; Netherlands; Slovakia; Balkans except Slovenia; Spain; Austria; Germany on-site; UK; Ireland; Malta; Cyprus; Belgium',salary:'90000',homeCity:'Tallinn, Estonia',distanceRadius:150,rules:'Prioritize renewals and account expansion; exclude mandatory consulting experience and hunter-only roles',
+ languages:'French: native; English: fluent; German: elementary',onsiteCities:'Tallinn',remoteCountries:'Estonia; EU',yearsExperience:'10'};
 function getProfileStore(){try{const o=JSON.parse(localStorage.getItem(PROFILE_STORAGE)||'{}');const list=Array.isArray(o.list)?o.list:[];const savedOwner=list.find(x=>x.id==='owner')||{};return {list:[{...defaultOwner,...savedOwner,id:'owner'},...list.filter(x=>x.id!=='owner')],active:o.active||'owner'}}catch{return {list:[defaultOwner],active:'owner'}}}
 let profiles=getProfileStore();
 let activeProfileId=profiles.list.some(x=>x.id===profiles.active)?profiles.active:'owner';
@@ -753,17 +793,20 @@ async function importSearchFromLink(){
 
 function localProfileState(){try{const p=JSON.parse(localStorage.getItem('jobRadarProfileState_'+activeProfileId)||'{}');return {hidden:Array.isArray(p.hidden)?p.hidden:[],applied:Array.isArray(p.applied)?p.applied:[]}}catch{return {hidden:[],applied:[]}}}
 function saveLocalProfileState(){localStorage.setItem('jobRadarProfileState_'+activeProfileId,JSON.stringify(state))}
+const PROFILE_FIELDS={pName:'name',pRoles:'roles',pExperience:'experience',pLocations:'locations',pHomeCity:'homeCity',pExcluded:'excluded',pSalary:'salary',pRules:'rules',pPrompt:'searchPrompt',pLinkedIn:'linkedinUrl',pLinkedinText:'linkedinProfileText',
+ pLanguages:'languages',pOnsiteCities:'onsiteCities',pRemoteCountries:'remoteCountries',pExcludedIndustries:'excludedIndustries',pYears:'yearsExperience',pManaged:'managedPeople',pTechnical:'technicalBackground',pMethods:'salesMethods',pSkillsHave:'skillsHave',pSkillsLacking:'skillsLacking'};
 function renderProfileSettings(){
  const el=document.getElementById('profileSelect'),top=document.getElementById('topProfileSelect');
  el.replaceChildren();if(top)top.replaceChildren();
  profiles.list.forEach(p=>{const opt=document.createElement('option');opt.value=p.id;opt.textContent=p.name;el.append(opt);if(top)top.append(opt.cloneNode(true))});
  el.value=activeProfileId;if(top)top.value=activeProfileId;
- for(const [id,k] of Object.entries({pName:'name',pRoles:'roles',pExperience:'experience',pLocations:'locations',pHomeCity:'homeCity',pExcluded:'excluded',pSalary:'salary',pRules:'rules',pPrompt:'searchPrompt',pLinkedIn:'linkedinUrl',pLinkedinText:'linkedinProfileText'})) document.getElementById(id).value=profile()[k]||'';
+ for(const [id,k] of Object.entries(PROFILE_FIELDS)) document.getElementById(id).value=profile()[k]||'';
  renderMissingQuestions();
  document.getElementById('deleteProfile').disabled=activeProfileId==='owner';
  document.getElementById('profileNotice').textContent=activeProfileId==='owner'?'Current production search and CV remain linked to this profile.':(publicProfileIds.has(activeProfileId)?'Listed in the public search-profile directory. Search titles and city are visible to anyone; CV and application history remain browser-local. ':'Local-only profile. To make it available to everyone, add a minimal entry in data/profiles-public.json. ')+'Scans use GitHub Actions/Vercel API. Private sign-in and cross-device sync are not yet implemented.';
 }
 function updateProfileUI(){
+ loadHardFilters();
  // The top-right native select is now the visible candidate label; no old label node remains.
  const avatar=document.getElementById('profileAvatar');if(avatar)avatar.textContent=(profile().name||'P').trim().charAt(0).toUpperCase();
  const b=document.getElementById('scanBtn');b.disabled=false;
@@ -786,15 +829,15 @@ async function switchProfile(id){
  if(!profiles.list.some(p=>p.id===id))return;
  distanceRunToken++;
  if(activeProfileId!=='owner')saveLocalProfileState();
- activeProfileId=id;profiles.active=id;storeProfiles();selectedJobs.clear();closeDrawer();resetJobPage();
+ activeProfileId=id;profiles.active=id;storeProfiles();selectedJobs.clear();closeDrawer();resetJobPage();invalidateChecks();
  state=id==='owner'?{hidden:[],applied:['duvo']}:localProfileState();
  if(id==='owner')await loadState();else await loadProfileJobs();
  renderProfileSettings();updateProfileUI();updateStats();renderCurrent();renderMatching();
 }
 function addProfile(){const id='local-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);profiles.list.push({id,name:'Friend profile',roles:'',experience:'',locations:'',excluded:'',salary:'',rules:''});storeProfiles();switchProfile(id)}
-function saveProfile(){const p=profile();for(const [id,k] of Object.entries({pName:'name',pRoles:'roles',pExperience:'experience',pLocations:'locations',pHomeCity:'homeCity',pExcluded:'excluded',pSalary:'salary',pRules:'rules',pPrompt:'searchPrompt',pLinkedIn:'linkedinUrl',pLinkedinText:'linkedinProfileText'}))p[k]=document.getElementById(id).value.trim();
+function saveProfile(){const p=profile();for(const [id,k] of Object.entries(PROFILE_FIELDS))p[k]=document.getElementById(id).value.trim();
  p.distanceRadius=Number(document.getElementById('distanceRadius')?.value)||p.distanceRadius||150;
- saveQuestionAnswers();if(!p.name){alert('Please enter a profile name');return false}if(storeProfiles()){renderProfileSettings();updateProfileUI();profileFeedback('✓ Saved '+p.name+' in this browser. You can now run its discovery scan.');return true}return false}
+ saveQuestionAnswers();if(!p.name){alert('Please enter a profile name');return false}if(storeProfiles()){invalidateChecks();renderProfileSettings();updateProfileUI();renderCurrent();updateStats();profileFeedback('✓ Saved '+p.name+' in this browser. You can now run its discovery scan.');return true}return false}
 async function saveAndScanProfile(){if(!saveProfile())return;closeSettings();await scan({currentTarget:document.getElementById('scanBtn')})}
 function removeProfile(){if(activeProfileId==='owner')return;if(!confirm('Delete this browser-only profile?'))return;localStorage.removeItem('jobRadarProfileState_'+activeProfileId);profiles.list=profiles.list.filter(p=>p.id!==activeProfileId);switchProfile('owner')}
 function exportProfile(){const b=new Blob([JSON.stringify(profile(),null,2)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='jobradar-profile.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
@@ -983,6 +1026,8 @@ async function calculateDistances(){
 function industryFor(job){
  const industry=String(job.industry||job.companyIndustry||job.company_industry||'').trim();
  if(industry&&!/^(not specified|not provided|unknown|—|-)$/i.test(industry))return industry.slice(0,75);
+ const analysed=jobCheck(job)?.analysis.industry;
+ if(analysed&&analysed.label)return 'Likely: '+analysed.label.slice(0,60);
  const text=(String(job.description||'').slice(0,2200)+' '+String(job.title||'')).toLowerCase();
  const patterns=[
   [/animal nutrition|nutrition animale|feed additive|alimentation animale/,'Animal nutrition'],
@@ -1217,7 +1262,97 @@ function statusPill(j){
   else if(isApplied(j)){label='APPLIED';tone='info'}
   return '<span class="pill '+tone+'">'+label+'</span>';
 }
+/* Requirement checks. scanner/requirements.mjs reads each job ad (work mode,
+   languages, countries, industry, requirements); matching it against the
+   active profile happens here in the browser, so no candidate data is sent. */
+let reqLib=null,checkProfile=null;
+const checkCache=new Map();
+function invalidateChecks(){checkCache.clear();checkProfile=null}
+function requirementProfile(){
+ if(!checkProfile){const p=profile();checkProfile={};for(const k of ['languages','onsiteCities','remoteCountries','excludedIndustries','skillsHave','skillsLacking','yearsExperience','managedPeople','technicalBackground','salesMethods','experience','linkedinProfileText'])checkProfile[k]=p[k]||''}
+ return checkProfile;
+}
+function jobCheck(j){
+ if(!reqLib||!j)return null;
+ const key=j.id+'|'+String(j.description||'').length+'|'+(j.location||'');
+ if(checkCache.has(key))return checkCache.get(key);
+ let out=null;
+ try{const analysis=reqLib.analyzeJob(j);out={analysis,result:reqLib.evaluateJob(j,analysis,requirementProfile())}}catch(e){console.warn('Requirement check failed',j.id,e)}
+ checkCache.set(key,out);
+ return out;
+}
+function hasHardFail(j){const c=jobCheck(j);return Boolean(c&&Object.values(c.result.hard).includes('fail'))}
+const HARD_FILTERS=[['hfWork','work'],['hfLanguage','language'],['hfCountry','country'],['hfIndustry','industry'],['hfGaps','gaps'],['hfRelationship','relationship']];
+const HARD_FILTER_NAMES={work:'office days',language:'language',country:'country',industry:'industry',gaps:'gaps',relationship:'not renewal-led'};
+function hardFilterStorageKey(){return 'jobRadarHardFilters_'+activeProfileId}
+function activeHardFilters(){const v={};for(const [id,k] of HARD_FILTERS)v[k]=Boolean(document.getElementById(id)?.checked);return v}
+function loadHardFilters(){
+ const p=profile();let saved=null;
+ try{saved=JSON.parse(localStorage.getItem(hardFilterStorageKey())||'null')}catch{}
+ const defaults={work:Boolean(p.onsiteCities),language:Boolean(p.languages),country:Boolean(p.remoteCountries),industry:Boolean(p.excludedIndustries),gaps:false,relationship:false};
+ const v={...defaults,...(saved&&typeof saved==='object'?saved:{})};
+ for(const [id,k] of HARD_FILTERS){const el=document.getElementById(id);if(el)el.checked=Boolean(v[k])}
+ const cities=String(p.onsiteCities||'').split(/[;,\n]/).map(x=>x.trim()).filter(Boolean);
+ const label=document.getElementById('hfWorkLabel');if(label)label.textContent=cities.length?'need office days outside '+cities.join(', '):'need office days (set your cities)';
+}
+function onHardFilterChange(){
+ try{localStorage.setItem(hardFilterStorageKey(),JSON.stringify(activeHardFilters()))}catch{}
+ resetJobPage();renderCurrent();
+}
+/** Returns the first filter a job fails. Unknown details never hide a job. */
+function failedHardFilter(j,f){
+ const c=jobCheck(j);if(!c)return '';
+ const r=c.result;
+ if(f.work&&r.hard.work==='fail')return 'work';
+ if(f.language&&r.hard.language==='fail')return 'language';
+ if(f.country&&r.hard.country==='fail')return 'country';
+ if(f.industry&&r.industryExcluded)return 'industry';
+ if(f.gaps&&r.gaps.length)return 'gaps';
+ if(f.relationship&&!r.relationshipLed)return 'relationship';
+ return '';
+}
+let hardFilterCounts={total:0};
+function updateHardFilterStatus(items){
+ const el=document.getElementById('hardFilterStatus');if(!el)return;
+ if(!reqLib){el.textContent=requirementLoadError||'Loading requirement checks…';return}
+ const parts=Object.entries(hardFilterCounts).filter(([k,n])=>k!=='total'&&n).map(([k,n])=>n+' '+HARD_FILTER_NAMES[k]);
+ const noText=items.filter(j=>!jobCheck(j)?.analysis.hasDescription).length;
+ el.textContent=(hardFilterCounts.total?hardFilterCounts.total+' hidden ('+parts.join(', ')+').':(currentTab==='opportunities'?'Nothing hidden by these filters.':'Filters apply to the Opportunities tab only.'))+
+  ' Unclear details never hide a job.'+(noText?' '+noText+' shown without job-ad text yet, so their checks are incomplete.':'');
+}
+function postingSiteFor(j){
+ if(j.postingSite)return j.postingSite;
+ const url=safeUrl(j.applyUrl)||safeUrl(j.sourceUrl);let host='';try{host=new URL(url).hostname.replace(/^www\./,'')}catch{}
+ const known=[['linkedin.com','LinkedIn'],['welcometothejungle.com','Welcome to the Jungle'],['greenhouse.io','Greenhouse'],['ashbyhq.com','Ashby'],['lever.co','Lever'],['workable.com','Workable'],['recruitee.com','Recruitee'],['teamtailor.com','Teamtailor'],['smartrecruiters.com','SmartRecruiters'],['personio.','Personio'],['indeed.','Indeed'],['cv.ee','CV.ee'],['jobup.ch','jobup.ch'],['jobs.ch','jobs.ch']];
+ const hit=known.find(([h])=>host.includes(h));
+ return hit?hit[1]:(host||'Unknown site');
+}
+function checkBadgesHtml(j){
+ const c=jobCheck(j);if(!c||!reqLib)return '';
+ return reqLib.badges(c.result).map(b=>'<span class="pill '+b.tone+'">'+escapeJobText(b.text)+'</span>').join('');
+}
+function renderChecks(j){
+ const host=document.getElementById('dChecks'),note=document.getElementById('dCheckNote');if(!host||!note)return;
+ const c=jobCheck(j);
+ if(!c){host.replaceChildren();note.textContent=reqLib?'Requirement check unavailable for this job.':(requirementLoadError||'Loading requirement checks…');return}
+ note.textContent=c.analysis.hasDescription?'Read from the job ad. Quotes show where each result comes from; "Check" means the ad is unclear.':'No job-ad text yet, so most checks are unknown. Open the job ad to confirm.';
+ const icon={pass:['✓','good','OK'],fail:['✗','bad','Fails'],unknown:['?','warn','Check'],info:['•','info','Info']};
+ const rank={fail:0,unknown:1,pass:2,info:3};
+ const rows=[...c.result.checks].sort((a,b)=>(rank[a.status]??4)-(rank[b.status]??4));
+ host.innerHTML=rows.map(x=>{const [sym,tone,word]=icon[x.status]||icon.info;
+  return '<div class="check-row"><span class="check-icon '+tone+'" aria-hidden="true">'+sym+'</span><div><div class="check-head"><span class="sr-only">'+word+': </span>'+escapeJobText(x.title)+' · <span class="'+tone+'">'+escapeJobText(x.label)+'</span></div>'+
+  (x.evidence?'<q>'+escapeJobText(x.evidence)+'</q>':'')+(x.inferred?'<div class="check-sub">Inferred, not stated in the ad</div>':'')+'</div></div>'}).join('');
+}
+function showRequirementSettings(){showSettings();const el=document.getElementById('requirementSettings');if(el){el.scrollIntoView({block:'start'});document.getElementById('pLanguages')?.focus({preventScroll:true})}}
+let requirementLoadError='';
+import('./scanner/requirements.mjs').then(m=>{reqLib=m;invalidateChecks();renderCurrent();updateStats();if(activeJobId&&drawer.classList.contains('open')){const j=allProfileJobs().find(x=>x.id===activeJobId);if(j)renderChecks(j)}})
+ .catch(e=>{requirementLoadError='Requirement checks unavailable ('+(location.protocol==='file:'?'open the site through a local server':String(e.message||e))+').';updateHardFilterStatus([])});
 function practicalFit(j){
+  const fit=basePracticalFit(j);
+  // A role that fails a hard requirement (office days, language, country) sorts low.
+  return hasHardFail(j)?Math.min(fit,40):fit;
+}
+function basePracticalFit(j){
   const loc=(j.location||'').toLowerCase();
   const excluded=['london','united kingdom','austria','spain','netherlands','belgium','ireland','malta','cyprus','denmark','norway','finland','slovakia'];
   const remote=/remote|home.?office|teletravail|télétravail/.test(loc)||j.type.includes('remote');
@@ -1242,6 +1377,11 @@ function filteredJobs(){
   if(document.getElementById('europeRemoteOnly')?.checked)list=list.filter(j=>j.locationCategory==='europe-remote'||/(?:remote.{0,18}(?:eu\b|europe|emea)|(?:europe|emea).{0,18}remote)/i.test(j.location||''));
   const query=(document.getElementById('jobSearch')?.value||'').trim().toLocaleLowerCase();
   if(query)list=list.filter(j=>[j.company,j.title,j.location,j.domain,j.salary].some(v=>String(v||'').toLocaleLowerCase().includes(query)));
+  hardFilterCounts={total:0};
+  const hf=activeHardFilters();
+  if(currentTab==='opportunities'&&reqLib&&Object.values(hf).some(Boolean)){
+   list=list.filter(j=>{const why=failedHardFilter(j,hf);if(why){hardFilterCounts.total++;hardFilterCounts[why]=(hardFilterCounts[why]||0)+1}return !why});
+  }
   const mode=sortBy.value;
   list.sort((a,b)=>{
     if(mode==='newest')return discoveredTimestamp(b)-discoveredTimestamp(a)||practicalFit(b)-practicalFit(a);
@@ -1318,6 +1458,7 @@ function renderCurrent(){
   const host=document.getElementById('jobs');host.querySelectorAll('.data,.empty').forEach(x=>x.remove());
   const scoreLabel=document.getElementById('scoreColumnLabel');if(scoreLabel)scoreLabel.textContent=sortBy.value==='proximity'?'Search fit + near':'Search fit';
   const items=filteredJobs();
+  updateHardFilterStatus(items);
   const counter=document.getElementById('visibleCount');
   const rendered=items.slice(0,visibleJobLimit);
   if(counter)counter.textContent=(items.length>visibleJobLimit?'Showing '+rendered.length+' of ':'')+items.length+' '+(activeProfileId==='owner'?'role':'unverified lead')+(items.length===1?'':'s')+' in this view';
@@ -1342,7 +1483,7 @@ function renderCurrent(){
     if(!/^[a-zA-Z0-9_-]+$/.test(id))return;
     const applyLink=url?'<a href="'+escapeJobText(url)+'" target="_blank" rel="noopener noreferrer">Job ad ↗</a>':'';
     r.innerHTML='<div><input type="checkbox" '+(selectedJobs.has(id)?'checked':'')+' onchange="toggleJobSelection(\''+id+'\',this.checked)"></div>'+
-      '<div><div class="company">'+escapeJobText(j.company)+'</div><div class="title">'+escapeJobText(j.title)+'</div><div class="meta"><span class="pill info">'+escapeJobText(sourceLabel)+'</span>'+(discoveredTimestamp(j)>Date.now()-7*86400000?'<span class="pill good">NEW</span>':'')+applyLink+'</div></div>'+
+      '<div><div class="company">'+escapeJobText(j.company)+'</div><div class="title">'+escapeJobText(j.title)+'</div><div class="meta"><span class="pill info" title="'+escapeJobText('Posted on '+postingSiteFor(j)+' · found via '+sourceLabel)+'"><span class="sr-only">Posted on </span>'+escapeJobText(postingSiteFor(j))+'</span>'+(discoveredTimestamp(j)>Date.now()-7*86400000?'<span class="pill good">NEW</span>':'')+checkBadgesHtml(j)+applyLink+'</div></div>'+
       '<div class="score">'+(j.type==='manual'?'—':score)+(bonus?'<div class="muted" style="font-size:10px">+'+bonus+' nearby</div>':'')+'</div>'+
       '<div class="industry">'+escapeJobText(industry)+'</div>'+
       '<div>'+escapeJobText(j.location||'—')+'</div>'+
@@ -1561,6 +1702,7 @@ async function enrichJobDetails(j){
       dLocation.textContent=j.location||'—';
       dSalary.textContent=j.salary||'Undisclosed';
       dSource.textContent=j.foundVia||j.sourceDisplay||j.source||d.source||'Unknown';
+      renderChecks(j);
       renderCurrent();
     }
   }catch{}
@@ -1570,6 +1712,8 @@ function openDrawer(id){
   const j=allProfileJobs().find(x=>x.id===id);if(!j)return;activeJobId=id;
   dCompany.textContent=j.company;dTitle.textContent=j.title;dRec.textContent=j.rec;dStatus.textContent=isHidden(j)?'Hidden':isApplied(j)?'Applied':j.status;
   dFit.textContent=j.type==='manual'?'Not scored':practicalFit(j)+'/100';dDomainFit.textContent=j.type==='manual'?'Not scored':(j.domainFit??j.fit)+'/100';dHunter.textContent=j.hunter;dLocation.textContent=j.location;dDate.textContent=formatDate(j.datePosted);dSalary.textContent=j.salary||'Undisclosed';dSource.textContent=j.foundVia||j.sourceDisplay||j.source||'Unknown';
+  const postedUrl=safeUrl(j.applyUrl)||safeUrl(j.sourceUrl);dPostedOn.innerHTML=escapeJobText(postingSiteFor(j))+(postedUrl?' · <a href="'+escapeJobText(postedUrl)+'" target="_blank" rel="noopener">open ad ↗</a>':'');
+  renderChecks(j);
   const domain=domainFromJob(j);const companyUrl=safeUrl(j.companyUrl)||(j.domain?'https://'+j.domain:'');dDomain.innerHTML=domain==='—'?'—':(companyUrl?'<a href="'+companyUrl+'" target="_blank" rel="noopener">'+domain+' ↗</a>':domain);
   const url=safeUrl(j.applyUrl)||safeUrl(j.sourceUrl);dLink.innerHTML=url?'<a href="'+url+'" target="_blank" rel="noopener">Open job ad ↗</a>':'No direct link';
   dPros.innerHTML=(j.pros||[]).map(x=>'• '+x).join('<br>');dCons.innerHTML=(j.cons||[]).map(x=>'• '+x).join('<br>');

@@ -25,9 +25,24 @@ The current version is a static front-end prototype. It demonstrates the intende
 The owner account now has two separate discovery lanes:
 
 - **Fresh ATS scan:** \`scanner/owner_ats.mjs\` reads public employer job-board APIs (Greenhouse and Ashby), not JobSpy. \`.github/workflows/scan-owner-ats.yml\` runs on weekdays and when the scanner is changed. It writes \`data/owner-ats-jobs.json\` with the current listed jobs, first-seen dates, source status, and new-since-last-scan count. A temporary API outage marks retained records "not rechecked" rather than claiming they are open.
-- **Career Ops:** \`careerops/portals.yml\`, \`careerops/export.mjs\` and \`.github/workflows/scan-careerops.yml\` provide additional leads from company boards and Welcome to the Jungle. Its historical results are not independently guaranteed live.
+- **Career Ops:** `careerops/portals.yml`, `careerops/export.mjs` and `.github/workflows/scan-careerops.yml` provide additional leads from Welcome to the Jungle, remote job boards (Himalayas, Remotive, Working Nomads, Jobicy, NoDesk, The Hub) and ~55 employer boards across Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recruitee, Teamtailor and Pinpoint: Tallinn employers, retail/ecommerce and product-data SaaS, hospitality tech, and employers hiring French-speaking or EMEA-remote account roles. Boards were verified against each public ATS API in November 2026. Postings up to 120 days old are kept, because employer boards list only open roles and evergreen roles stay open for months. Results are not independently guaranteed live.
 
 Both feeds load into the **owner** Opportunities view, which deduplicates matching URLs and preserves the original job ID when available to retain local Yes/No decisions. The owner defaults to "Recently discovered". "Posting date" sorts only actual known posting dates; where absent, "Seen" is clearly labeled. The "New this week" and "EU/EMEA remote only" filters are optional.
+
+### Requirement checks and filters
+
+`scanner/requirements.mjs` reads each job ad and extracts neutral facts, each with the sentence it came from:
+
+- work mode (remote / hybrid / on-site) and office days per week
+- languages required or "a plus" (including ads written in German, Dutch, etc.)
+- countries a candidate must live in
+- likely industry
+- hard requirements (years, people management, technical background, sales methods, domain experience)
+- whether the role is renewal-led or new-business-led
+
+The dashboard compares these facts with the active profile's **Requirement checks** settings, in the browser only, so no candidate data is committed. "Hide roles that…" filters remove roles that fail office-days, language, country, industry or gap checks; anything the ad leaves unclear stays visible as "Check". Each job shows where it was posted, and the details panel lists every check with its quote.
+
+Career Ops does not store job-ad text, so `careerops/enrich-descriptions.mjs` reads each new posting once after the scan (ATS API first, then a read-only headless render), caches the text in `data/careerops-jobs.json`, and retries failures after three days. The export keeps only listings Career Ops accepted (`status: added`).
 
 Germany-based remote roles are *discoverable*, not presumed eligible for someone living in Estonia. Country-limited remote vacancies receive a lower score until authorized hiring countries and language requirements are verified.
 

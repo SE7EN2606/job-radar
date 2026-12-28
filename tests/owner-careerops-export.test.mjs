@@ -35,3 +35,41 @@ test('Career Ops export includes Germany remote, rejects Berlin office and diffe
   assert.equal(eu.firstSeenAt,'2026-11-17');
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
 });
+test('Career Ops export keeps only accepted rows and carries over fetched descriptions',()=>{
+ const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'job-radar-export-'));
+ try{
+  fs.mkdirSync(path.join(tmp,'data'),{recursive:true});
+  const today=new Date().toISOString().slice(0,10);
+  const rows=[
+   {url:'https://example.com/a',first_seen:today,portal:'wttj-api',title:'Account Manager',company:'A',status:'added',location:'Remote Europe'},
+   {url:'https://example.com/b',first_seen:today,portal:'wttj-api',title:'Account Manager (Renewals)',company:'B',status:'skipped_title',location:'Remote Europe'},
+   {url:'https://example.com/c',first_seen:today,portal:'wttj-api',title:'Account Manager',company:'C',status:'skipped_location',location:'Remote Europe'},
+   {url:'https://example.com/d',first_seen:today,portal:'wttj-api',title:'Account Manager',company:'D',status:'skipped_age',location:'Remote Europe'}
+  ];
+  fs.writeFileSync(path.join(tmp,'data','scan-history.tsv'),cols.join('\t')+'\n'+rows.map(row).join('\n')+'\n');
+  const output=path.join(tmp,'output.json');
+  const text='Fluency in English and German is required. '.repeat(8);
+  fs.writeFileSync(output,JSON.stringify({jobs:[{applyUrl:'https://example.com/a',description:text,descriptionStatus:'fetched',descriptionCheckedAt:'2026-11-19T00:00:00.000Z'}]}));
+  const res=spawnSync(process.execPath,['careerops/export.mjs',tmp,output],{encoding:'utf-8'});
+  assert.equal(res.status,0,res.stderr);
+  const d=JSON.parse(fs.readFileSync(output,'utf-8'));
+  assert.deepEqual(d.jobs.map(j=>j.company),['A']);
+  assert.equal(d.jobs[0].description,text);
+  assert.equal(d.jobs[0].descriptionStatus,'fetched');
+ }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+});
+test('Career Ops export accepts Europe-wide and worldwide remote formats, not overseas remote',()=>{
+ const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'job-radar-export-'));
+ try{
+  fs.mkdirSync(path.join(tmp,'data'),{recursive:true});
+  const today=new Date().toISOString().slice(0,10);
+  const locs=['Home based - EMEA','Home based - Worldwide','EU/UK - Remote','Anywhere','Remote - US','Home Based - APAC','Estonia - Remote'];
+  const rows=locs.map((location,i)=>({url:'https://example.com/'+i,first_seen:today,portal:'greenhouse-api',title:'Account Manager',company:'C'+i,status:'added',location}));
+  fs.writeFileSync(path.join(tmp,'data','scan-history.tsv'),cols.join('\t')+'\n'+rows.map(row).join('\n')+'\n');
+  const output=path.join(tmp,'output.json');
+  const res=spawnSync(process.execPath,['careerops/export.mjs',tmp,output],{encoding:'utf-8'});
+  assert.equal(res.status,0,res.stderr);
+  const kept=JSON.parse(fs.readFileSync(output,'utf-8')).jobs.map(j=>j.location).sort();
+  assert.deepEqual(kept,['Anywhere','EU/UK - Remote','Estonia - Remote','Home based - EMEA','Home based - Worldwide']);
+ }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+});

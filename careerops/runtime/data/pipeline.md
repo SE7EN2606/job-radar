@@ -873,4 +873,160 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/filhet-allard/jobs/directeur-de-clientele-protection-sociale-h-f_lyon | Filhet-Allard | Directeur de clientèle Protection sociale H/F | Lyon, France | posted: 2026-12-24
 - [ ] https://www.welcometothejungle.com/en/companies/ab-tasty/jobs/account-executive-commercial-france-m-f-d_paris | AB Tasty | Account Executive - Commercial - France M/F/D | Paris, France | posted: 2026-12-25
 
+- [ ] https://job-boards.greenhouse.io/doitintl/jobs/8220745003 | DoiT | Customer Success Manager, PerfectScale | Remote Estonia | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/doitintl/jobs/8220747003 | DoiT | Customer Success Manager, PerfectScale | Remote Sweden | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/wrike/jobs/4762488005 | Wrike | Account Manager L4 (Italian) | Prague | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/wrike/jobs/4764240005 | Wrike | Customer Success Manager | Prague | posted: 2026-12-14
+- [ ] https://careers.teamviewer.com/jobs/8913582-inside-sales-specialist-renewals-italian-spanish-speaking | TeamViewer | Inside Sales Specialist – Renewals (Italian & Spanish Speaking) | Porto, Portugal | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8921443002 | GitLab | Commercial Account Executive, Belux | Remote, France; Remote, Netherlands | posted: 2026-11-05
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8860183002 | GitLab | Senior Account Executive | Remote, Switzerland | posted: 2026-10-02
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8985127002 | GitLab | Senior Renewals Manager - France | Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom | posted: 2026-12-15
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/8330428 | Contentful | Enterprise Account Executive - French (f/h/x) | Paris, France | posted: 2026-10-28
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/8197036 | Contentful | Mid Market Account Executive - France (f/m/d) | Paris, France | posted: 2026-09-11
+- [ ] https://jobs.ashbyhq.com/constructor/22718ba3-3370-4258-892c-373f57248c89 | Constructor | Senior Customer Success Manager - DACH | Remote - Germany · Munich · Remote - France · Remote - Spain · Barcelona · Spain · Remote - Croatia · Zagreb · Croatia · Remote - Poland · Warsaw · Poland · Remote - UK · London · United Kingdom · Remote - EMEA · Remote - Portugal · Lisbon · Portugal | posted: 2026-12-27
+- [ ] https://jobs.ashbyhq.com/constructor/1cc160ee-c10a-440f-af5d-9968b394302c | Constructor | Regional Manager, Customer Success - Southern Europe | Remote - EMEA · United Kingdom · Remote - France · Remote - Spain · Barcelona · Spain · Remote - Portugal · Lisbon · Portugal | posted: 2026-12-28
+- [ ] https://jobs.ashbyhq.com/constructor/69ab5260-237f-4426-991f-be8949170f68 | Constructor | Sr. Customer Success Manager (French Speaking) | Remote - France · Remote - Serbia · Belgrade · Serbia · Remote - Spain · Barcelona · Spain · Remote - Ireland · Dublin · Ireland · Remote - Poland · Warsaw · Poland · Remote - UK · London · United Kingdom · Remote - EMEA · Remote - Portugal · Lisbon · Portugal · Remote - Romania · Bucharest · Romania · Remote - Italy · Milan · Italy | posted: 2026-11-25
+- [ ] https://www.klaviyo.com/careers/jobs/8215625003?gh_jid=8215625003 | Klaviyo | Large Enterprise Account Executive | Paris, FR | posted: 2026-12-10
+- [ ] https://www.klaviyo.com/careers/jobs/8215622003?gh_jid=8215622003 | Klaviyo | Mid Enterprise Account Executive | Paris, FR | posted: 2026-12-10
+- [ ] https://apply.workable.com/j/F93C278CCD | Lengow | Account Executive | Paris, France | posted: 2026-12-04
+- [ ] https://apply.workable.com/j/FA01CA5118 | Lengow | Account Manager | Nantes, France · Paris, France | posted: 2026-12-21
+- [ ] https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4 | Duvo | Senior Account Executive (UK & Nordics - Remote) | EU/UK - Remote · European Union | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/duvo/bd950a82-07da-46fa-ac1a-a42826f55964 | Duvo | Senior Account Executive (CEE - Prague) | Prague · Czech Republic · Remote | posted: 2026-11-30
+- [ ] https://jobs.lever.co/contentsquare/36ec2517-8855-4fd6-92bf-deb0609a5e0f | Contentsquare | Enterprise Account Manager, France | Paris Area, France | posted: 2026-11-05
+- [ ] https://www.sentinelone.com/jobs/?gh_jid=8213953003 | SentinelOne | Deployment Customer Success Manager (Implementation Success Specialist) | Prague, Czech Republic | posted: 2026-11-26
+- [ ] https://www.sentinelone.com/jobs/?gh_jid=7992631003 | SentinelOne | Enterprise Account Executive | Sweden | posted: 2026-10-06
+- [ ] https://www.sentinelone.com/jobs/?gh_jid=8229504003 | SentinelOne | Sr. Channel Account Executive | Sweden | posted: 2026-12-16
+- [ ] https://apply.workable.com/j/8B353D663F | Learnlight | Senior Strategic Account Manager (Remote) | Paris, France | posted: 2026-11-10
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/87bce6cb-99e0-4f47-b91f-80bee7f28a2c | Lightspeed | Strategic Account Executive (French and English speaking) | Paris · France | posted: 2026-09-11
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/f4d17b29-25ec-48c4-95ff-d52998cf6a14 | Lightspeed | Field Account Executive | Montpellier · France | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/d0c66c05-6183-4aef-b938-ad61b03c0bed | Lightspeed | Senior Account Executive, Payments (French & English speaking) | Paris · France | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/94799986-16cf-48b0-b266-c77303d6b8f8 | Lightspeed | Field Account Executive | Lyon · France | posted: 2026-11-18
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/a7ab1091-4c2e-481e-a288-5854e4e4878e | Lightspeed | Account Manager (French and English Speaking) | Paris · France | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/5ead0cff-7e4a-4490-9639-cbce0ece19b6 | Lightspeed | Strategic Account Manager - Enterprise Hospitality (Paris) | Paris · France | posted: 2026-10-19
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/c6842063-e894-41e3-aca7-0e4ad97b5017 | Lightspeed | Strategic Account Manager – Enterprise Hospitality (Lyon) | Lyon · France · Remote | posted: 2026-11-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/665eb96e-6611-4b1c-bf57-c5b2f07e7833 | Lightspeed | Field Account Executive | Toulouse · France | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/6d9f6053-7aed-4009-9fa1-ddfdfb25b22a | Lightspeed | Field Account Executive, Hotels | Bordeaux · France | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/be029f63-e9d9-41bc-b417-a15a8c0f621a | Lightspeed | Field Account Executive, Hotels | Lyon · France | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/b12ac193-d5cc-43b5-813d-3fed5fa55940 | Lightspeed | Field Account Executive, Hotels | Marseille · France · Nice | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/ae1df0cb-3c5b-4ee7-9d36-5295f38ed058 | Lightspeed | Field Account Executive | Biarritz · France | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/700558dd-2be4-49ba-bf3c-7ee485418bca | Lightspeed | Field Account Executive | Bordeaux · France · Remote | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/34541f9d-3818-4530-96bb-6a2ef098c900 | Lightspeed | Field Account Executive | Nantes · France | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/lightspeedhq/bee6fc50-91e9-4a2b-af87-4090da9c3a09 | Lightspeed | Field Account Executive | Strasbourg · France | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/pleo/2ae24646-244d-47af-84be-975c184a1db5 | Pleo | Business Application Specialist (Customer Success & Support) | Lisbon · Madrid | posted: 2026-12-15
+- [ ] https://jobs.sendcloud.com/jobs/8944521-partner-manager-france | Sendcloud | Partner Manager France | Paris, France | posted: 2026-12-24
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8208041003?gh_jid=8208041003 | Celonis | Account Executive - Cross Industries | Remote, Switzerland | posted: 2026-11-18
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8042632003?gh_jid=8042632003 | Celonis | Account Executive - Cross Industries | Zürich, Switzerland | posted: 2026-11-18
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8236896003?gh_jid=8236896003 | Celonis | Account Executive Italy | Milan, Italy | posted: 2026-12-16
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7986246003?gh_jid=7986246003 | Celonis | Sales Director Italy | Milan, Italy | posted: 2026-09-04
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7988718003?gh_jid=7988718003 | Celonis | Sales Director Nordics | Stockholm, Sweden | posted: 2026-09-09
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8218125003?gh_jid=8218125003 | Celonis | Senior Account Executive Life Sciences & Pharma | Paris, France | posted: 2026-11-27
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7988891003?gh_jid=7988891003 | Celonis | Strategic Account Executive - Manufacturing | Zürich, Switzerland | posted: 2026-09-22
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8002500003?gh_jid=8002500003 | Celonis | Strategic Account Executive - Manufacturing | Remote, Switzerland | posted: 2026-09-22
+- [ ] https://jobs.lever.co/pigment/91e304ab-a5f3-444f-b36b-9ff4df62c170 | Pigment | Customer Success Manager, Scaled Team | London or Paris | posted: 2026-12-15
+- [ ] https://jobs.lever.co/pigment/fc760af0-c6b3-4840-b719-872168de878c | Pigment | Enterprise Account Executive - Nordics | Stockholm | posted: 2026-10-06
+- [ ] https://jobs.lever.co/pigment/e6f34c1d-c0c2-4c89-a8a7-050ec047cf86 | Pigment | Senior Customer Success Operations Manager | Paris | posted: 2026-09-04
+- [ ] https://himalayas.app/companies/vicarius/jobs/account-executive-emea-eu-based?utm_source=api | Vicarius | Account Executive – EMEA (EU-Based) | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/account-manager-europe_paris | muchbetter.ai | Account Manager Europe | Paris, France | 42000-50000 EUR | posted: 2026-11-12
+- [ ] https://www.welcometothejungle.com/en/companies/trustpair/jobs/senior-account-manager-emea-m-f-mx_paris_TRUST_1w5l4d8 | Trustpair | Senior Account Manager EMEA M/F/Mx | Paris, France | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/palo-alto-networks-1/jobs/strategic-identity-account-manager_paris_5uwtafmd | Palo Alto Networks | Strategic Identity Account Manager | Paris, France | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/palo-alto-networks-1/jobs/commercial-identity-account-manager-france_paris_ssq3iaco | Palo Alto Networks | Commercial Identity Account Manager (France) | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/episto/jobs/business-developper-f-h_paris | Episto | Account Manager F/H | Paris, France | 45000-60000 EUR | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/cloudera/jobs/senior-sales-account-manager_paris_rzn6nk7a | Cloudera | Senior Sales Account Manager | Paris, France, Remote | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/stormshield/jobs/strategic-partner-account-manager-f-h_paris | Stormshield | Strategic Partner Account Manager F/H | Paris, France | posted: 2026-11-27
+- [ ] https://www.welcometothejungle.com/en/companies/youtrust/jobs/team-lead-account-manager_paris_YOUTR_dRgymd7 | Youtrust | Team Lead Account Manager | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/ovh/jobs/account-manager-isv-m-w-n_toulouse | OVHcloud | Account Manager ISV M/W/N | Toulouse, France | posted: 2026-11-27
+- [ ] https://www.welcometothejungle.com/en/companies/joseph-joseph/jobs/national-account-manager_paris_4nu77y72 | Joseph Joseph | National Account Manager | Paris, France | posted: 2026-11-21
+- [ ] https://www.welcometothejungle.com/en/companies/episto/jobs/key-account-manager-f-h_paris | Episto | Key Account Manager F/H | Paris, France | 65000-75000 EUR | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/choose/jobs/key-account-manager-vivier-de-talents_paris | Choose | Key Account Manager (vivier de talents) | Paris, France | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/lya-protect/jobs/be5e0bcd-55cb-4aec-9ab9-757bf3fa1644 | Lya Protect | Key Account Manager – Mutuelles & Grand Courtage (H/F) | Lyon, France | posted: 2026-09-24
+- [ ] https://www.welcometothejungle.com/en/companies/madtech/jobs/testk-account-manager-grands-comptes-saas-b2b_paris | Klara | Account Manager Grands Comptes — SaaS B2B | Paris, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/pappers/jobs/business-developer-h-f-chez-pappers_paris_HELLO_gxVaQP7 | Pappers | Account manager chez Pappers Justice | Paris, France | 40000-55000 EUR | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/numspot/jobs/senior-account-manager-grands-comptes-f-h_courbevoie | NUMSPOT | Senior Account Manager, Grands Comptes Stratégique - F/H | Courbevoie, France | posted: 2026-11-03
+- [ ] https://www.welcometothejungle.com/en/companies/peripass/jobs/account-executive-france_paris_u6mrn6ev | Peripass | Account Executive (France) | Paris, France, Remote | posted: 2026-10-12
+- [ ] https://www.welcometothejungle.com/en/companies/cyera/jobs/regional-sales-director-france-majors_paris_pwwcsfcj | Cyera | Regional Sales Director (France, Majors) | Paris, France | posted: 2026-10-06
+- [ ] https://www.welcometothejungle.com/en/companies/ideals-1/jobs/enterprise-account-executive-key-accounts-stockholm_stockholm_lk3llwpw | Ideals | Founding Enterprise Account Executive (Stockholm) | Stockholm, Sweden | posted: 2026-10-07
+- [ ] https://www.welcometothejungle.com/en/companies/ideals-1/jobs/enterprise-account-executive-paris_paris_hgv7rqzz | Ideals | Enterprise Account Executive - Paris | Paris, France | posted: 2026-09-24
+- [ ] https://www.welcometothejungle.com/en/companies/ideals-1/jobs/account-executive-corporate-zurich_zurich_nsmzfwtj | Ideals | Enterprise Account Executive - Zurich | Zürich, Switzerland, Remote | posted: 2026-09-19
+- [ ] https://www.welcometothejungle.com/en/companies/yesparkgroup/jobs/partner-success-manager-confirme-f-h-nb_paris | Yespark Group | Partner Success Manager - Confirmé - F/H/NB | Paris, France | 34000-35000 EUR | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/doctrine/jobs/manager-csm_paris | Doctrine | Manager CSM | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/safran-aircraft-engines/jobs/customer-support-manager-csm-f-h_corbeil-essonnes | Safran Aircraft Engines | Customer Support Manager (CSM) F/H | Corbeil-Essonnes, France | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/inqom/jobs/partner-success-manager-h-f_paris_INQOM_k3xVKPe | Inqom | Partner Success Manager (H/F) | Paris, France, Remote | 40000-45000 EUR | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/inqom/jobs/lead-partner-sucess-manager_paris_INQOM_lXQ8AoK | Inqom | Lead Partner Success Manager | Paris, France, Remote | 50000-55000 EUR | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/dream-catcher-sales/jobs/customer-community-success-manager-csm-martech-h-f_paris | Dream Catcher Sales | Customer & Community Success Manager / CSM / MarTech (H/F) | Paris, France | 50000-65000 EUR | posted: 2026-12-09
+- [ ] https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/partner-success-manager-gsi_paris | Mistral Ai | Partner Success Manager, GSI | Paris, France | posted: 2026-12-05
+- [ ] https://www.welcometothejungle.com/en/companies/yanport/jobs/account-manager-grands-comptes-data-immobiliere-f-h_paris | Yanport | Account Manager Grands Comptes, Data immobilière (F/H) | Paris, France | 60000-67000 EUR | posted: 2026-11-30
+- [ ] https://www.welcometothejungle.com/en/companies/coface/jobs/responsable-de-comptes-cgs_bois-colombes_COFAC_KgRyLGN | Coface | Responsable de comptes CGS | Bois-Colombes, France | posted: 2026-11-05
+- [ ] https://www.welcometothejungle.com/en/companies/muchbetter-ai/jobs/account-manager_paris_MUCHB_7OMzwo3 | muchbetter.ai | Account Manager | Paris, France | 42000-50000 EUR | posted: 2026-11-12
+- [ ] https://www.welcometothejungle.com/en/companies/mayday/jobs/614a9e91-0a08-423c-bab6-6425c9df08c4 | Mayday (Part of USU) | Account Manager | Paris, France | 80000-110000 EUR | posted: 2026-12-10
+- [ ] https://www.welcometothejungle.com/en/companies/tomorro/jobs/csm-enterprise_paris | Tomorro | CSM Enterprise | Paris, France | 56000-75000 EUR | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/azira/jobs/candidature-spontanee-account-manager-fr_paris | Azira | Candidature spontanée : Account Manager FR | Paris, France | posted: 2026-11-28
+- [ ] https://www.welcometothejungle.com/en/companies/klox/jobs/account-manager-culture-edition_paris_KLOX_wqrYb48 | Klox | CDI - Responsable de clientèle / Account Manager / Chef(fe) de Projet - Confirmé(e) - Secteur Éducation | Paris, France | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/mediaperformances/jobs/cdi-account-manager-h-f_courbevoie_MDIAP_a5dqOwY | Médiaperformances | CDI - Account Manager - H/F | Courbevoie, France | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager-banque-assurances_paris_CAPGE_ky50DrZ | Capgemini | Account Manager Banque-Assurances | Paris, France | posted: 2026-12-07
+- [ ] https://www.welcometothejungle.com/en/companies/agencegust-com/jobs/directeur-trice-de-clientele-senior-structuration_paris | Agence Gust | Account Manager Social Media / influence | Paris, France | 35000-39000 EUR | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/rise-up/jobs/account-manager_paris_RU_ArLwAQd | Rise Up | Account Manager | Paris, France | 90000 EUR | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/innovorder/jobs/account-manager-developpement-portefeuille-h-f_paris_INNOV_x2RWQMY | Innovorder | Account Manager – Développement Portefeuille (H/F) | Paris, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/swile/jobs/account-manager-mid-market-idf_paris | Swile | Account Manager Mid-Market (IDF) | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/tdi/jobs/account-manager-h-f_bassussarry | TDI | Account Manager H/F | Bassussarry, France | 50000-55000 EUR | posted: 2026-12-11
+- [ ] https://www.welcometothejungle.com/en/companies/groupe-credit-agricole/jobs/client-relationship-manager-asset-servicing-h-f_montrouge_CA_40ZxqYl | Crédit Agricole | Client Relationship Manager - Asset servicing H/F | Montrouge, France | posted: 2026-11-26
+- [ ] https://www.welcometothejungle.com/en/companies/ceetadel/jobs/directeur-de-clientele-rp-tourisme-h-f_nantes | CEETADEL | Directeur de clientèle RP Tourisme H/F | Nantes, France | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/telnyx/jobs/founding-account-executive-france_paris_vp5h5dfh | Telnyx | Founding Account Executive (France) | Paris, France | posted: 2026-09-27
+- [ ] https://www.welcometothejungle.com/en/companies/recruitee/jobs/account-executive_amsterdam_wviakuo4 | Recruitee | Account Executive (France) | Paris, France | 55000-70000 EUR | posted: 2026-11-19
+- [ ] https://www.welcometothejungle.com/en/companies/savour/jobs/cdi-account-manager-foodtech_marseille_SAVOU_XaLeMVd | Savour | 🇫🇷 CDI Account Manager - Foodtech 🇫🇷 | Marseille, France | 33000-100000 EUR | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/globe-groupe/jobs/account-manager-retail-gsb-gss-h-f_neuilly-sur-seine_GGF_8pPDG01 | GLOBE GROUPE FRANCE | Account Manager Retail GSB / GSS - H/F | Neuilly-sur-Seine, France | 46000-55000 EUR | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/mediarithmics/jobs/account-management-lead_paris | mediarithmics | Account Management Lead | Paris, France | posted: 2026-11-18
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager-aerospace-defense_toulouse | Capgemini | Account Manager aerospace & defense | Cornebarrieu, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/palo-alto-networks-1/jobs/major-account-manager_paris_f6ukfbcu | Palo Alto Networks | Major Account Manager | Paris, France, Remote | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/cyera/jobs/associate-customer-success-engineer_paris_rfm632fx | Cyera | Associate Customer Success Engineer | Paris, France | posted: 2026-09-27
+- [ ] https://www.welcometothejungle.com/en/companies/360learning/jobs/client-success-partner-enterprise_paris_360LE_7LKbeG3 | 360Learning | Client Success Partner - Enterprise | Paris, France, Remote | posted: 2026-11-21
+- [ ] https://www.welcometothejungle.com/en/companies/aikido/jobs/account-executive-enterprise-france_paris_r4a62lyb | Aikido | Account Executive (Enterprise France) | Paris, France, Remote | posted: 2026-09-03
+- [ ] https://www.welcometothejungle.com/en/companies/cohere/jobs/customer-success-manager-public-sector-defense_fr_xpll6zpm | Cohere | Customer Success Manager (Public Sector & Defense) | Paris, France, Remote | posted: 2026-09-02
+- [ ] https://www.welcometothejungle.com/en/companies/simplebo/jobs/account-manager-h-f_paris | Simplébo | Sales - Account Manager (F/H/X) | Paris, France | 34000-37000 EUR | posted: 2026-12-03
+- [ ] https://www.welcometothejungle.com/en/companies/ibanfirst/jobs/institutional-sales-account-manager_paris | iBanFirst | Institutional Sales & Account Manager | Paris, France | posted: 2026-12-02
+- [ ] https://www.welcometothejungle.com/en/companies/nomadia/jobs/sales-account-manager-fidelisation-et-developpement-des-clients-fsm-et-delivery-h-f_paris | Nomadia | Account Manager | Paris, France | posted: 2026-11-26
+- [ ] https://www.welcometothejungle.com/en/companies/highco-group/jobs/sales-account-manager-f-h_paris | HIGHCO | Sales Account Manager (F/H) | Paris, France | posted: 2026-10-30
+- [ ] https://www.welcometothejungle.com/en/companies/joko/jobs/account-manager-online-business_paris | Joko | Account Manager (Online Business) | Paris, France | 65900-80000 EUR | posted: 2026-12-26
+- [ ] https://www.welcometothejungle.com/en/companies/choose/jobs/account-manager-vivier-de-talents_paris | Choose | Account Manager (vivier de talents) | Paris, France | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/onepilot/jobs/customer-care-account-manager-h-f_paris | Onepilot | Customer Care Account Manager | Paris, France | 36000-42000 EUR | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/recept-ai/jobs/account-manager_paris | Recept AI | Account Manager | Paris, France | 55000-70000 EUR | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/deliveroo/jobs/account-manager-bordeaux-cdi_bordeaux_DELIV_Vd7Rare | Deliveroo | Account Manager - Bordeaux (CDI) | Bordeaux, France | posted: 2026-12-23
+- [ ] https://www.welcometothejungle.com/en/companies/evaneos/jobs/account-manager_paris_EVANE_Yze0PV1 | Evaneos | Account Manager - Asia/Pacific destinations | Paris, France | 44000-50000 EUR | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/moka-care/jobs/consultant-account-manager-h-f_paris | moka.care | Consultant & Account Manager (H/F) | Paris, France | 45200-54200 EUR | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/lynkus/jobs/business-developer-account-manager-h-f_paris | Lynkus | Account Manager (H/F) | Paris, France | posted: 2026-12-23
+- [ ] https://www.welcometothejungle.com/en/companies/klox/jobs/account-manager-csm-musique-sport-culture-stage_paris | Klox | CDI - Account Manager Sport H/F | Paris, France | posted: 2026-12-24
+- [ ] https://www.welcometothejungle.com/en/companies/auto1/jobs/account-manager-automobile-h-f_chatillon_nkjhzyid | AUTO1 Group | Account Manager Automobile (H/F) | Châtillon, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/deliveroo/jobs/account-manager-paris-sud-est-cdi_paris | Deliveroo | Account Manager - Paris Sud Est - CDI | Paris, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/ringover-group/jobs/account-manager-french-market-saas_montrouge | RINGOVER GROUP | Account Manager – French Market / SaaS | Montrouge, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/ficha/jobs/account-manager-f-h_paris | Ficha | Account Manager (F/H) | Paris, France | 45000-52000 EUR | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/nxo-france/jobs/account-manager-h-f_mulhouse_NF_R6V14pm | NXO France | Account Manager H/F | Mulhouse, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/nxo-france/jobs/account-manager-h-f_saint-priest_NF_mzV5dQN | NXO France | Account Manager H/F | Saint-Priest, France | posted: 2026-12-22
+- [ ] https://www.welcometothejungle.com/en/companies/nxo-france/jobs/account-manager-h-f_puteaux_NF_dwq9qJz | NXO France | Account Manager H/F | Puteaux, France | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/agorastore-1/jobs/cdd-account-manager-h-f_montreuil | Agorastore | Account Manager EQP CDI - H/F | Montreuil, France | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/mediaperformances/jobs/cdi-account-manager-retail-h-f_courbevoie | Médiaperformances | CDI - Account Manager (retail) - H/F | Courbevoie, France | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/carb0n/jobs/cdi-green-asset-manager-paris_paris | Carb0n | CDI - Account Manager / Immobilier & performance énergétique - Paris | Paris, France | 40000-50000 EUR | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/tomorro/jobs/account-manager-csm-mid-market-french-spanish-speaking-based-in-paris_paris | Tomorro | Account Manager / CSM Mid-Market - French & Spanish speaking (based in Paris) | Paris, France | 52000-70000 EUR | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/klox/jobs/cdi-account-manager-culture-patrimoine-h-f_paris | Klox | CDI - Account Manager Culture & Patrimoine (H/F) | Paris, France | posted: 2026-12-21
+- [ ] https://www.welcometothejungle.com/en/companies/equativ/jobs/account-manager-cee_warsaw | Equativ | Account Manager CEE | Warsaw, Poland | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/open/jobs/account-manager-h-f_orleans | Open | Account Manager H/F | Orleans, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/nxo-france/jobs/account-manager-secteur-public-h-f_puteaux_NF_qRaVqbG | NXO France | Account Manager Secteur Public H/F | Puteaux, France | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/revio/jobs/e9fea9c2-8bd6-4b74-81ec-ae3953bae7da | Revio | Founding Account Manager | Paris, France | 50000-70000 EUR | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/up-coop/jobs/account-manager-gennevilliers-h-f_gennevilliers_UPCOO_a8JLyr | Upcoop | Account manager Gennevilliers H/F | Gennevilliers, France | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/yavin/jobs/alternance-qa-analyst-and-technical-support-specialist_paris | Yavin | Account Manager Onboarding - CDI | Paris, France | posted: 2026-12-18
+- [ ] https://www.welcometothejungle.com/en/companies/safran/jobs/customer-account-manager-f-h_gonfreville-l-orcher | Safran | Customer Account Manager F/H | Gonfreville-l'Orcher, France | posted: 2026-12-17
+- [ ] https://www.welcometothejungle.com/en/companies/inqom/jobs/account-manager-smb-marche-des-cabinets-d-expertise-comptable_paris | Inqom | Account Manager SMB – Marché des Cabinets d'Expertise Comptable | Paris, France | posted: 2026-12-14
+- [ ] https://www.welcometothejungle.com/en/companies/thales/jobs/account-manager-is-it-h-f_velizy-villacoublay | Thales | Account Manager IS-IT H/F | Vélizy-Villacoublay, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/savour/jobs/account-manager-uk_marseille_SAVOU_kqObpkK | Savour | 🇬🇧 Account manager - UK 🇬🇧 | Marseille, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/lightspeed/jobs/account-manager-french-and-english-speaking_paris_LIGHT_PxdXRVx | Lightspeed | Account Manager (French and English Speaking) | Paris, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager-secteur-public_issy-les-moulineaux_CAPGE_5ALAP9L | Capgemini | Account Manager Secteur Public | Issy-les-Moulineaux, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager_issy-les-moulineaux_CAPGE_56wZqR2 | Capgemini | Account Manager | Issy-les-Moulineaux, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager_lyon_CAPGE_eQY6aYm | Capgemini | Account Manager | Lyon, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager_rouen_CAPGE_1jyw5QM | Capgemini | Account Manager | Rouen, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/capgemini/jobs/account-manager_strasbourg_CAPGE_237x33O | Capgemini | Account Manager | Strasbourg, France | posted: 2026-12-16
+- [ ] https://www.welcometothejungle.com/en/companies/coface/jobs/account-manager-courtage_bois-colombes_COFAC_9yadw21 | Coface | Account Manager courtage | Bois-Colombes, France | posted: 2026-12-15
+- [ ] https://www.welcometothejungle.com/en/companies/pluxee-france/jobs/cdi-account-manager-h-f-strasbourg_strasbourg | Pluxee France | CDI - Account Manager H/F - Strasbourg | Strasbourg, France | posted: 2026-12-15
+- [ ] https://thehub.io/jobs/69852f6fb8b8044ba2d6ed6f | Mercell | Join our Customer Success Manager (Supply Side) teams! | Stockholm, Sweden
+- [ ] https://thehub.io/jobs/698e724266c048c300d549c5 | Mercell | Join our Customer Success Manager (Buy Side) teams! | Stockholm, Sweden
+- [ ] https://thehub.io/jobs/69e8104a616294ee691c093f | Performativ | \[Capital Markets\] Senior Account Executive for the next-gen of Portfolio Management Systems (Switzerland) | Switzerland, Remote
+- [ ] https://thehub.io/jobs/67cb8914f3dc89092ba40ac8 | Tendium | Finnish Speaking Account Executive | Stockholm, Sweden, Remote
+
 ## Processed

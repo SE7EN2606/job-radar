@@ -540,7 +540,7 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
  <label>Excluded work locations<textarea id="pExcluded" rows="3"></textarea></label>
  <label>Minimum annual base salary (€)<input id="pSalary" type="number" min="0" step="1000"></label>
  <label>Search requirements / hard exclusions<textarea id="pRules" rows="4"></textarea></label><label>Candidate evaluation instructions (used AFTER discovery, not as search keywords)<textarea id="pPrompt" rows="9" placeholder="How to judge experience and mandatory requirements once jobs are found"></textarea></label></div>
- <div class="section" id="cvMaster"><h3>CV master</h3><p class="muted">The full CV used in every application brief. Kept in this browser, never sent to GitHub. Profile export includes it.</p><div class="toolbar" style="justify-content:flex-start"><label class="btn ghost" for="cvPdfFile">Load from PDF</label><input type="file" id="cvPdfFile" accept="application/pdf,.pdf" onchange="loadCvPdf(this.files&&this.files[0])" style="max-width:240px"></div><p id="cvStatus" role="status" class="muted" style="font-size:12px"></p><div class="profileFields"><label style="grid-column:1/-1">CV text<textarea id="pCv" rows="12" placeholder="Load your CV from PDF or paste it here, then press Save preferences"></textarea></label></div></div>
+ <div class="section" id="cvMaster"><h3>CV master</h3><p class="muted">The full CV used in every application brief. Kept in this browser, never sent to GitHub. Profile export includes it.</p><div class="toolbar" style="justify-content:flex-start"><label class="btn ghost" for="cvPdfFile">Load from PDF</label><input type="file" id="cvPdfFile" accept="application/pdf,.pdf" onchange="loadCvPdf(this.files&&this.files[0])" style="max-width:240px"></div><p id="cvStatus" role="status" class="muted" style="font-size:12px"></p><div class="profileFields"><label>Email printed on the CV<input id="pContactEmail" type="email" autocomplete="email" maxlength="160"></label><label>Phone printed on the CV<input id="pContactPhone" type="tel" autocomplete="tel" maxlength="40"></label><label style="grid-column:1/-1">CV text<textarea id="pCv" rows="12" placeholder="Load your CV from PDF or paste it here, then press Save preferences"></textarea></label></div></div>
  <div class="section" id="requirementSettings"><h3>Requirement checks</h3><p class="muted">Each job ad is checked against these answers to hide roles you can't take and list gaps. Stored in this browser only.</p><div class="profileFields">
   <label>Languages you speak, with level<input id="pLanguages" placeholder="French: native; English: fluent; German: elementary" maxlength="300"></label>
   <label>Cities where you can work on-site or hybrid<input id="pOnsiteCities" placeholder="e.g. Tallinn" maxlength="300"></label>
@@ -743,8 +743,8 @@ function suggestedApplicationAnswer(label,j){
   if(/website/.test(q)) return {answer:'Optional — leave blank unless you want to add a personal site',status:'OPTIONAL'};
   if(/first name/.test(q)) return {answer:'Gregory',status:'READY'};
   if(/last name/.test(q)) return {answer:'Busnel',status:'READY'};
-  if(/^email/.test(q)) return {answer:'greg.busnel@icloud.com',status:'READY'};
-  if(/^phone/.test(q)) return {answer:'+33.7.81.70.88.72',status:'READY'};
+  if(/^email/.test(q)) return contactAnswer('email');
+  if(/^phone/.test(q)) return contactAnswer('phone');
   return {answer:'Review manually',status:'REVIEW'};
 }
 
@@ -859,7 +859,7 @@ async function importSearchFromLink(){
 function localProfileState(){try{const p=JSON.parse(localStorage.getItem('jobRadarProfileState_'+activeProfileId)||'{}');return {hidden:Array.isArray(p.hidden)?p.hidden:[],applied:Array.isArray(p.applied)?p.applied:[]}}catch{return {hidden:[],applied:[]}}}
 function saveLocalProfileState(){localStorage.setItem('jobRadarProfileState_'+activeProfileId,JSON.stringify(state))}
 const PROFILE_FIELDS={pName:'name',pRoles:'roles',pExperience:'experience',pLocations:'locations',pHomeCity:'homeCity',pExcluded:'excluded',pSalary:'salary',pRules:'rules',pPrompt:'searchPrompt',pLinkedIn:'linkedinUrl',pLinkedinText:'linkedinProfileText',
- pLanguages:'languages',pOnsiteCities:'onsiteCities',pRemoteCountries:'remoteCountries',pPreferredIndustries:'preferredIndustries',pCv:'cvText',pExcludedIndustries:'excludedIndustries',pYears:'yearsExperience',pManaged:'managedPeople',pTechnical:'technicalBackground',pMethods:'salesMethods',pSkillsHave:'skillsHave',pSkillsLacking:'skillsLacking'};
+ pLanguages:'languages',pOnsiteCities:'onsiteCities',pRemoteCountries:'remoteCountries',pPreferredIndustries:'preferredIndustries',pCv:'cvText',pContactEmail:'contactEmail',pContactPhone:'contactPhone',pExcludedIndustries:'excludedIndustries',pYears:'yearsExperience',pManaged:'managedPeople',pTechnical:'technicalBackground',pMethods:'salesMethods',pSkillsHave:'skillsHave',pSkillsLacking:'skillsLacking'};
 function renderProfileSettings(){
  const el=document.getElementById('profileSelect'),top=document.getElementById('topProfileSelect');
  el.replaceChildren();if(top)top.replaceChildren();
@@ -1510,7 +1510,7 @@ function ownerCvText(){
  const out=[];
  const recorder={getNumberOfPages:()=>1,setPage(){},addPage(){},setFont(){},setFontSize(){},setFillColor(){},setTextColor(){},setDrawColor(){},setLineWidth(){},rect(){},line(){},link(){},textWithLink(v){out.push(String(v))},getTextWidth:v=>String(v).length*4,splitTextToSize:v=>[String(v)],text(v){out.push(...[].concat(v).map(String))},save(){}};
  try{generateAtsPdf({company:'',title:'',type:'growth',tailored:{headline:MASTER_CV.headline,summary:MASTER_CV.summary,changes:[]}},recorder)}catch(e){console.warn('CV text',e);return ''}
- const contact=Object.values(getPdfContact());
+ const contact=Object.values(getPdfContact()).filter(Boolean);
  return out.map(x=>x.trim()).filter(x=>x&&x!=='•'&&!contact.some(c=>x.includes(c))).join('\n');
 }
 function cvForBrief(){const own=String(profile().cvText||'').trim();return own||(activeProfileId==='owner'?ownerCvText():'')}
@@ -1523,7 +1523,7 @@ async function copyApplicationBrief(){
  await copyText(matchLib.applicationBrief(j,jobCheck(j)?.result,cv,ad),'Brief copied. Paste it into Claude.'+(cv?'':' Your CV is missing: add it under CV Master.')+(ad?'':' The ad text was not collected, so paste the ad too.'));
 }
 async function quickLetter(){await tailor(true);const j=allProfileJobs().find(x=>x.id===activeJobId);if(j?.tailored)await copyText(j.tailored.cover,'Letter copied. Read it before you send it.')}
-async function quickCv(){await tailor(true);const j=allProfileJobs().find(x=>x.id===activeJobId);if(j?.tailored){generateAtsPdf();kitSay('CV downloaded. Check it before you send it.')}}
+async function quickCv(){await tailor(true);const j=allProfileJobs().find(x=>x.id===activeJobId);if(j?.tailored){generateAtsPdf();const c=getPdfContact();kitSay(c.email&&c.phone?'CV downloaded. Check it before you send it.':'CV downloaded WITHOUT your '+[!c.email&&'email',!c.phone&&'phone'].filter(Boolean).join(' and ')+'. Add them under CV Master, then download again.')}}
 function showCvMaster(e){if(e)e.preventDefault();showSettings();document.getElementById('cvMaster').scrollIntoView({block:'start'});const t=document.getElementById('pCv');if(!t.value&&activeProfileId==='owner'){t.value=ownerCvText();document.getElementById('cvStatus').textContent='Filled from the CV built into this site. Check it, edit it, then press Save preferences.'}}
 async function readPdfText(file){
  if(!window.pdfjsLib){const script=document.createElement('script');script.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';await new Promise((ok,fail)=>{script.onload=ok;script.onerror=()=>fail(Error('PDF reader unavailable'));document.head.appendChild(script)})}
@@ -2061,10 +2061,12 @@ async function tailor(quiet=false){
 }
 
 async function copyTailor(){await navigator.clipboard.writeText(tailorText.textContent)}
+function contactAnswer(key){const v=getPdfContact()[key];return v?{answer:v,status:'READY'}:{answer:'Add your '+key+' under CV Master.',status:'MANUAL'}}
 function getPdfContact(){
   return {
-    email:'greg.busnel@icloud.com',
-    phone:'+33.7.81.70.88.72',
+    // Entered by the user in CV Master and kept in this browser: this file is public.
+    email:String(profile().contactEmail||'').trim(),
+    phone:String(profile().contactPhone||'').trim(),
     linkedin:'https://www.linkedin.com/in/greg-b'
   };
 }

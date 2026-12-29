@@ -55,7 +55,16 @@ try{
  if(!today.includes('Mock IT Germany')||today.includes('Mock IT France')||today.includes('Mock IT USA'))throw Error('Digest wrong: '+today);
  const brief=await page.evaluate(()=>{const j=allProfileJobs().find(x=>x.id==='ownerats-testeu');return matchLib.applicationBrief(j,jobCheck(j).result,cvForBrief(),'')});
  if(!brief.includes('Productsup')&&!brief.includes('ProductsUp'))throw Error('Brief is missing the CV');
- if(/@icloud|\+33/.test(brief))throw Error('Brief must not include contact details');
+ // Contact details live in the browser profile only: in the PDF, never in the brief or the page source.
+ const contact=await page.evaluate(async()=>{
+  const before=getPdfContact(),p=profile();p.contactEmail='mock@example.com';p.contactPhone='+000 111 222';
+  const j=allProfileJobs().find(x=>x.id==='ownerats-testeu');
+  const out={before,after:getPdfContact(),cv:ownerCvText(),share:JSON.stringify(publicSearchProfile()),brief:matchLib.applicationBrief(j,jobCheck(j).result,cvForBrief(),'')};
+  delete p.contactEmail;delete p.contactPhone;out.source=await (await fetch('/index.html')).text();return out});
+ if(contact.before.email||contact.before.phone)throw Error('Contact details must not ship with the page');
+ if(contact.after.email!=='mock@example.com'||contact.cv.length<2000)throw Error('Contact fields broke the CV');
+ for(const k of ['cv','share','brief'])if(contact[k].includes('mock@example.com')||contact[k].includes('+000 111 222'))throw Error('Contact details leaked into '+k);
+ if(/[\w.]+@(?:icloud|gmail|outlook|hotmail)\.\w+/.test(contact.source))throw Error('Personal email in the page source');
  // An expired token keeps the decision and explains itself instead of an alert.
  await page.route('**/api/state',route=>route.request().method()==='POST'?route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({code:'token_expired',error:'Token no longer valid'})}):route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({hidden:[],applied:[]})}));
  await page.evaluate(()=>dismissJob('ownerats-testeu'));

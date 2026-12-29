@@ -1029,4 +1029,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://thehub.io/jobs/69e8104a616294ee691c093f | Performativ | \[Capital Markets\] Senior Account Executive for the next-gen of Portfolio Management Systems (Switzerland) | Switzerland, Remote
 - [ ] https://thehub.io/jobs/67cb8914f3dc89092ba40ac8 | Tendium | Finnish Speaking Account Executive | Stockholm, Sweden, Remote
 
+- [ ] https://jobicy.com/jobs/172993-technical-account-manager | HackerOne | Technical Account Manager | EMEA | posted: 2026-12-29
+- [ ] https://www.welcometothejungle.com/en/companies/obypay/jobs/sales-senior-account-executive_paris | Obypay | Sales - Senior Account Executive | Paris, France | posted: 2026-12-29
+- [ ] https://www.welcometothejungle.com/en/companies/hays-2/jobs/account-manager-business-developer-it-h-f_paris | Hays | Account Manager / Business Developer IT H/F | Paris, France | 35000-45000 EUR | posted: 2026-12-29
+- [ ] https://www.welcometothejungle.com/en/companies/stormshield/jobs/regional-account-manager-poland-f-m_warszawa | Stormshield | Regional Account Manager Poland F/M | Warsaw, Poland | posted: 2026-12-29
+
 ## Processed

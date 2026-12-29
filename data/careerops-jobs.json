@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:01:31.070Z",
+  "generatedAt": "2026-12-29T11:18:31.528Z",
   "source": "career-ops",
-  "count": 953,
+  "count": 957,
   "jobs": [
     {
       "id": "careerops-303bce05fc2f12f05c44",
@@ -9378,6 +9378,49 @@
       "language": ""
     },
     {
+      "id": "careerops-235e252bf6eb4ee1a371",
+      "company": "HackerOne",
+      "title": "Technical Account Manager",
+      "fit": 74,
+      "domainFit": 74,
+      "hunter": "Low",
+      "location": "EMEA",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned growth",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: jobicy-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "jobicy.com · Career Ops",
+      "postingSite": "jobicy.com",
+      "discoveryMethod": "Career Ops jobicy-api",
+      "foundVia": "Career Ops · jobicy.com",
+      "provider": "jobicy-api",
+      "sourceUrl": "https://jobicy.com/jobs/172993-technical-account-manager",
+      "applyUrl": "https://jobicy.com/jobs/172993-technical-account-manager",
+      "originalPostingUrl": "https://jobicy.com/jobs/172993-technical-account-manager",
+      "companyUrl": "https://jobicy.com",
+      "datePosted": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
+      "description": "Back\nFor Candidates\nStand out to top remote companies\nMy Profile\nFree extension\nMeet Jobicy Copilot\nAI autofill for job applications, plus remote job alerts.\nGet for Chrome\nRemote from\nEMEA\nSalary\nGBP 70k–88k / yr\nDepartment\nTechnical Support\nEmployment\nFull Time\nExperience\nDirector\nPublished\n29 Dec 2026\nApply before\n28 Jan 2027\nListing views\n67\nApplication actions\n2\nYOUR APPLICATION STUDIO PRO\nMake your next move.\n\nTurn your experience into an application that feels like you.\n\nTailor Resume\nCheck Job Fit\nCover Letter\nOPPORTUNITY DETAILS\nAbout this role.\n\nHackerOne is a global leader in Continuous Threat Exposure Management (CTEM) and the only solution provider that pairs the simultaneous trust of the Fortune 500 and the world’s largest community of security researchers to secure the AI-native enterprise. The H1 Platform unites agentic AI solutions with security researchers ingenuity to continuously discover, validate, prioritize, and remediate exposures across code, cloud, and AI systems. Through solutions such as agentic and human offensive security testing, AI red teaming, code security, validation, and remediation, HackerOne delivers measurable, continuous reduction of cyber risk for enterprises. Industry leaders, including Anthropic, Crypto.com, General Motors, Goldman Sachs, Lufthansa, Uber, UK Ministry of Defence, and the U.S. Department of Defense, trust HackerOne to safeguard their digital ecosystems. HackerOne was recognized in Gartner’s Emerging Tech Impact Radar: AI Cybersecurity Ecosystem report for its leadership in AI Security Testing.\n\nHackerOne Values\n\nHackerOne is dedicated to fostering a strong and inclusive culture. HackerOne is Customer Obsessed and prioritizes customer outcomes in our decisions and actions. We Default to Disclosure by operating with transparency and integrity, ensuring trust and accountability. Employees, researchers, customers, and partners Win Together by fostering empowerment, inclusion, respect, and accountability.\n\nRemote, must be located in EMEA.\n\nAbout the Role\n\nAs a Technical Account Manager (TAM), you are the dedicated technical partner behind a portfolio of customer security programs. You own the deployment, optimization, and ongoing maturity of each program on HackerOne, turning security data into action and good programs into great ones. You work as an extension of your customers’ teams and alongside Customer Success, Solutions Engineering, Triage, and Product. You will report to the Senior Manager, Solutions.\n\nHow We Work\n\nHackerOne embraces a flexible work approach that balances the freedom to do your best work with the connection that makes us stronger. You will operate with a high degree of autonomy while collaborating closely across Customer Success, Solutions Engineering, Product, Triage, and Mediation.\n\nWhat You’ll Do\n\nSuccess in the Technical Account Manager role comes from delivering the responsibilities below in alignment with the Values and Talent Principles that define how we work at HackerOne:\n\nOwn program health. Monitor key metrics, report states, and researcher sentiment across your accounts, applying Data-Driven Decision Making to turn what you see into prioritized, actioned recommendations.\n\nReimagine the workflow. Take an AI Native approach to integrations, inbox and routing modernization, and custom automations and Hai Plays that scale what your customers’ teams can do.\n\nSolve from fundamentals. Use First Principles Problem Solving to break complex program challenges down through roadmap planning, scope expansion, and guideline and incentive optimization aimed at the simplest, most effective solution.\n\nTurn change into adoption. Bring Change Agility to guiding customers calmly through new platform capabilities and GA feature rollouts.\n\nDeliver clear reporting. Produce monthly rollups, vulnerability management reviews, and quarterly and executive business reviews that leaders act on.\n\nResolve the hard cases. Coordinate technical escalations and complex report, severity, and bounty decisions with HackerOne Triage and Mediation.\n\nPartner with Customer Success to translate account strategy into technical execution.\n\nWhat You’ll Bring\n\nRequired\n\n4+ years in a customer-facing technical role such as technical account management, professional services, solutions engineering, or security program management, or equivalent practical experience.\n\nA solid grounding in vulnerability management and core security concepts.\n\nHands-on experience with integrations and workflow tooling, including APIs and ITSM or SIEM systems such as ServiceNow or Jira.\n\nComfort with data and reporting to surface insights and drive decisions.\n\nExcellent communication in writing and live, with the ability to influence both practitioners and executives.\n\nA proactive, ownership mindset and strong prioritization across multiple accounts.\n\nPreferred\n\nExperience with bug bounty, vulnerability disclosure (VDP), or penetration testing programs.\n\nFamiliarity with the HackerOne platform.\n\nScripting or automation experience.\n\nRelevant security certifications (for example, CEH, CISSP, or OSCP).\n\nA background in SaaS customer success or professional services delivery.\n\nOur Values & Talent Principles\n\nOur Talent Principles sit alongside our core values as the expectations for how we work at HackerOne. Our values: we act with integrity, default to disclosure, execute with excellence, win as a team, and respect all people. Our Talent Principles are:\n\nAI Native — we architect work around frontier AI capabilities, rather than layering AI onto how work was done before.\n\nChange Agility — we navigate change with clarity and calm, turning challenges into opportunities.\n\nData-Driven Decision Making — we use evidence before assumption, calibrating speed and analysis to the weight of the decision.\n\nFirst Principles Problem Solving — we break problems down to fundamentals and look for the simplest solution.\n\nAs you grow into senior levels, our Leadership Principles — Own the Outcome and Multiply Your Impact — guide how you lead through others.\n\nBenefits\n\nHealth (medical, dental, vision), life, and disability insurance (eligibility varies by country).\n\nEquity stock options.\n\nRetirement plans.\n\nPaid public holidays and unlimited PTO.\n\nPaid parental and caregiver leave.\n\nJob Benefits:\n\nHealth (medical, vision, dental), life, and disability insurance*\n\nEquity stock options\n\nRetirement plans\n\nPaid public holidays and unlimited PTO\n\nPaid maternity and parental leave\n\nLeaves of absence (including caregiver leave and leave under CO’s Healthy Families and Workplaces Act)\n\nEmployee Assistance Program\n\n*Eligibility may differ by country\n\nWe’re committed to building a global team! For certain roles outside the United States, India, the U.K., and the Netherlands, we partner with Remote.com as our Employer of Record (EOR).\n\nVisa/work permit sponsorship is not available.\n\nEmployment at HackerOne is contingent on a background check.\n\nHackerOne is an Equal Opportunity Employer in the terms and conditions of employment for all employees and job applicants without regard to race, color, religion, sex, sexual orientation, age, gender identity or gender expression, national origin, pregnancy, disability or veteran status, or any other protected characteristic as outlined by international, federal, state, or local laws.\n\nThis policy applies to all HackerOne employment practices, including hiring, recruiting, promotion, termination, layoff, recall, leave of absence, compensation, benefits, training, and apprenticeship. HackerOne makes hiring decisions based solely on qualifications, merit, and business needs at the time.\n\nFor US based roles only: Pursuant to the San Francisco Fair Chance Ordinance, all qualified applicants with arrest and conviction records will be considered for the position.\n\nShow more\n\nThis job listing has been manually reviewed by the Jobicy Trust & Safety Team for compliance with our posting guidelines, including verification of the company's legitimacy, accuracy of job details, clarity of remote work policy, and absence of misleading or fraudulent content.\n\nRole DNA\n\nA quick view of the complexity, pace, ownership and collaboration implied by the job description.\n\nJob Complexity\n4/5\nEasy\nHard\nPace & Pressure\n4/5\nRelaxed\nFast-paced\nAutonomy Level\n5/5\nGuided\nFull ownership\nCommunication Load\n5/5\nIndependent\nCollaborative\nAI insight\nThe role requires technical security expertise, multi-account prioritization, integration knowledge, and the ability to resolve complex vulnerability and bounty decisions. It also demands confident communication with both practitioners and executive stakeholders.\nSalary analysis\n\nEstimated compensation compared with the broader UK market for similar roles.\n\nEstimated job median (per year)\nMarket rate\n£79,000\nUK market range (per year)\n£65k–£95k\n0\n£104.50k\nAI insight\nThe employer explicitly provides a yearly base salary range of GBP 70,000–88,000, with a midpoint of GBP 79,000. The estimated UK market range for an experienced technical account manager in cybersecurity is GBP 65,000–95,000 per year.\nCore skills\n\nSkills and capabilities most closely associated with this opportunity.\n\nTechnical Account Management\nCustomer Success\nVulnerability Management\nCybersecurity\nAPI Integrations\nServiceNow\nJira\nSIEM\nITSM\nSecurity Program Management\nExecutive Reporting\nTechnical Escalation Management\nSaaS\nWorkflow Automation\nData Analysis\nUpload your resume now\nTo unlock remote work opportunities and ",
+      "descriptionStatus": "fetched",
+      "descriptionCheckedAt": "2026-12-29T11:18:31.603Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
+      "trustScore": "",
+      "language": ""
+    },
+    {
       "id": "careerops-ef5fb5a03ccdf5ffd712",
       "company": "Hadrena",
       "title": "Responsable Grands Comptes & Partenariats H/F",
@@ -9546,6 +9589,49 @@
       "descriptionCheckedAt": "2026-12-28T23:57:54.298Z",
       "verificationStatus": "unverified",
       "locationEligibility": "Check permitted countries; remote does not mean Estonia eligible",
+      "trustScore": "",
+      "language": ""
+    },
+    {
+      "id": "careerops-f35340a7b65cb1243f0f",
+      "company": "Hays",
+      "title": "Account Manager / Business Developer IT H/F",
+      "fit": 74,
+      "domainFit": 74,
+      "hunter": "Low",
+      "location": "Paris, France",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned growth",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: wttj-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "Welcome to the Jungle · Career Ops",
+      "postingSite": "Welcome to the Jungle",
+      "discoveryMethod": "Career Ops wttj-api",
+      "foundVia": "Career Ops · Welcome to the Jungle",
+      "provider": "wttj-api",
+      "sourceUrl": "https://www.welcometothejungle.com/en/companies/hays-2/jobs/account-manager-business-developer-it-h-f_paris",
+      "applyUrl": "https://www.welcometothejungle.com/en/companies/hays-2/jobs/account-manager-business-developer-it-h-f_paris",
+      "originalPostingUrl": "https://www.welcometothejungle.com/en/companies/hays-2/jobs/account-manager-business-developer-it-h-f_paris",
+      "companyUrl": "https://welcometothejungle.com",
+      "datePosted": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
+      "description": "403 ERROR\nThe request could not be satisfied.\nRequest blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner.\nIf you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation.\n\nGenerated by cloudfront (CloudFront)\nRequest ID: bk8lfdvjDJk7tgVxfdzJ7LuVovYBZiPAGgRTBvoizTDrqb-jPEFQqA==",
+      "descriptionStatus": "fetched",
+      "descriptionCheckedAt": "2026-12-29T11:18:31.603Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
       "trustScore": "",
       "language": ""
     },
@@ -21627,6 +21713,49 @@
       "description": "403 ERROR\nThe request could not be satisfied.\nRequest blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner.\nIf you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation.\n\nGenerated by cloudfront (CloudFront)\nRequest ID: pKxQvqkNRB8Xphh0Puna2YjiAreei_shVwWFgKLS01NuGiohUkj-sw==",
       "descriptionStatus": "fetched",
       "descriptionCheckedAt": "2026-12-29T00:01:31.176Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
+      "trustScore": "",
+      "language": ""
+    },
+    {
+      "id": "careerops-e76cd46f10644d01b599",
+      "company": "Stormshield",
+      "title": "Regional Account Manager Poland F/M",
+      "fit": 74,
+      "domainFit": 74,
+      "hunter": "Low",
+      "location": "Warsaw, Poland",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned growth",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: wttj-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "Welcome to the Jungle · Career Ops",
+      "postingSite": "Welcome to the Jungle",
+      "discoveryMethod": "Career Ops wttj-api",
+      "foundVia": "Career Ops · Welcome to the Jungle",
+      "provider": "wttj-api",
+      "sourceUrl": "https://www.welcometothejungle.com/en/companies/stormshield/jobs/regional-account-manager-poland-f-m_warszawa",
+      "applyUrl": "https://www.welcometothejungle.com/en/companies/stormshield/jobs/regional-account-manager-poland-f-m_warszawa",
+      "originalPostingUrl": "https://www.welcometothejungle.com/en/companies/stormshield/jobs/regional-account-manager-poland-f-m_warszawa",
+      "companyUrl": "https://welcometothejungle.com",
+      "datePosted": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
+      "description": "403 ERROR\nThe request could not be satisfied.\nRequest blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner.\nIf you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation.\n\nGenerated by cloudfront (CloudFront)\nRequest ID: EFYS5V2Vpbu55yRymZHyysllU1ob2Dg7HiheEez93FL6itpEIt91Gg==",
+      "descriptionStatus": "fetched",
+      "descriptionCheckedAt": "2026-12-29T11:18:31.603Z",
       "verificationStatus": "unverified",
       "locationEligibility": "Check work location and employment authorization",
       "trustScore": "",
@@ -34705,6 +34834,49 @@
       "language": ""
     },
     {
+      "id": "careerops-bccd52e73be738624238",
+      "company": "Obypay",
+      "title": "Sales - Senior Account Executive",
+      "fit": 64,
+      "domainFit": 64,
+      "hunter": "Medium",
+      "location": "Paris, France",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned ae",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: wttj-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "Welcome to the Jungle · Career Ops",
+      "postingSite": "Welcome to the Jungle",
+      "discoveryMethod": "Career Ops wttj-api",
+      "foundVia": "Career Ops · Welcome to the Jungle",
+      "provider": "wttj-api",
+      "sourceUrl": "https://www.welcometothejungle.com/en/companies/obypay/jobs/sales-senior-account-executive_paris",
+      "applyUrl": "https://www.welcometothejungle.com/en/companies/obypay/jobs/sales-senior-account-executive_paris",
+      "originalPostingUrl": "https://www.welcometothejungle.com/en/companies/obypay/jobs/sales-senior-account-executive_paris",
+      "companyUrl": "https://welcometothejungle.com",
+      "datePosted": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
+      "description": "403 ERROR\nThe request could not be satisfied.\nRequest blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner.\nIf you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation.\n\nGenerated by cloudfront (CloudFront)\nRequest ID: 0qoc2_EEewvqKVQoYIcbH-g_fOH5pWVs0umwz4D6RyZgbVLs28KLxA==",
+      "descriptionStatus": "fetched",
+      "descriptionCheckedAt": "2026-12-29T11:18:31.603Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
+      "trustScore": "",
+      "language": ""
+    },
+    {
       "id": "careerops-12765ae22f5d8fd20b16",
       "company": "OLTEGA",
       "title": "Account Executive (CDI)",
@@ -40985,8 +41157,8 @@
     }
   ],
   "descriptions": {
-    "withText": 952,
-    "total": 953,
-    "checkedAt": "2026-12-29T00:13:07.174Z"
+    "withText": 956,
+    "total": 957,
+    "checkedAt": "2026-12-29T11:18:36.782Z"
   }
 }

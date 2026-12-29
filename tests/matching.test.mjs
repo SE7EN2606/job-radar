@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { analyzeJob, evaluateJob } from '../scanner/requirements.mjs';
-import { inAcceptedPlace, hiddenReason, matchScore, digest, freshness, withoutDashes, applicationBrief, followUp } from '../scanner/matching.mjs';
+import { inAcceptedPlace, hiddenReason, matchScore, freshness, withoutDashes, applicationBrief, followUp } from '../scanner/matching.mjs';
 
 const FILL = '\nAbout the company: we build software for customers across many markets and help teams work better every single day with great tools. Our product is used by thousands of businesses and we keep improving it.';
 const PROFILE = {
@@ -10,10 +10,10 @@ const PROFILE = {
   yearsExperience: '10', preferredIndustries: 'E-commerce; Insurance'
 };
 const ALL = { work: true, language: true, country: true, industry: true, gaps: false, relationship: false };
-const check = (location, text, mode) => {
+const check = (location, text, ticks) => {
   const job = { title: 'Account Manager', company: 'Acme', location, description: text ? text + FILL : '' };
   const result = evaluateJob(job, analyzeJob(job), PROFILE);
-  return mode ? hiddenReason(job, result, ALL, mode, PROFILE) : { job, result, analysis: analyzeJob(job) };
+  return ticks ? hiddenReason(job, result, { ...ALL, ...ticks }, PROFILE) : { job, result, analysis: analyzeJob(job) };
 };
 
 test('accepted places match cities, countries and regions, not lookalikes', () => {
@@ -21,20 +21,20 @@ test('accepted places match cities, countries and regions, not lookalikes', () =
   for (const loc of ['Berlin, Germany', 'Rome, Italy', 'Portofino', 'London', '']) assert.equal(inAcceptedPlace(loc, PROFILE), false, loc);
 });
 
-test('wide mode adds office roles only where the candidate would move', () => {
+test('the move tick adds office roles only where the candidate would move', () => {
   const office = 'Hybrid role with 3 days per week in the office.';
-  assert.equal(check('Paris, France', office, 'balanced'), 'work');
-  assert.equal(check('Paris, France', office, 'wide'), '');
-  assert.equal(check('Berlin, Germany', office, 'wide'), 'work');
-  assert.equal(check('Paris, France', office + ' Fluent German is required.', 'wide'), 'language');
+  assert.equal(check('Paris, France', office, {}), 'work');
+  assert.equal(check('Paris, France', office, { move: true }), '');
+  assert.equal(check('Berlin, Germany', office, { move: true }), 'work');
+  assert.equal(check('Paris, France', office + ' Fluent German is required.', { move: true }), 'language');
 });
 
-test('balanced keeps unclear jobs, strict needs confirmation', () => {
-  assert.equal(check('Remote - Europe', '', 'balanced'), '');
-  assert.equal(check('Remote - Europe', '', 'strict'), 'language');
-  assert.equal(check('Remote, France', 'This is a fully remote role.', 'balanced'), '');
-  assert.equal(check('Remote, France', 'This is a fully remote role.', 'strict'), 'country');
-  assert.equal(check('Remote - Europe', 'This is a fully remote role.', 'strict'), '');
+test('unclear jobs stay visible unless confirmation is ticked', () => {
+  assert.equal(check('Remote - Europe', '', {}), '');
+  assert.equal(check('Remote - Europe', '', { confirmed: true }), 'language');
+  assert.equal(check('Remote, France', 'This is a fully remote role.', {}), '');
+  assert.equal(check('Remote, France', 'This is a fully remote role.', { confirmed: true }), 'country');
+  assert.equal(check('Remote - Europe', 'This is a fully remote role.', { confirmed: true }), '');
 });
 
 test('score explains itself and a hard fail stays low', () => {
@@ -52,12 +52,10 @@ test('an unread ad never claims what the role involves', () => {
   assert.deepEqual(reasons, ['Account management title', 'Job ad not read yet']);
 });
 
-test('digest uses calendar days, ranks by score and merges per-city copies', () => {
-  const now = new Date(2026, 11, 29, 9).getTime();
-  const row = (company, firstSeenAt, score, title = 'AM') => ({ job: { company, title, firstSeenAt }, score });
-  const d = digest([row('Old', '2026-12-20', 99), row('A', '2026-12-28', 60), row('B', '2026-12-29T07:00:00Z', 80), row('B', '2026-12-29T07:00:00Z', 70), row('None', '', 90)], { now });
-  assert.deepEqual(d.items.map(x => [x.job.company, x.score]), [['B', 80], ['A', 60]]);
-  assert.equal(digest([row('Old', '2026-12-20', 99)], { now, days: 14 }).total, 1);
+test('ticks combine: moving and confirmation work together', () => {
+  const office = 'Hybrid role with 3 days per week in the office. Fluent English is required.';
+  assert.equal(check('Paris, France', office, { move: true, confirmed: true }), '');
+  assert.equal(check('Berlin, Germany', office, { move: true, confirmed: true }), 'work');
 });
 
 test('stale scans are reported', () => {

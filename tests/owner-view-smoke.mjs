@@ -34,7 +34,7 @@ try{
  let currentJobs=[...jobs,...overseas];
  await page.route('**/data/owner-ats-jobs.json*',route=>route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(payload(currentJobs))}));
  await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});
- await page.waitForFunction(()=>document.querySelector('#scanMeta')?.textContent.includes('IT/SaaS ATS:'));
+ await page.waitForFunction(()=>document.querySelector('#scanMeta')?.textContent.includes('from employer boards'));
  await page.waitForFunction(()=>typeof reqLib==='object'&&reqLib!==null);
  // Requirement filters: an office-only Paris role fails "office days outside Tallinn" and is hidden, with a count.
  await page.locator('#jobSearch').fill('Mock IT');
@@ -45,14 +45,32 @@ try{
  const franceCheck=await page.evaluate(()=>jobCheck(allProfileJobs().find(j=>j.id==='ownerats-testfrance')).result.hard.work);
  if(franceCheck!=='fail')throw Error('Paris office role should fail the Tallinn work-mode check');
  if(!(await page.locator('#jobs .row.data').first().locator('.source-column').textContent()).trim())throw Error('Posting site missing');
- // Flexibility: Wide adds the Paris office role (a country he would move to), Balanced hides it again.
- await page.locator('.criteria [data-mode="wide"]').click();
+ // The move tick adds the Paris office role (a country he would move to), and is remembered.
+ await page.locator('#hfMove').check();
  await page.waitForFunction(()=>[...document.querySelectorAll('#jobs .row.data')].some(x=>x.textContent.includes('Mock IT France')));
- await page.locator('.criteria [data-mode="balanced"]').click();
+ await page.evaluate(()=>loadHardFilters());
+ if(!await page.locator('#hfMove').isChecked())throw Error('Tick not remembered');
+ await page.locator('#hfMove').uncheck();
  await page.waitForFunction(()=>![...document.querySelectorAll('#jobs .row.data')].some(x=>x.textContent.includes('Mock IT France')));
- // Today lists new matches only, and the kit builds a brief from the CV and the ad.
- const today=await page.locator('#todayList').innerText();
- if(!today.includes('Mock IT Germany')||today.includes('Mock IT France')||today.includes('Mock IT USA'))throw Error('Digest wrong: '+today);
+ // Review must be fully visible inside its row, at every width.
+ for(const width of [1680,1440,1280,1120,900,390]){
+  await page.setViewportSize({width,height:900});
+  const bad=await page.evaluate(()=>{const t=document.querySelector('#jobs').getBoundingClientRect();
+   if(document.documentElement.scrollWidth>innerWidth)return 'page scrolls sideways';
+   for(const r of document.querySelectorAll('#jobs .row.data')){const b=r.querySelector('.c-act button'),x=b.getBoundingClientRect(),o=r.getBoundingClientRect();
+    if(x.left<o.left||x.right>Math.min(o.right,t.right)||x.top<o.top||x.bottom>o.bottom||b.scrollWidth>b.clientWidth)return 'Review button cut off'}return ''});
+  if(bad)throw Error(bad+' at '+width);
+ }
+ await page.setViewportSize({width:1440,height:900});
+ // Editing a search field applies at once: with Paris as an office city, the Paris role returns.
+ await page.locator('#searchEdit summary').click();
+ if(await page.locator('#pRoles').isVisible())throw Error('Owner job titles have no effect and must not be offered');
+ await page.locator('#pOnsiteCities').fill('Tallinn; Paris');await page.locator('#pOnsiteCities').blur();
+ await page.waitForFunction(()=>[...document.querySelectorAll('#jobs .row.data')].some(x=>x.textContent.includes('Mock IT France'))&&document.querySelector('#hfWorkLabel').textContent.includes('Tallinn, Paris'));
+ await page.locator('#pOnsiteCities').fill('Tallinn');await page.locator('#pOnsiteCities').blur();
+ // The former Strict level becomes two ticks.
+ const strict=await page.evaluate(()=>{const k=hardFilterStorageKey(),old=localStorage.getItem(k);localStorage.setItem(k,'{"work":true}');localStorage.setItem('jobRadarMatchMode_owner','strict');loadHardFilters();const f=activeHardFilters();localStorage.removeItem('jobRadarMatchMode_owner');localStorage.setItem(k,old);loadHardFilters();return f});
+ if(!strict.confirmed||!strict.gaps||strict.move)throw Error('Strict level not carried over');
  const brief=await page.evaluate(()=>{const j=allProfileJobs().find(x=>x.id==='ownerats-testeu');return matchLib.applicationBrief(j,jobCheck(j).result,cvForBrief(),'')});
  if(!brief.includes('Productsup')&&!brief.includes('ProductsUp'))throw Error('Brief is missing the CV');
  // Contact details live in the browser profile only: in the PDF, never in the brief or the page source.
@@ -67,11 +85,11 @@ try{
  if(/[\w.]+@(?:icloud|gmail|outlook|hotmail)\.\w+/.test(contact.source))throw Error('Personal email in the page source');
  // An expired token keeps the decision and explains itself instead of an alert.
  await page.route('**/api/state',route=>route.request().method()==='POST'?route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({code:'token_expired',error:'Token no longer valid'})}):route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({hidden:[],applied:[]})}));
- await page.evaluate(()=>dismissJob('ownerats-testeu'));
+ await page.evaluate(()=>persistState('hide','ownerats-testeu'));
  await page.waitForFunction(()=>!document.querySelector('#syncNotice').hidden&&document.querySelector('#syncNotice').textContent.includes('GITHUB_TOKEN'));
  if(!await page.evaluate(()=>isHidden(allProfileJobs().find(x=>x.id==='ownerats-testeu'))))throw Error('Decision lost when the server refused it');
  await page.evaluate(()=>persistState('unhide','ownerats-testeu'));
- console.log('PASS flexibility levels, digest, application brief, expired token');
+ console.log('PASS search ticks, Review button, search fields, application brief, expired token');
  // The remaining checks cover other features, so switch the requirement filters off.
  await page.evaluate(()=>{for(const [id] of HARD_FILTERS)document.getElementById(id).checked=false;onHardFilterChange()});
  await page.locator('#jobSearch').fill('');

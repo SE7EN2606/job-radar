@@ -262,7 +262,6 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
 @media(max-width:1250px){.row{min-width:1070px}.table{overflow-x:auto}}
 @media(max-width:700px){.profile-tools{gap:5px;justify-content:space-between}#topProfileSelect{max-width:200px}.proximity-bar{align-items:stretch}.proximity-bar label:not(.nearby-toggle){flex:1}.proximity-bar input[type=text]{min-width:135px;width:100%}#distanceStatus{text-align:left;flex-basis:100%}.workspace-bar{gap:8px;flex-wrap:wrap;padding:9px 0}.row{min-width:1070px}}
 
-@media(max-width:650px){.table .row>*{display:block!important}.table .row>div:first-child{align-self:center}}
 
 /* Job Matching — single-decision workspace */
 #matchingView[hidden]{display:none}
@@ -338,9 +337,6 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
 #ownerFreshScanLink{display:inline-block;font-size:11px;color:#495acc;font-weight:740;margin-top:4px}
 #ownerFreshScanLink[hidden]{display:none}
 /* Requirement filters and checks */
-.hard-filters{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;border:1px solid #e1e7f0;background:#fff;padding:8px 14px;border-radius:10px;margin:-8px 0 18px}
-.hard-filters-label{font-size:10px;font-weight:750;color:#68768b;text-transform:uppercase;letter-spacing:.05em;margin-right:2px}
-.hard-filters-status{flex-basis:100%;font-size:12px;color:#68768b;padding-bottom:4px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .link-btn{background:none;border:0;padding:2px 0;color:var(--accent);font:inherit;font-size:12px;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .link-btn:hover{color:#2238b5}
 .link-btn:focus-visible,.nearby-toggle input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
@@ -351,45 +347,69 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
 .check-row q{display:block;margin-top:3px;color:#68768b;font-size:12px;font-style:italic;overflow-wrap:anywhere}
 .check-sub{color:#8592a6;font-size:11px;margin-top:2px}
 .check-note{font-size:12px;margin:0 0 10px}
-@media(max-width:700px){.hard-filters{gap:2px 12px}.hard-filters .nearby-toggle{min-height:32px}}
 
-/* Today, criteria and application kit */
-.today{border-radius:16px;padding:20px 22px 18px;margin:0 0 18px;color:#fff;background:linear-gradient(115deg,#4b34d6 0%,#8a35d1 48%,#d6388f 100%)}
-.today-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 20px;flex-wrap:wrap;margin-bottom:14px}
-.today h2{margin:0;font-size:22px;color:#fff}.today-sub{font-size:13px;color:rgba(255,255,255,.92);margin-top:4px}
-.today-stale{display:inline-block;margin-top:8px;padding:5px 10px;border-radius:8px;background:#fff3cd;color:#6b4700;font-size:12px;font-weight:700}
-.seg{display:inline-flex;border-radius:10px;padding:3px;gap:2px}
-.seg button{border:0;background:transparent;border-radius:8px;padding:8px 13px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:inherit}
-.seg button:active{transform:scale(.98)}.seg button:focus-visible{outline:2px solid currentColor;outline-offset:1px}
-.today .seg{background:rgba(255,255,255,.2)}.today .seg button[aria-pressed=true]{background:#fff;color:#4b2bb8}
-.today-stale[hidden],.sync-notice[hidden]{display:none}
-.today-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:12px}
-.today-card{background:#fff;color:#1d2b40;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.today-card h3{margin:0;font-size:14.5px;line-height:1.3;overflow-wrap:anywhere}
-.today-card .who{font-size:12px;color:#5b6a80;overflow-wrap:anywhere}
-.today-card .why{margin:0;padding:0;list-style:none;font-size:12px;color:#41526c;display:grid;gap:2px}
-.today-card .match{font-weight:800;font-size:12px;color:#4b34d6}
-.today-card .row-actions{display:flex;gap:8px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
-.today-empty{background:rgba(255,255,255,.16);border-radius:12px;padding:14px 16px;font-size:13.5px}
-.today-empty button{margin-left:8px;color:#fff;font-weight:800;background:none;border:0;text-decoration:underline;cursor:pointer;font:inherit}
-.criteria{border:1px solid #e1e7f0;background:#fff;border-radius:14px;padding:16px 18px;margin:0 0 18px}
-.criteria-head{display:flex;justify-content:space-between;align-items:center;gap:10px 18px;flex-wrap:wrap}
-.criteria h2{margin:0;font-size:16px}.criteria .seg{background:#eef0f8;color:#41526c}
-.criteria .seg button[aria-pressed=true]{background:#4b34d6;color:#fff}
-.criteria .seg b{font-variant-numeric:tabular-nums;margin-left:4px;opacity:.85}
-.criteria-note{font-size:12.5px;color:#55647a;margin:8px 0 12px}
-.criteria-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px;margin:0}
-.criteria-list div{background:#f6f7fc;border-radius:10px;padding:9px 12px;min-width:0}
-.criteria-list dt{font-size:11px;font-weight:750;color:#64728a}.criteria-list dd{margin:3px 0 0;font-size:13px;color:#21324b;overflow-wrap:anywhere}
-.criteria details{margin-top:12px;font-size:13px}.criteria summary{cursor:pointer;font-weight:700;color:var(--accent);width:max-content}
-.criteria .hard-filters{border:0;padding:8px 0 0;margin:0}
+/* Search settings: one tick per criterion */
+.search-panel{border:1px solid #dfe5ef;background:#fff;border-radius:14px;padding:18px 20px 16px;margin:0 0 26px}
+.search-panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;margin-bottom:14px}
+.search-panel h2{margin:0;font-size:18px;letter-spacing:-.02em;color:#17243b}
+.tick-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
+.tick-group{border:0;margin:0;padding:0;min-width:0}
+.tick-group legend{padding:0;margin-bottom:6px;font-size:13px;font-weight:750;color:#5a6980}
+.tick{display:flex;align-items:flex-start;gap:10px;padding:6px 0;font-size:14.5px;line-height:1.4;color:#1d2b40;cursor:pointer}
+.tick input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:#4b34d6;cursor:pointer}
+.tick:hover{color:#3a28b5}
+.tick input:focus-visible{outline:2px solid #4b34d6;outline-offset:2px;border-radius:3px}
+.tick select{min-height:30px;padding:3px 6px;font-size:13.5px;margin:-4px 2px 0}
+.search-status{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:#55647a}
+.search-edit{border-top:1px solid #e8ecf3;margin-top:14px;padding-top:12px}
+.search-edit summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent);width:max-content;max-width:100%}
+.search-edit summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.search-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin-top:14px}
+.search-fields label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:650;color:#33435a}
+.search-fields .wide{grid-column:1/-1}.search-fields [hidden]{display:none}
+.search-fields input,.search-fields textarea{width:100%;min-height:40px;padding:9px 11px;border:1px solid #ccd6e4;border-radius:9px;background:#fff;color:#1c3049;font:inherit;font-size:14px;font-weight:400}
+.search-fields input:focus,.search-fields textarea:focus{outline:2px solid #4b34d6;outline-offset:0;border-color:transparent}
+.search-hint{font-size:13px;color:#55647a;margin:12px 0 0}
+.scan-stale{display:inline-block;margin-top:8px;padding:5px 10px;border-radius:8px;background:#fff3cd;color:#6b4700;font-size:13px;font-weight:700}
+.scan-stale[hidden],.sync-notice[hidden]{display:none}
+@media(max-width:1000px){.tick-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.tick-groups,.search-fields{grid-template-columns:minmax(0,1fr)}.search-panel{padding:16px}.tick{padding:9px 0}}
+
+/* Job list: eight named columns, cards when there is no room for them */
+#jobs{container-type:inline-size;overflow:hidden}
+#jobs .row{min-width:0;min-height:0;padding:16px 18px;gap:14px;grid-template-columns:22px minmax(200px,2.3fr) 48px minmax(120px,1.25fr) minmax(112px,1fr) minmax(76px,.8fr) 98px 80px;font-size:14px;line-height:1.45;color:#2a3a52}
+#jobs .row>*{display:block;min-width:0;overflow-wrap:anywhere}
+#jobs .row.head{padding-block:11px;font-size:12.5px;font-weight:700;letter-spacing:0;text-transform:none;color:#5a6980}
+#jobs .row.head .c-score{overflow-wrap:normal}
+#jobs .title{font-size:15px;font-weight:750;line-height:1.35;color:#17243b;margin:0}
+#jobs .company{font-size:13.5px;font-weight:600;color:#3f4f67;margin-top:3px}
+#jobs .industry{font-size:13px;font-weight:400;color:#66758c}
+#jobs .meta{font-size:12.5px;gap:6px;margin-top:8px;align-items:center}#jobs .meta:empty{display:none}
+#jobs .pill{font-size:12px;font-weight:650}
+#jobs .score{font-size:20px;font-weight:800}
+#jobs .sub,#jobs .source-column{font-size:12.5px;color:#66758c;margin-top:3px}
+#jobs .source-column small{font-size:12.5px;color:#66758c}
+#jobs .c-act .btn{width:100%;min-height:38px;font-size:13.5px;padding:8px 10px}
+@container(max-width:900px){
+ #jobs .row.data{grid-template-columns:22px minmax(0,1fr) auto;gap:6px 12px}
+ #jobs .row.data>*{grid-column:2/-1}
+ #jobs .row.data .c-check{grid-column:1;grid-row:1}#jobs .row.data .c-role{grid-column:2;grid-row:1}#jobs .row.data .c-score{grid-column:3;grid-row:1}
+ #jobs .row.data .c-post{display:flex;flex-wrap:wrap;gap:0 10px}#jobs .c-post .source-column{margin:0;flex-direction:row;flex-wrap:wrap}
+ #jobs .row.data .salary.none{display:none}
+ #jobs .row.head{grid-template-columns:22px 1fr}#jobs .row.head>*:nth-child(n+3){display:none}
+ #jobs .c-act{margin-top:4px}#jobs .c-act .btn{min-height:44px}
+}
+.profileFields label:first-child{grid-column:1/-1}
+.list-tools{display:flex;gap:8px;flex-wrap:wrap}.list-tools select{font-size:13.5px}
+.tabs .chip{font-size:14px}.opportunity-heading .muted{font-size:13.5px}.job-search input{font-size:14px}
+#scanMeta{font-size:13.5px!important}
+@media(max-width:640px){.toolbar .tabs{width:100%;flex-wrap:nowrap;overflow-x:auto}.toolbar .tabs .chip{white-space:nowrap;padding:11px 10px}.list-tools{width:100%}.list-tools select{flex:1;min-width:0}}
 .sync-notice{border-radius:10px;padding:11px 14px;margin:0 0 16px;background:#fff3cd;color:#5f4200;font-size:13px;line-height:1.45}
 .sync-notice a{color:#5f4200;font-weight:750;text-decoration:underline}
 .kit-steps{margin:0;padding:0;list-style:none;counter-reset:kit;display:grid;gap:12px}
 .kit-steps li{counter-increment:kit;display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:13px;line-height:1.45}
 .kit-steps li::before{content:counter(kit);width:24px;height:24px;border-radius:50%;background:#4b34d6;color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center}
 .kit-steps .toolbar{margin:7px 0 0;justify-content:flex-start}
-@media(max-width:700px){.today{padding:16px}.today .seg,.criteria .seg{width:100%}.seg button{flex:1;padding:9px 6px}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
@@ -435,64 +455,70 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
     <div class="matching-feedback" id="matchingFeedback" aria-live="polite"></div>
   </section>
   <div class="top">
-    <div><div class="eyebrow">YOUR JOB SEARCH</div><h1>Opportunities<span class="headline-period">.</span></h1><p class="page-subtitle">Discover, qualify, and keep the right roles moving.</p><div class="muted" id="scanMeta" style="font-size:12px;margin-top:5px">Loading scanner data…</div><a id="ownerFreshScanLink" href="https://github.com/SE7EN2606/job-radar/actions/workflows/scan-owner-ats.yml" target="_blank" rel="noopener noreferrer">Run fresh IT/SaaS scan on GitHub ↗</a><a id="manualScanLink" href="https://github.com/SE7EN2606/job-radar/actions/workflows/scan-profile.yml" target="_blank" rel="noopener noreferrer" hidden>Run the profile scan manually on GitHub Actions ↗</a></div>
+    <div><div class="eyebrow">YOUR JOB SEARCH</div><h1>Opportunities<span class="headline-period">.</span></h1><p class="page-subtitle">Discover, qualify, and keep the right roles moving.</p><div class="muted" id="scanMeta" role="status" style="margin-top:5px">Loading scanner data…</div><span class="scan-stale" id="scanStale" hidden></span><a id="ownerFreshScanLink" href="https://github.com/SE7EN2606/job-radar/actions/workflows/scan-owner-ats.yml" target="_blank" rel="noopener noreferrer">Run fresh IT/SaaS scan on GitHub ↗</a><a id="manualScanLink" href="https://github.com/SE7EN2606/job-radar/actions/workflows/scan-profile.yml" target="_blank" rel="noopener noreferrer" hidden>Run the profile scan manually on GitHub Actions ↗</a></div>
     <div class="top-actions"><button class="btn ghost" id="addJobButton" type="button" onclick="openAddJob()">+ Add job</button><button class="btn ghost" onclick="showSettings(event)">Manage profiles</button><button id="scanBtn" class="btn primary" onclick="scan(event)"><span aria-hidden="true">↻</span> Run scan</button></div>
   </div>
   <div id="syncNotice" class="sync-notice" role="status" hidden></div>
-  <section class="today" aria-labelledby="todayTitle">
-   <div class="today-head">
-    <div><h2 id="todayTitle">Today's best matches</h2><div class="today-sub" id="todaySub" role="status">Loading your matches…</div><span class="today-stale" id="todayStale" hidden></span></div>
-    <div class="seg" role="group" aria-label="Show jobs found"><button type="button" data-days="1" aria-pressed="true" onclick="setDigestDays(1)">Since yesterday</button><button type="button" data-days="7" aria-pressed="false" onclick="setDigestDays(7)">7 days</button><button type="button" data-days="30" aria-pressed="false" onclick="setDigestDays(30)">30 days</button></div>
+  <section class="search-panel" aria-labelledby="searchPanelTitle">
+   <div class="search-panel-head"><h2 id="searchPanelTitle">Search settings</h2><button type="button" class="link-btn" onclick="resetTicks()">Reset ticks</button></div>
+   <div class="tick-groups">
+    <fieldset class="tick-group"><legend>Where</legend>
+     <label class="tick"><input type="checkbox" id="hfCountry" onchange="onHardFilterChange()"><span id="hfCountryLabel">Can be done from my country</span></label>
+     <label class="tick"><input type="checkbox" id="hfWork" onchange="onHardFilterChange()"><span id="hfWorkLabel">No office days outside my cities</span></label>
+     <label class="tick"><input type="checkbox" id="hfMove" onchange="onHardFilterChange()"><span>Also office jobs where I would move</span></label>
+    </fieldset>
+    <fieldset class="tick-group"><legend>Fit</legend>
+     <label class="tick"><input type="checkbox" id="hfLanguage" onchange="onHardFilterChange()"><span>Only languages I speak</span></label>
+     <label class="tick"><input type="checkbox" id="hfRelationship" onchange="onHardFilterChange()"><span>Led by renewals or existing accounts</span></label>
+     <label class="tick"><input type="checkbox" id="hfGaps" onchange="onHardFilterChange()"><span>No requirement I am missing</span></label>
+     <label class="tick"><input type="checkbox" id="hfIndustry" onchange="onHardFilterChange()"><span id="hfIndustryLabel">Skip industries I do not want</span></label>
+    </fieldset>
+    <fieldset class="tick-group"><legend>Show only</legend>
+     <label class="tick"><input type="checkbox" id="newThisWeek" onchange="onHardFilterChange()"><span>New this week</span></label>
+     <label class="tick"><input type="checkbox" id="europeRemoteOnly" onchange="onHardFilterChange()"><span>Remote across Europe</span></label>
+     <label class="tick"><input type="checkbox" id="hfConfirmed" onchange="onHardFilterChange()"><span>Confirmed by the job ad, nothing unclear</span></label>
+     <div class="tick"><input type="checkbox" id="withinRadius" onchange="onRadiusToggle()" aria-labelledby="radiusLabel radiusCity"><span><label id="radiusLabel" for="withinRadius">Within</label> <select id="distanceRadius" aria-label="Distance" onchange="updateDistanceRadius(this.value)"><option value="50">50 km</option><option value="100">100 km</option><option value="150" selected>150 km</option><option value="250">250 km</option><option value="500">500 km</option><option value="1000">1,000 km</option></select> <label id="radiusCity" for="withinRadius">of my city</label></span></div>
+    </fieldset>
    </div>
-   <div id="todayList" class="today-list"></div>
-  </section>
-  <section class="criteria" aria-labelledby="criteriaTitle">
-   <div class="criteria-head"><h2 id="criteriaTitle">Your criteria</h2>
-    <div class="seg" role="group" aria-label="How firmly to apply your criteria"><button type="button" data-mode="strict" onclick="setMatchMode('strict')">Strict <b id="countStrict"></b></button><button type="button" data-mode="balanced" onclick="setMatchMode('balanced')">Balanced <b id="countBalanced"></b></button><button type="button" data-mode="wide" onclick="setMatchMode('wide')">Wide <b id="countWide"></b></button></div></div>
-   <p class="criteria-note" id="criteriaNote"></p>
-   <dl class="criteria-list" id="criteriaList"></dl>
-   <details id="criteriaDetails"><summary>Choose which criteria count</summary>
-  <div class="hard-filters" role="group" aria-labelledby="hardFiltersLabel">
-   <span class="hard-filters-label" id="hardFiltersLabel">Hide roles that</span>
-   <label class="nearby-toggle"><input type="checkbox" id="hfWork" onchange="onHardFilterChange()"> <span id="hfWorkLabel">need office days outside my cities</span></label>
-   <label class="nearby-toggle"><input type="checkbox" id="hfLanguage" onchange="onHardFilterChange()"> need a language I don't speak</label>
-   <label class="nearby-toggle"><input type="checkbox" id="hfCountry" onchange="onHardFilterChange()"> require living in another country</label>
-   <label class="nearby-toggle"><input type="checkbox" id="hfIndustry" onchange="onHardFilterChange()"> are in a hidden industry</label>
-   <label class="nearby-toggle"><input type="checkbox" id="hfGaps" onchange="onHardFilterChange()"> have requirement gaps</label>
-   <label class="nearby-toggle"><input type="checkbox" id="hfRelationship" onchange="onHardFilterChange()"> aren't renewal / relationship-led</label>
-   <div class="hard-filters-status"><span id="hardFilterStatus" role="status">Loading requirement checks…</span><button type="button" class="link-btn" onclick="showRequirementSettings()">Edit my requirements</button></div>
-  </div>
+   <p class="search-status"><span id="hardFilterStatus" role="status">Loading requirement checks…</span> <span id="distanceStatus" role="status"></span></p>
+   <details class="search-edit" id="searchEdit"><summary>Edit my places, languages and industries</summary>
+    <div class="search-fields">
+     <label class="wide" id="rolesField">Job titles to search for<textarea id="pRoles" rows="2" onchange="saveSearchField(this)"></textarea></label>
+     <label>I can work remotely from<input id="pRemoteCountries" onchange="saveSearchField(this)" placeholder="e.g. Estonia; EU" maxlength="300"></label>
+     <label>I can go to an office in<input id="pOnsiteCities" onchange="saveSearchField(this)" placeholder="e.g. Tallinn" maxlength="300"></label>
+     <label class="wide"><span id="locationsLabel">I would move to</span><input id="pLocations" onchange="saveSearchField(this)" placeholder="e.g. France; Sweden" maxlength="500"></label>
+     <label>Languages I speak, with level<input id="pLanguages" onchange="saveSearchField(this)" placeholder="French: native; English: fluent" maxlength="300"></label>
+     <label>My city, for distances<input id="pHomeCity" onchange="saveSearchField(this)" placeholder="e.g. Tallinn, Estonia" maxlength="150"></label>
+     <label>Industries I prefer (ranked higher)<input id="pPreferredIndustries" onchange="saveSearchField(this)" placeholder="e.g. E-commerce; Insurance" maxlength="400"></label>
+     <label>Industries I do not want<input id="pExcludedIndustries" onchange="saveSearchField(this)" placeholder="e.g. Cybersecurity; Hospitality" maxlength="400"></label>
+    </div>
+    <p class="search-hint">Separate several answers with a semicolon. <span id="searchSaved" role="status">Changes are saved in this browser as you leave a field.</span></p>
    </details>
   </section>
-  <div class="grid">
-    <div class="stat"><span class="muted" id="strongLabel">Strong matches</span><b id="strong">0</b></div>
-    <div class="stat"><span class="muted" id="nearbyLabel">Within distance limit</span><b id="lowHunter">—</b></div>
-    <div class="stat"><span class="muted">Applied</span><b id="applied">0</b></div>
-    <div class="stat"><span class="muted">Hidden</span><b id="hiddenCount">0</b></div>
-  </div>
 
   <div class="opportunity-heading"><div><h2>All opportunities</h2><span id="visibleCount" class="muted">Your reviewed and discovered roles</span></div><label class="job-search"><span aria-hidden="true">⌕</span><input id="jobSearch" type="search" aria-label="Search jobs by company, title or location" placeholder="Search company, role, location…" oninput="resetJobPage();renderCurrent()"><kbd>/</kbd></label></div>
-  <div class="proximity-bar" role="group" aria-label="Distance options">
-   <label>From city <input id="distanceOrigin" type="text" placeholder="e.g. Tallinn, Estonia" autocomplete="off" aria-label="Reference city for distances"></label>
-   <label>Radius <select id="distanceRadius" onchange="updateDistanceRadius(this.value)"><option value="50">50 km</option><option value="100">100 km</option><option value="150" selected>150 km</option><option value="250">250 km</option><option value="500">500 km</option><option value="1000">1,000 km</option></select></label>
-   <button class="btn ghost small" type="button" id="calculateDistances" onclick="calculateDistances()">Calculate distances</button>
-   <label class="nearby-toggle"><input type="checkbox" id="withinRadius" onchange="renderCurrent()"> Only within radius</label><label class="nearby-toggle"><input type="checkbox" id="newThisWeek" onchange="renderCurrent()"> New this week</label><label class="nearby-toggle"><input type="checkbox" id="europeRemoteOnly" onchange="renderCurrent()"> EU/EMEA remote only</label>
-   <span id="distanceStatus" class="muted" role="status">Straight-line km · not driving distance</span>
-  </div>
   <div class="toolbar">
     <div class="tabs">
       <button class="chip active" data-tab="opportunities" onclick="switchTab('opportunities',this)">Opportunities</button>
       <button class="chip" data-tab="shortlist" onclick="switchTab('shortlist',this)">Yes · Review <span id="shortlistTabCount">0</span></button>
-      <button class="chip" data-tab="applied" onclick="switchTab('applied',this)">Applied</button>
-      <button class="chip" data-tab="hidden" onclick="switchTab('hidden',this)">Hidden <span id="hiddenTabCount">0</span></button>
+      <button class="chip" data-tab="applied" onclick="switchTab('applied',this)">Applied <span id="applied">0</span></button>
+      <button class="chip" data-tab="hidden" onclick="switchTab('hidden',this)">Hidden <span id="hiddenCount">0</span></button>
     </div>
+    <div class="list-tools">
+    <select id="roleTypeFilter" aria-label="Role type" onchange="setFilter(this.value)">
+      <option value="all">All role types</option>
+      <option value="growth">Account growth</option>
+      <option value="ae">Account executive</option>
+      <option value="remote">Remote</option>
+      <option value="blocked">Location issues</option>
+    </select>
     <select id="jobSourceFilter" aria-label="Job source" onchange="resetJobPage();renderCurrent()">
       <option value="all">All sources</option>
       <option value="fresh">Fresh employer ATS</option>
       <option value="careerops">Career Ops leads</option>
       <option value="manual">Manually added</option>
     </select>
-    <select id="sortBy" onchange="onSortChanged()">
+    <select id="sortBy" aria-label="Sort jobs" onchange="onSortChanged()">
       <option value="fit-desc">Sort: Fit high → low</option>
       <option value="fit-asc">Fit low → high</option>
       <option value="nearest">Distance: nearest first</option>
@@ -500,16 +526,8 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
       <option value="newest">Recently discovered ↓</option>
       <option value="posted-newest">Posting date ↓ (unknown last)</option>
       <option value="company">Company A → Z</option>
-
     </select>
-  </div>
-
-  <div class="filters">
-    <button class="chip active" data-filter="all" onclick="setFilter('all',this)">All</button>
-    <button class="chip" data-filter="growth" onclick="setFilter('growth',this)">Account growth</button>
-    <button class="chip" data-filter="ae" onclick="setFilter('ae',this)">AE</button>
-    <button class="chip" data-filter="remote" onclick="setFilter('remote',this)">Remote</button>
-    <button class="chip" data-filter="blocked" onclick="setFilter('blocked',this)">Location issues</button>
+    </div>
   </div>
 
   <div id="bulkBar" class="bulkbar">
@@ -521,7 +539,7 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
   </div>
 
   <div class="table" id="jobs">
-    <div class="row head"><div><input id="selectAll" type="checkbox" onchange="toggleSelectAll(this.checked)"></div><div>Company / Role</div><div id="scoreColumnLabel">Match</div><div>Industry</div><div>Location</div><div>Source</div><div>Distance</div><div>Posted / Seen</div><div>Salary</div><div>Vacancy</div><div></div></div>
+    <div class="row head"><div class="c-check"><input id="selectAll" type="checkbox" aria-label="Select all jobs shown" onchange="toggleSelectAll(this.checked)"></div><div class="c-role">Role</div><div class="c-score" id="scoreColumnLabel">Match</div><div>Location</div><div>Posted</div><div>Salary</div><div>Vacancy</div><div></div></div>
   </div>
   <div id="jobLoadMore" class="job-load-more" hidden>
     <button type="button" class="btn ghost" onclick="showMoreJobs()">Show 100 more</button>
@@ -529,34 +547,23 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
   </div>
 </div>
 <section id="settingsView" style="display:none;max-width:840px">
- <div class="top"><div><h1>Settings</h1><p class="muted">Manage search profiles</p></div><button class="btn ghost" onclick="closeSettings()">Back to jobs</button></div>
- <div class="section"><h3>Import a profile (JSON)</h3><p class="muted">Upload a previously exported profile or a prepared JobRadar profile JSON. Existing profiles are retained unless you explicitly approve replacement.</p><input type="file" id="profileImportFile" accept=".json,application/json" onchange="importProfileJSON(this.files && this.files[0])"><p class="muted" id="profileImportFeedback" aria-live="polite" style="font-size:12px"></p></div>
- <div class="section"><h3>Active profile</h3><div class="toolbar"><select id="profileSelect" onchange="switchProfile(this.value)"></select><button class="btn ghost" onclick="addProfile()">+ Add user profile</button><button class="btn ghost" type="button" onclick="shareProfile()">Share search profile link</button></div><p class="muted" id="profileNotice"></p></div>
- <div class="section"><h3>Search settings</h3><div class="profileFields">
- <label>Profile name<input id="pName" maxlength="90"></label>
- <label>Target job titles (primary search criteria)<textarea id="pRoles" rows="3"></textarea></label>
- <label>Professional experience (used only for evaluating results, NOT for discovery)<textarea id="pExperience" rows="3"></textarea></label>
- <label>Work locations (primary search criteria — e.g. Bretagne; France)<textarea id="pLocations" rows="3"></textarea></label><label>Home/reference city for distance sorting<input id="pHomeCity" placeholder="e.g. Rennes, France"></label>
- <label>Excluded work locations<textarea id="pExcluded" rows="3"></textarea></label>
- <label>Minimum annual base salary (€)<input id="pSalary" type="number" min="0" step="1000"></label>
- <label>Search requirements / hard exclusions<textarea id="pRules" rows="4"></textarea></label><label>Candidate evaluation instructions (used AFTER discovery, not as search keywords)<textarea id="pPrompt" rows="9" placeholder="How to judge experience and mandatory requirements once jobs are found"></textarea></label></div>
- <div class="section" id="cvMaster"><h3>CV master</h3><p class="muted">The full CV used in every application brief. Kept in this browser, never sent to GitHub. Profile export includes it.</p><div class="toolbar" style="justify-content:flex-start"><label class="btn ghost" for="cvPdfFile">Load from PDF</label><input type="file" id="cvPdfFile" accept="application/pdf,.pdf" onchange="loadCvPdf(this.files&&this.files[0])" style="max-width:240px"></div><p id="cvStatus" role="status" class="muted" style="font-size:12px"></p><div class="profileFields"><label>Email printed on the CV<input id="pContactEmail" type="email" autocomplete="email" maxlength="160"></label><label>Phone printed on the CV<input id="pContactPhone" type="tel" autocomplete="tel" maxlength="40"></label><label style="grid-column:1/-1">CV text<textarea id="pCv" rows="12" placeholder="Load your CV from PDF or paste it here, then press Save preferences"></textarea></label></div></div>
- <div class="section" id="requirementSettings"><h3>Requirement checks</h3><p class="muted">Each job ad is checked against these answers to hide roles you can't take and list gaps. Stored in this browser only.</p><div class="profileFields">
-  <label>Languages you speak, with level<input id="pLanguages" placeholder="French: native; English: fluent; German: elementary" maxlength="300"></label>
-  <label>Cities where you can work on-site or hybrid<input id="pOnsiteCities" placeholder="e.g. Tallinn" maxlength="300"></label>
-  <label>Countries you can work remotely from (add EU to accept EU-wide roles)<input id="pRemoteCountries" placeholder="e.g. Estonia; EU" maxlength="300"></label>
-  <label>Industries you prefer (raises the match)<input id="pPreferredIndustries" placeholder="e.g. E-commerce; Insurance" maxlength="400"></label>
-  <label>Industries to hide<input id="pExcludedIndustries" placeholder="e.g. Cybersecurity; Public sector; Hospitality" maxlength="400"></label>
+ <div class="top"><div><h1>Settings</h1><p class="muted">Profiles, your background and your CV. Search settings are on the Opportunities page.</p></div><button class="btn ghost" onclick="closeSettings()">Back to jobs</button></div>
+ <div class="section"><h3>Profile</h3><div class="toolbar"><select id="profileSelect" aria-label="Active profile" onchange="switchProfile(this.value)"></select><button class="btn ghost" onclick="addProfile()">+ Add user profile</button><button class="btn ghost" type="button" onclick="shareProfile()">Share search profile link</button><button class="btn ghost" onclick="exportProfile()">Export JSON</button><button class="btn danger" id="deleteProfile" onclick="removeProfile()">Delete profile</button></div><p class="muted" id="profileNotice"></p>
+  <div class="profileFields"><label>Profile name<input id="pName" maxlength="90"></label></div>
+  <details style="margin-top:14px"><summary>Import a profile (JSON)</summary><p class="muted">Existing profiles are kept unless you approve a replacement.</p><input type="file" id="profileImportFile" aria-label="Profile JSON file" accept=".json,application/json" onchange="importProfileJSON(this.files && this.files[0])"></details><p class="muted" id="profileImportFeedback" aria-live="polite" style="font-size:12px"></p></div>
+ <div class="section" id="requirementSettings"><h3>Your background</h3><p class="muted">Each job ad is checked against these answers to list the requirements you are missing. Kept in this browser.</p><div class="profileFields">
+  <label>Professional experience<textarea id="pExperience" rows="3"></textarea></label>
   <label>Years of relevant experience<input id="pYears" type="number" min="0" max="50" step="1"></label>
   <label>Have you managed people (direct reports)?<select id="pManaged"><option value="">Not answered</option><option value="yes">Yes</option><option value="no">No</option></select></label>
   <label>Technical or engineering background?<select id="pTechnical"><option value="">Not answered</option><option value="yes">Yes</option><option value="no">No</option></select></label>
   <label>Sales methods you have really used<input id="pMethods" placeholder="e.g. MEDDICC; SPIN" maxlength="200"></label>
   <label>Skills and domains you have<textarea id="pSkillsHave" rows="2" placeholder="e.g. retail; ecommerce; product data; insurance software"></textarea></label>
-  <label>Requirements you don't meet (always counted as gaps)<textarea id="pSkillsLacking" rows="2" placeholder="e.g. hotel operations; FinOps; IT infrastructure"></textarea></label>
+  <label>Requirements you don't meet (always counted as missing)<textarea id="pSkillsLacking" rows="2" placeholder="e.g. hotel operations; FinOps; IT infrastructure"></textarea></label>
  </div></div>
+ <div class="section" id="cvMaster"><h3>CV master</h3><p class="muted">The full CV used in every application brief. Kept in this browser, never sent to GitHub. Profile export includes it.</p><div class="toolbar" style="justify-content:flex-start"><label class="btn ghost" for="cvPdfFile">Load from PDF</label><input type="file" id="cvPdfFile" accept="application/pdf,.pdf" onchange="loadCvPdf(this.files&&this.files[0])" style="max-width:240px"></div><p id="cvStatus" role="status" class="muted" style="font-size:12px"></p><div class="profileFields"><label>Email printed on the CV<input id="pContactEmail" type="email" autocomplete="email" maxlength="160"></label><label>Phone printed on the CV<input id="pContactPhone" type="tel" autocomplete="tel" maxlength="40"></label><label style="grid-column:1/-1">CV text<textarea id="pCv" rows="12" placeholder="Load your CV from PDF or paste it here, then press Save preferences"></textarea></label></div></div>
  <div class="section linkedin-import">
-  <h3>LinkedIn candidate profile</h3>
-  <p class="muted">JobSpy searches LinkedIn JOBS, not the candidate's LinkedIn account. Import a LinkedIn profile PDF with permission or paste profile text below. Files are read inside this browser, not uploaded to GitHub.</p>
+  <h3>LinkedIn profile</h3>
+  <p class="muted">Import your LinkedIn profile PDF or paste its text. The file is read in this browser and not uploaded.</p>
   <div class="profileFields">
    <label>LinkedIn profile URL<input id="pLinkedIn" type="url" placeholder="https://www.linkedin.com/in/..."></label>
    <label>Professional history / LinkedIn content<textarea id="pLinkedinText" rows="5" placeholder="Paste About and Experience from LinkedIn, or import the profile PDF below"></textarea></label>
@@ -564,10 +571,10 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
   <div class="toolbar"><label class="btn ghost" for="linkedinPdfFile">Import LinkedIn profile PDF</label><input type="file" id="linkedinPdfFile" accept="application/pdf,.pdf" onchange="readLinkedInPdf(this.files && this.files[0])" style="max-width:240px"></div>
   <p id="linkedinImportStatus" role="status" class="muted" style="font-size:12px"></p>
  </div>
- <h3>Information to confirm with this user</h3><p class="muted">Answer the missing questions before activating a customized search. Unanswered entries remain flagged; answers are included in JSON exports.</p><div id="missingQuestions"></div>
- <div class="toolbar"><button class="btn primary" onclick="saveProfile()">Save preferences</button><button class="btn ghost" onclick="saveAndScanProfile()">Save &amp; run scan</button><button class="btn ghost" onclick="exportProfile()">Export JSON</button><button class="btn danger" id="deleteProfile" onclick="removeProfile()">Delete profile</button></div>
- <p id="profileSaveFeedback" class="profile-feedback" role="status" aria-live="polite"></p><p class="muted" style="font-size:12px">Publicly listed search profiles are loaded from data/profiles-public.json in every browser, including incognito. Other profiles and private fields are saved only in this browser. Share search links contain a candidate name, search titles and regions (no CV or notes). Public scan results are not access-controlled. Editing a listed profile here does not update the shared directory; changes need a GitHub commit. Candidate-specific discovery scans can be triggered through the Vercel API or GitHub Actions; on this static GitHub Pages site, use the GitHub Actions fallback link. Results are unverified until employer-site checks. Private accounts still require a secure backend.</p>
- </div>
+ <div class="section" id="missingSection"><h3>Information to confirm with this user</h3><p class="muted">Unanswered entries stay flagged. Answers are included in JSON exports.</p><div id="missingQuestions"></div></div>
+ <div class="toolbar"><button class="btn primary" onclick="saveProfile()">Save preferences</button><button class="btn ghost" onclick="saveAndScanProfile()">Save &amp; run scan</button></div>
+ <p id="profileSaveFeedback" class="profile-feedback" role="status" aria-live="polite"></p>
+ <details class="muted" style="font-size:13px"><summary>What is public and what stays private</summary><p>Listed search profiles come from data/profiles-public.json and are visible to anyone, as are scan results. Everything else, including your CV, contact details and notes, is saved only in this browser. A shared search link contains the name, job titles and regions, never the CV or notes.</p></details>
 </section>
 </main>
 
@@ -858,14 +865,19 @@ async function importSearchFromLink(){
 
 function localProfileState(){try{const p=JSON.parse(localStorage.getItem('jobRadarProfileState_'+activeProfileId)||'{}');return {hidden:Array.isArray(p.hidden)?p.hidden:[],applied:Array.isArray(p.applied)?p.applied:[]}}catch{return {hidden:[],applied:[]}}}
 function saveLocalProfileState(){localStorage.setItem('jobRadarProfileState_'+activeProfileId,JSON.stringify(state))}
-const PROFILE_FIELDS={pName:'name',pRoles:'roles',pExperience:'experience',pLocations:'locations',pHomeCity:'homeCity',pExcluded:'excluded',pSalary:'salary',pRules:'rules',pPrompt:'searchPrompt',pLinkedIn:'linkedinUrl',pLinkedinText:'linkedinProfileText',
- pLanguages:'languages',pOnsiteCities:'onsiteCities',pRemoteCountries:'remoteCountries',pPreferredIndustries:'preferredIndustries',pCv:'cvText',pContactEmail:'contactEmail',pContactPhone:'contactPhone',pExcludedIndustries:'excludedIndustries',pYears:'yearsExperience',pManaged:'managedPeople',pTechnical:'technicalBackground',pMethods:'salesMethods',pSkillsHave:'skillsHave',pSkillsLacking:'skillsLacking'};
+// Search settings live on the Opportunities page and save field by field; the settings page holds the rest.
+const SEARCH_FIELDS={pRoles:'roles',pLocations:'locations',pHomeCity:'homeCity',pLanguages:'languages',pOnsiteCities:'onsiteCities',pRemoteCountries:'remoteCountries',pPreferredIndustries:'preferredIndustries',pExcludedIndustries:'excludedIndustries'};
+const PROFILE_FIELDS={pName:'name',pExperience:'experience',pLinkedIn:'linkedinUrl',pLinkedinText:'linkedinProfileText',pCv:'cvText',pContactEmail:'contactEmail',pContactPhone:'contactPhone',pYears:'yearsExperience',pManaged:'managedPeople',pTechnical:'technicalBackground',pMethods:'salesMethods',pSkillsHave:'skillsHave',pSkillsLacking:'skillsLacking'};
 function renderProfileSettings(){
  const el=document.getElementById('profileSelect'),top=document.getElementById('topProfileSelect');
  el.replaceChildren();if(top)top.replaceChildren();
  profiles.list.forEach(p=>{const opt=document.createElement('option');opt.value=p.id;opt.textContent=p.name;el.append(opt);if(top)top.append(opt.cloneNode(true))});
  el.value=activeProfileId;if(top)top.value=activeProfileId;
- for(const [id,k] of Object.entries(PROFILE_FIELDS)) document.getElementById(id).value=profile()[k]||'';
+ for(const [id,k] of Object.entries({...SEARCH_FIELDS,...PROFILE_FIELDS})) document.getElementById(id).value=profile()[k]||'';
+ // The owner's scan searches a fixed list of titles, so an editable list here would change nothing.
+ document.getElementById('rolesField').hidden=activeProfileId==='owner';
+ document.getElementById('locationsLabel').textContent=activeProfileId==='owner'?'I would move to':'Where to search, and where I would move';
+ document.getElementById('missingSection').hidden=!(profile().missingFields||[]).length;
  renderMissingQuestions();
  document.getElementById('deleteProfile').disabled=activeProfileId==='owner';
  document.getElementById('profileNotice').textContent=activeProfileId==='owner'?'Current production search and CV remain linked to this profile.':(publicProfileIds.has(activeProfileId)?'Listed in the public search-profile directory. Search titles and city are visible to anyone; CV and application history remain browser-local. ':'Local-only profile. To make it available to everyone, add a minimal entry in data/profiles-public.json. ')+'Scans use GitHub Actions/Vercel API. Private sign-in and cross-device sync are not yet implemented.';
@@ -879,14 +891,11 @@ function updateProfileUI(){
  if(activeProfileId==='owner'&&location.hostname.endsWith('github.io'))b.textContent='↻ Refresh listings';
  if(activeProfileId!=='owner')document.getElementById('scanMeta').textContent=profileResultMeta[activeProfileId]||'No current results for this profile; run an updated scan.';
  else updateOwnerScanMeta();
- const strongLabel=document.getElementById('strongLabel');if(strongLabel)strongLabel.textContent='High title/location relevance';
  const ownerLink=document.getElementById('ownerFreshScanLink');if(ownerLink)ownerLink.hidden=activeProfileId!=='owner';
  const sourceFilter=document.getElementById('jobSourceFilter');
  if(sourceFilter&&activeProfileId!=='owner')sourceFilter.value='all';
  const top=document.getElementById('topProfileSelect');if(top)top.value=activeProfileId;
- const city=document.getElementById('distanceOrigin');if(city)city.value=profile().homeCity||'';
  const radius=document.getElementById('distanceRadius');if(radius)radius.value=String(profile().distanceRadius||150);
- updateDistanceStats();
 }
 function showSettings(e){if(e)e.preventDefault();document.getElementById('radarView').style.display='none';document.getElementById('settingsView').style.display='block';refreshNavigation();renderProfileSettings()}
 function closeSettings(){document.getElementById('settingsView').style.display='none';document.getElementById('radarView').style.display='block';refreshNavigation()}
@@ -901,8 +910,14 @@ async function switchProfile(id){
 }
 function addProfile(){const id='local-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);profiles.list.push({id,name:'Friend profile',roles:'',experience:'',locations:'',excluded:'',salary:'',rules:''});storeProfiles();switchProfile(id)}
 function saveProfile(){const p=profile();for(const [id,k] of Object.entries(PROFILE_FIELDS))p[k]=document.getElementById(id).value.trim();
- p.distanceRadius=Number(document.getElementById('distanceRadius')?.value)||p.distanceRadius||150;
  saveQuestionAnswers();if(!p.name){alert('Please enter a profile name');return false}if(storeProfiles()){invalidateChecks();renderProfileSettings();updateProfileUI();renderCurrent();updateStats();profileFeedback('✓ Saved '+p.name+' in this browser. You can now run its discovery scan.');return true}return false}
+function saveSearchField(el){
+ profile()[SEARCH_FIELDS[el.id]]=el.value.trim();
+ const ok=storeProfiles();invalidateChecks();updateTickLabels();resetJobPage();updateStats();renderCurrent();renderMatching();
+ if(el.id==='pHomeCity'&&document.getElementById('withinRadius').checked)calculateDistances();
+ document.getElementById('searchSaved').textContent=ok?'✓ Saved in this browser.':'Could not save: browser storage is off or full.';
+}
+function openSearchSettings(focusId){showOpportunities();const d=document.getElementById('searchEdit');d.open=true;d.scrollIntoView({block:'center'});if(focusId)document.getElementById(focusId).focus({preventScroll:true})}
 async function saveAndScanProfile(){if(!saveProfile())return;closeSettings();await scan({currentTarget:document.getElementById('scanBtn')})}
 function removeProfile(){if(activeProfileId==='owner')return;if(!confirm('Delete this browser-only profile?'))return;localStorage.removeItem('jobRadarProfileState_'+activeProfileId);profiles.list=profiles.list.filter(p=>p.id!==activeProfileId);switchProfile('owner')}
 function exportProfile(){const b=new Blob([JSON.stringify(profile(),null,2)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='jobradar-profile.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
@@ -1032,32 +1047,20 @@ function onSortChanged(){
 }
 function updateDistanceRadius(value){
  profile().distanceRadius=Math.max(25,Math.min(2000,Number(value)||150));
- storeProfiles();updateDistanceStats();renderCurrent();
+ storeProfiles();resetJobPage();renderCurrent();
 }
 function nearbyBonus(job){
  const km=distanceKM(job),radius=Number(profile().distanceRadius)||150;
  return km===null||km>radius?0:Math.round(12*(1-km/radius));
 }
 function weightedFit(job){return Math.min(99,practicalFit(job)+nearbyBonus(job))}
-function updateDistanceStats(){
- const total=allProfileJobs().filter(j=>!isHidden(j));
- const known=total.filter(j=>distanceKM(j)!==null);
- const count=known.filter(j=>distanceKM(j)<=Number(profile().distanceRadius||150)).length;
- const stat=document.getElementById('lowHunter');
- if(stat)stat.textContent=known.length?String(count):'—';
- const label=document.getElementById('nearbyLabel');
- if(label)label.textContent='Within '+(profile().distanceRadius||150)+' km';
-}
+function onRadiusToggle(){onHardFilterChange();if(document.getElementById('withinRadius').checked)calculateDistances()}
 async function calculateDistances(){
- const originInput=document.getElementById('distanceOrigin');
- const input=String(originInput?.value||'').trim();
+ const input=String(profile().homeCity||'').trim();
  const status=document.getElementById('distanceStatus');
- if(!placeKey(input)){status.textContent='Enter a city and country, not a street address.';return}
+ if(!placeKey(input)){status.textContent='Add your city below to use distances.';document.getElementById('searchEdit').open=true;return}
  const id=activeProfileId;
  const token=++distanceRunToken;
- profile().homeCity=input;storeProfiles();
- const button=document.getElementById('calculateDistances');
- button.disabled=true;button.textContent='Locating…';
  status.textContent='Locating '+input+'…';
  try{
   const origin=await lookupCity(input);
@@ -1083,10 +1086,9 @@ async function calculateDistances(){
   if(token!==distanceRunToken||id!==activeProfileId)return;
   const known=allProfileJobs().filter(j=>distanceKM(j)!==null).length;
   const total=allProfileJobs().length;
-  status.textContent=known+' / '+total+' job distances available · straight-line km, not road travel time'+(unique.size>120?' · additional cities pending':'');
-  updateDistanceStats();renderCurrent();
+  status.textContent='Distance known for '+known+' / '+total+' jobs (straight line). Remote jobs have none.'+(unique.size>120?' Tick again to look up more cities.':'');
+  renderCurrent();
  }catch(err){if(token===distanceRunToken)status.textContent='Distance lookup unavailable: '+err.message}
- finally{if(token===distanceRunToken){button.disabled=false;button.textContent='Calculate distances'}}
 }
 function industryFor(job){
  const industry=String(job.industry||job.companyIndustry||job.company_industry||'').trim();
@@ -1234,8 +1236,7 @@ function submitManualJob(event){
  showOpportunities();
  document.getElementById('jobSearch').value='';
  document.getElementById('withinRadius').checked=false;
- currentFilter='all';
- document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));
+ setFilter('all');
  const allTab=document.querySelector('[data-tab="opportunities"]');
  if(allTab)switchTab('opportunities',allTab);
  document.getElementById('sortBy').value='newest';
@@ -1388,27 +1389,41 @@ function jobCheck(j){
  return out;
 }
 function hasHardFail(j){const c=jobCheck(j);return Boolean(c&&Object.values(c.result.hard).includes('fail'))}
-const HARD_FILTERS=[['hfWork','work'],['hfLanguage','language'],['hfCountry','country'],['hfIndustry','industry'],['hfGaps','gaps'],['hfRelationship','relationship']];
-const HARD_FILTER_NAMES={work:'office days',language:'language',country:'country',industry:'industry',gaps:'gaps',relationship:'not renewal-led'};
+const HARD_FILTERS=[['hfWork','work'],['hfLanguage','language'],['hfCountry','country'],['hfIndustry','industry'],['hfGaps','gaps'],['hfRelationship','relationship'],['hfMove','move'],['hfConfirmed','confirmed'],['newThisWeek','recent'],['europeRemoteOnly','europe'],['withinRadius','radius']];
+const HARD_FILTER_NAMES={work:'office days',language:'language',country:'country',industry:'industry',gaps:'missing requirement',relationship:'not renewal-led'};
 function hardFilterStorageKey(){return 'jobRadarHardFilters_'+activeProfileId}
 function activeHardFilters(){const v={};for(const [id,k] of HARD_FILTERS)v[k]=Boolean(document.getElementById(id)?.checked);return v}
 function loadHardFilters(){
  const p=profile();let saved=null;
  try{saved=JSON.parse(localStorage.getItem(hardFilterStorageKey())||'null')}catch{}
- const defaults={work:Boolean(p.onsiteCities),language:Boolean(p.languages),country:Boolean(p.remoteCountries),industry:Boolean(p.excludedIndustries),gaps:false,relationship:false};
+ const defaults={work:Boolean(p.onsiteCities),language:Boolean(p.languages),country:Boolean(p.remoteCountries),industry:Boolean(p.excludedIndustries)};
+ // The former Strict and Wide levels are now two of the ticks.
+ let level='';try{level=localStorage.getItem('jobRadarMatchMode_'+activeProfileId)||''}catch{}
  const v={...defaults,...(saved&&typeof saved==='object'?saved:{})};
+ if(level&&!(saved&&'confirmed' in saved)){if(level==='strict')v.confirmed=v.gaps=true;if(level==='wide')v.move=true}
  for(const [id,k] of HARD_FILTERS){const el=document.getElementById(id);if(el)el.checked=Boolean(v[k])}
- const cities=String(p.onsiteCities||'').split(/[;,\n]/).map(x=>x.trim()).filter(Boolean);
- const label=document.getElementById('hfWorkLabel');if(label)label.textContent=cities.length?'need office days outside '+cities.join(', '):'need office days (set your cities)';
+ updateTickLabels();
+}
+function updateTickLabels(){
+ const p=profile(),list=v=>String(v||'').split(/[;,\n]/).map(x=>x.trim()).filter(Boolean),set=(id,t)=>{document.getElementById(id).textContent=t};
+ const home=list(p.remoteCountries).filter(x=>!/^eu$/i.test(x)),cities=list(p.onsiteCities),no=list(p.excludedIndustries);
+ set('hfCountryLabel','Can be done from '+(home.join(' or ')||'my country'));
+ set('hfWorkLabel','No office days outside '+(cities.join(', ')||'my cities'));
+ set('hfIndustryLabel','Skip industries I do not want'+(no.length?'':' (none listed)'));
+ set('radiusCity','of '+(list(p.homeCity)[0]||'my city'));
+}
+function resetTicks(){
+ try{localStorage.removeItem(hardFilterStorageKey());localStorage.removeItem('jobRadarMatchMode_'+activeProfileId)}catch{}
+ loadHardFilters();resetJobPage();renderCurrent();renderMatching();
 }
 function onHardFilterChange(){
  try{localStorage.setItem(hardFilterStorageKey(),JSON.stringify(activeHardFilters()))}catch{}
- resetJobPage();renderCurrent();
+ resetJobPage();renderCurrent();renderMatching();
 }
 /** Why the current criteria hide a job, or ''. */
-function failedHardFilter(j,f,mode=matchMode()){
+function failedHardFilter(j,f){
  const c=jobCheck(j);
- return c&&matchLib?matchLib.hiddenReason(j,c.result,f,mode,requirementProfile()):'';
+ return c&&matchLib?matchLib.hiddenReason(j,c.result,f,requirementProfile()):'';
 }
 let hardFilterCounts={total:0};
 function updateHardFilterStatus(items){
@@ -1416,8 +1431,10 @@ function updateHardFilterStatus(items){
  if(!reqLib){el.textContent=requirementLoadError||'Loading requirement checks…';return}
  const parts=Object.entries(hardFilterCounts).filter(([k,n])=>k!=='total'&&n).map(([k,n])=>n+' '+HARD_FILTER_NAMES[k]);
  const noText=items.filter(j=>!jobCheck(j)?.analysis.hasDescription).length;
- el.textContent=(hardFilterCounts.total?hardFilterCounts.total+' hidden ('+parts.join(', ')+').':(currentTab==='opportunities'?'Nothing hidden by these filters.':'Filters apply to the Opportunities tab only.'))+
-  ' Unclear details never hide a job.'+(noText?' '+noText+' shown without job-ad text yet, so their checks are incomplete.':'');
+ if(currentTab!=='opportunities'){el.textContent='These ticks apply to the Opportunities tab.';return}
+ const strict=document.getElementById('hfConfirmed').checked;
+ el.textContent=items.length+' '+(items.length===1?'job matches':'jobs match')+'. '+(hardFilterCounts.total?hardFilterCounts.total+' hidden: '+parts.join(', ')+'.':'Nothing hidden by your criteria.')+
+  (!strict&&noText?' '+noText+' of those shown have no ad text yet, so they are not fully checked.':'');
 }
 function checkBadgesHtml(j){
  const c=jobCheck(j);if(!c||!reqLib)return '';
@@ -1435,61 +1452,6 @@ function renderChecks(j){
   return '<div class="check-row"><span class="check-icon '+tone+'" aria-hidden="true">'+sym+'</span><div><div class="check-head"><span class="sr-only">'+word+': </span>'+escapeJobText(x.title)+' · <span class="'+tone+'">'+escapeJobText(x.label)+'</span></div>'+
   (x.evidence?'<q>'+escapeJobText(x.evidence)+'</q>':'')+(x.inferred?'<div class="check-sub">Inferred, not stated in the ad</div>':'')+'</div></div>'}).join('');
 }
-function showRequirementSettings(){showSettings();const el=document.getElementById('requirementSettings');if(el){el.scrollIntoView({block:'start'});document.getElementById('pLanguages')?.focus({preventScroll:true})}}
-
-/* ---- Flexibility: how firmly the chosen criteria apply (per profile) ---- */
-function modeKey(){return 'jobRadarMatchMode_'+activeProfileId}
-function matchMode(){let m='';try{m=localStorage.getItem(modeKey())||''}catch{}return ['strict','balanced','wide'].includes(m)?m:'balanced'}
-function setMatchMode(m){try{localStorage.setItem(modeKey(),m)}catch{}resetJobPage();updateStats();renderCurrent()}
-const MODE_NOTES={strict:'Only jobs whose ad confirms every criterion, with no requirement gaps.',balanced:'Hides what the ad says you cannot take. Unclear jobs stay visible, marked with a question.',wide:'Also shows office and hybrid roles in the countries you would move to.'};
-function openJobPool(){return allProfileJobs().filter(j=>ownerGeographyAllowed(j)&&!isHidden(j)&&!isApplied(j))}
-function renderCriteria(){
- const list=document.getElementById('criteriaList');if(!list)return;
- const p=profile(),mode=matchMode(),f=activeHardFilters();
- const roles=String(p.roles||'').split(/[;\n]/).map(x=>x.trim()).filter(Boolean);
- const tidy=v=>String(v||'').split(/[;\n]/).map(x=>x.trim()).filter(Boolean).join(', ');
- const rows=[
-  ['Roles',roles.length?roles.slice(0,3).join(', ')+(roles.length>3?' and '+(roles.length-3)+' more':''):''],
-  ['Work remotely from',tidy(p.remoteCountries)],['Office days only in',tidy(p.onsiteCities)],
-  ['Would move to (Wide)',tidy(p.locations)],['Languages',tidy(p.languages)],
-  ['Preferred industries',tidy(p.preferredIndustries)],['Hidden industries',tidy(p.excludedIndustries)||'None'],
-  ['Minimum base salary',p.salary?'€'+Number(p.salary).toLocaleString('en-US')+', shown only: most ads leave it out':'']
- ];
- list.innerHTML=rows.map(([k,v])=>'<div><dt>'+escapeJobText(k)+'</dt><dd>'+escapeJobText(v||'Not set')+'</dd></div>').join('');
- document.getElementById('criteriaNote').textContent=MODE_NOTES[mode];
- document.querySelectorAll('.criteria [data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
- const pool=openJobPool();
- for(const [m,id] of [['strict','countStrict'],['balanced','countBalanced'],['wide','countWide']])document.getElementById(id).textContent=matchLib?pool.filter(j=>!failedHardFilter(j,f,m)).length:'';
-}
-/* ---- Today: newly found jobs that meet the criteria, best first ---- */
-let digestDays=1,digestChosen=false;
-function setDigestDays(n){digestDays=n;digestChosen=true;renderToday()}
-function renderToday(){
- const host=document.getElementById('todayList'),sub=document.getElementById('todaySub');if(!host)return;
- if(!matchLib){sub.textContent=requirementLoadError||'Loading your matches…';return}
- const f=activeHardFilters();
- const scored=openJobPool().filter(j=>j.type!=='manual'&&!failedHardFilter(j,f)).map(job=>({job,...jobMatch(job)}));
- let d=matchLib.digest(scored,{days:digestDays,limit:6});
- // A quiet day falls back to the week, and says so.
- const quiet=!d.total&&digestDays===1&&!digestChosen;
- if(quiet)d=matchLib.digest(scored,{days:7,limit:6});
- const shown=quiet?7:digestDays;
- const period=n=>n===1?'since yesterday':'in the last '+n+' days';
- sub.textContent=(quiet?'Nothing new since yesterday. ':'')+(d.total?d.total+' new '+(d.total===1?'match':'matches')+' '+period(shown)+(d.total>d.items.length?', best '+d.items.length+' shown':''):'No new match '+period(shown)+'.');
- document.querySelectorAll('.today [data-days]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.days)===shown)));
- const stale=document.getElementById('todayStale');
- const old=activeProfileId==='owner'?Object.entries(feedDates).map(([name,at])=>[name,matchLib.freshness(at)]).filter(([,x])=>x.state!=='fresh'):[];
- stale.hidden=!old.length;
- stale.textContent=old.map(([name,x])=>name+' scan is '+(x.hours===null?'missing':Math.round(x.hours/24)+' days old')).join(' · ');
- if(!d.items.length){host.innerHTML='<div class="today-empty">Nothing matches your criteria here.'+(matchMode()==='wide'?'':'<button type="button" onclick="setMatchMode(\'wide\')">Widen the search</button>')+'</div>';return}
- host.innerHTML=d.items.map(({job:j,score,reasons})=>{
-  if(!/^[a-zA-Z0-9_-]+$/.test(j.id))return '';
-  const why=[...reasons].sort((a,b)=>Math.abs(b.points)-Math.abs(a.points)).slice(0,3);
-  return '<article class="today-card"><div class="match">'+score+' match</div><h3>'+escapeJobText(j.title)+'</h3><div class="who">'+escapeJobText(j.company)+' · '+escapeJobText(String(j.location||'').slice(0,90))+' · '+escapeJobText(jobPostingSite(j))+'</div>'+
-   (why.length?'<ul class="why">'+why.map(r=>'<li>'+(r.points>0?'✓ ':r.points<0?'! ':'? ')+escapeJobText(r.text)+'</li>').join('')+'</ul>':'')+
-   '<div class="row-actions"><button type="button" class="btn primary small" onclick="openDrawer(\''+j.id+'\');document.getElementById(\'applyKit\').scrollIntoView({block:\'start\'})">Prepare application</button><button type="button" class="btn ghost small" onclick="dismissJob(\''+j.id+'\')">Not for me</button></div></article>'}).join('');
-}
-async function dismissJob(id){await persistState('hide',id)}
 /* ---- Decisions are always kept here, even when the server refuses them ---- */
 function showSyncNotice(message,expired){
  const el=document.getElementById('syncNotice');if(!el)return;
@@ -1538,6 +1500,19 @@ async function loadCvPdf(file){
  catch(e){status.textContent='Could not read this PDF: '+(e.message||e)+'. Paste the text instead.'}
 }
 let feedDates={};
+function renderStale(){
+ const el=document.getElementById('scanStale');
+ const old=activeProfileId==='owner'&&matchLib?Object.entries(feedDates).map(([name,at])=>[name,matchLib.freshness(at)]).filter(([,x])=>x.state!=='fresh'):[];
+ el.hidden=!old.length;
+ el.textContent=old.map(([name,x])=>name+' scan is '+(x.hours===null?'missing':Math.round(x.hours/24)+' days old')).join(' · ');
+}
+/** Career Ops repeats every site of a role: show the first few, keep the rest in the tooltip. */
+function locationHtml(value){
+ const text=String(value||''),sites=(text.match(/,/g)||[]).length>4?/\s*[·;|,]\s*/:/\s*[·;|]\s*/;
+ const all=[...new Set(text.split(sites).map(x=>x.trim()).filter(Boolean))];
+ if(all.length<4)return escapeJobText(all.join(' · ')||'—');
+ return '<span title="'+escapeJobText(all.join(' · '))+'">'+escapeJobText(all.slice(0,3).join(' · '))+' <span class="sub">+'+(all.length-3)+' more</span></span>';
+}
 let requirementLoadError='';
 Promise.all([import('./scanner/requirements.mjs'),import('./scanner/matching.mjs')]).then(([m,n])=>{reqLib=m;matchLib=n;invalidateChecks();renderCurrent();updateStats();if(activeJobId&&drawer.classList.contains('open')){const j=allProfileJobs().find(x=>x.id===activeJobId);if(j)renderChecks(j)}})
  .catch(e=>{requirementLoadError='Requirement checks unavailable ('+(location.protocol==='file:'?'open the site through a local server':String(e.message||e))+').';updateHardFilterStatus([])});
@@ -1570,9 +1545,12 @@ function filteredJobs(){
   if(source==='fresh')list=list.filter(j=>j.source==='owner-public-ats'||j.id.startsWith('ownerats-'));
   else if(source==='careerops')list=list.filter(j=>j.id.startsWith('careerops-'));
   else if(source==='manual')list=list.filter(j=>j.type==='manual');
+  // The "Show only" ticks, like the others, never hide a saved, applied or hidden job in its own tab.
+  if(currentTab==='opportunities'){
   if(document.getElementById('withinRadius')?.checked)list=list.filter(j=>{const km=distanceKM(j);return km!==null&&km<=Number(profile().distanceRadius||150)});
   if(document.getElementById('newThisWeek')?.checked)list=list.filter(j=>discoveredTimestamp(j)>Date.now()-7*86400000);
   if(document.getElementById('europeRemoteOnly')?.checked)list=list.filter(j=>j.locationCategory==='europe-remote'||/(?:remote.{0,18}(?:eu\b|europe|emea)|(?:europe|emea).{0,18}remote)/i.test(j.location||''));
+  }
   const query=(document.getElementById('jobSearch')?.value||'').trim().toLocaleLowerCase();
   if(query)list=list.filter(j=>[j.company,j.title,j.location,j.domain,j.salary].some(v=>String(v||'').toLocaleLowerCase().includes(query)));
   hardFilterCounts={total:0};
@@ -1643,7 +1621,7 @@ async function enrichVisibleJobs(){
         const j=queue.shift();
         await enrichListJob(j);
         const row=document.querySelector('[data-job-id="'+CSS.escape(j.id)+'"] .salary');
-        if(row) row.textContent=j.salary||'Undisclosed';
+        if(row&&j.salary&&j.salary!=='Undisclosed'){row.textContent=j.salary;row.classList.remove('none')}
       }
     });
     await Promise.all(workers);
@@ -1654,23 +1632,23 @@ async function enrichVisibleJobs(){
 
 function renderCurrent(){
   const host=document.getElementById('jobs');host.querySelectorAll('.data,.empty').forEach(x=>x.remove());
-  const scoreLabel=document.getElementById('scoreColumnLabel');if(scoreLabel)scoreLabel.textContent=sortBy.value==='proximity'?'Search fit + near':'Search fit';
+  const scoreLabel=document.getElementById('scoreColumnLabel');if(scoreLabel)scoreLabel.textContent=sortBy.value==='proximity'?'Match + near':'Match';
   const items=filteredJobs();
-  updateHardFilterStatus(items);renderCriteria();renderToday();
+  updateHardFilterStatus(items);renderStale();
   const counter=document.getElementById('visibleCount');
   const rendered=items.slice(0,visibleJobLimit);
   if(counter)counter.textContent=(items.length>visibleJobLimit?'Showing '+rendered.length+' of ':'')+items.length+' '+(activeProfileId==='owner'?'role':'unverified lead')+(items.length===1?'':'s')+' in this view';
   const more=document.getElementById('jobLoadMore');
   more.hidden=items.length<=rendered.length;
   document.getElementById('jobLoadMoreMeta').textContent=items.length-rendered.length+' more available';
-  if(!items.length){const e=document.createElement('div');e.className='empty';e.textContent=activeProfileId==='owner'?'No jobs in this folder.':(profileResultMeta[activeProfileId]||'No current results for this profile')+' Use Run scan above to refresh. Employer verification is still required.';host.appendChild(e);return}
+  if(!items.length){const e=document.createElement('div');e.className='empty';e.textContent=activeProfileId==='owner'?(currentTab==='opportunities'?'No job matches these settings. Untick one above to see more.':'No jobs in this folder.'):(profileResultMeta[activeProfileId]||'No current results for this profile')+' Use Run scan above to refresh. Employer verification is still required.';host.appendChild(e);return}
   rendered.forEach(j=>{
     const r=document.createElement('div');r.className='row data'+(j.type.includes('blocked')?' blocked':'');r.dataset.jobId=j.id;
     const url=safeUrl(j.applyUrl)||safeUrl(j.sourceUrl);
     const sourceLabel=jobPostingSite(j),discoveryLabel=jobDiscoveryLabel(j);
     const km=distanceKM(j);
     const inRadius=km!==null&&km<=Number(profile().distanceRadius||150);
-    const proximityText=km===null?'—':km.toLocaleString()+' km';
+    const salary=j.salary&&j.salary!=='Undisclosed'?j.salary:'';
     const industry=industryFor(j);
     const vacancy=vacancyInfo(j);
     const mode=sortBy.value;
@@ -1679,19 +1657,15 @@ function renderCurrent(){
     const bonus=proximityMode?nearbyBonus(j):0;
     const id=String(j.id||'');
     if(!/^[a-zA-Z0-9_-]+$/.test(id))return;
-    const applyLink=url?'<a href="'+escapeJobText(url)+'" target="_blank" rel="noopener noreferrer">Job ad ↗</a>':'';
     const sourceLink=url?'<a href="'+escapeJobText(url)+'" target="_blank" rel="noopener noreferrer" title="Open original posting">'+escapeJobText(sourceLabel)+' ↗</a>':'<span>'+escapeJobText(sourceLabel)+'</span>';
-    r.innerHTML='<div><input type="checkbox" '+(selectedJobs.has(id)?'checked':'')+' onchange="toggleJobSelection(\''+id+'\',this.checked)"></div>'+
-      '<div><div class="company">'+escapeJobText(j.company)+'</div><div class="title">'+escapeJobText(j.title)+'</div><div class="meta">'+(discoveredTimestamp(j)>Date.now()-7*86400000?'<span class="pill good">NEW</span>':'')+checkBadgesHtml(j)+followUpBadge(j)+applyLink+'</div></div>'+
-      '<div class="score">'+(j.type==='manual'?'—':score)+(bonus?'<div class="muted" style="font-size:10px">+'+bonus+' nearby</div>':'')+'</div>'+
-      '<div class="industry">'+escapeJobText(industry)+'</div>'+
-      '<div>'+escapeJobText(j.location||'—')+'</div>'+
-      '<div class="source-column">'+sourceLink+'<small>'+escapeJobText(discoveryLabel)+'</small></div>'+
-      '<div class="'+(inRadius?'proximity-near':km===null?'proximity-unknown':'')+'">'+escapeJobText(proximityText)+'</div>'+
-      '<div>'+escapeJobText(displayJobDate(j))+'</div>'+
-      '<div class="salary">'+escapeJobText(j.salary&&j.salary!=='Undisclosed'?j.salary:'—')+'</div>'+
-      '<div><span class="pill '+vacancy.tone+'">'+escapeJobText(vacancy.label)+'</span></div>'+
-      '<div class="actions"><button class="btn ghost small" onclick="openDrawer(\''+id+'\')">Review</button></div>';
+    r.innerHTML='<div class="c-check"><input type="checkbox" aria-label="Select '+escapeJobText(j.title+', '+j.company)+'" '+(selectedJobs.has(id)?'checked':'')+' onchange="toggleJobSelection(\''+id+'\',this.checked)"></div>'+
+      '<div class="c-role"><div class="title">'+escapeJobText(j.title)+'</div><div class="company">'+escapeJobText(j.company)+(industry==='Not specified'?'':' <span class="industry">· '+escapeJobText(industry.replace(/^Likely: /,''))+'</span>')+'</div><div class="meta">'+(discoveredTimestamp(j)>Date.now()-7*86400000?'<span class="pill good">New</span>':'')+checkBadgesHtml(j)+followUpBadge(j)+'</div></div>'+
+      '<div class="c-score score">'+(j.type==='manual'?'—':score)+(bonus?'<div class="sub">+'+bonus+' near</div>':'')+'</div>'+
+      '<div class="c-loc">'+locationHtml(j.location)+(km===null?'':'<div class="sub'+(inRadius?' proximity-near':'')+'">'+km.toLocaleString()+' km away</div>')+'</div>'+
+      '<div class="c-post">'+escapeJobText(displayJobDate(j))+'<div class="source-column">'+sourceLink+'<small>'+escapeJobText(discoveryLabel)+'</small></div></div>'+
+      '<div class="salary'+(salary?'':' none')+'">'+escapeJobText(salary||'—')+'</div>'+
+      '<div class="c-vac"><span class="pill '+vacancy.tone+'">'+escapeJobText(vacancy.label)+'</span></div>'+
+      '<div class="c-act"><button type="button" class="btn ghost small" onclick="openDrawer(\''+id+'\')">Review</button></div>';
     host.appendChild(r);
   });
   updateBulkBar();
@@ -1776,18 +1750,14 @@ function showOpportunities(e){
 function openMatchingArchived(){
  showOpportunities();
  document.getElementById('jobSearch').value='';
- document.getElementById('withinRadius').checked=false;
- currentFilter='all';
- document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));
+ setFilter('all');
  const tab=document.querySelector('[data-tab="hidden"]');
  if(tab)switchTab('hidden',tab);
 }
 function openMatchingShortlist(){
  showOpportunities();
  document.getElementById('jobSearch').value='';
- document.getElementById('withinRadius').checked=false;
- currentFilter='all';
- document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));
+ setFilter('all');
  const tab=document.querySelector('[data-tab="shortlist"]');
  if(tab)switchTab('shortlist',tab);
 }
@@ -1864,14 +1834,11 @@ function decideMatch(choice){
 
 function updateStats(){
   const shortlist=document.getElementById('shortlistTabCount');if(shortlist)shortlist.textContent=allProfileJobs().filter(j=>matchingYesIds().has(j.id)&&!isHidden(j)&&!isApplied(j)).length;
-  const archived=document.getElementById('hiddenTabCount');if(archived)archived.textContent=state.hidden.length;
-  strong.textContent=allProfileJobs().filter(j=>!isHidden(j)&&!isApplied(j)&&practicalFit(j)>=80).length;
-  updateDistanceStats();
   applied.textContent=allProfileJobs().filter(j=>isApplied(j)&&!isHidden(j)).length;
   hiddenCount.textContent=state.hidden.length;
 }
 function switchTab(tab,el){currentTab=tab;resetJobPage();document.querySelectorAll('[data-tab]').forEach(x=>x.classList.remove('active'));el.classList.add('active');renderCurrent()}
-function setFilter(filter,el){currentFilter=filter;resetJobPage();document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));el.classList.add('active');renderCurrent()}
+function setFilter(filter){currentFilter=filter;document.getElementById('roleTypeFilter').value=filter;resetJobPage();renderCurrent()}
 function jumpToTab(e,tab){if(e)e.preventDefault();showOpportunities();const button=document.querySelector('[data-tab="'+tab+'"]');if(button)switchTab(tab,button)}
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)){if(document.getElementById('radarView').style.display!=='none'){e.preventDefault();document.getElementById('jobSearch').focus();}}});
 async function enrichJobDetails(j){
@@ -2296,7 +2263,7 @@ function updateOwnerScanMeta(){
  const oldCount=jobs.filter(j=>j.id.startsWith('careerops-')&&ownerGeographyAllowed(j)).length;
  if(ownerAtsscanMeta){
   const m=ownerAtsscanMeta;
-  scanMeta.textContent='IT/SaaS ATS: '+m.count+' current listed leads · '+m.newCount+' newly indexed last run · '+m.sourcesSucceeded+'/'+m.sourcesChecked+' boards checked · '+new Date(m.generatedAt).toLocaleString()+' · Career Ops historical leads: '+oldCount;
+  scanMeta.textContent='Last scan '+new Date(m.generatedAt).toLocaleString(undefined,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · '+m.count+' jobs from employer boards ('+m.newCount+' new) · '+oldCount+' from Career Ops'+(m.sourcesSucceeded<m.sourcesChecked?' · '+(m.sourcesChecked-m.sourcesSucceeded)+' of '+m.sourcesChecked+' boards did not answer':'');
  }else scanMeta.textContent=lastScanGeneratedAt?'Career Ops snapshot: '+new Date(lastScanGeneratedAt).toLocaleString()+' · '+oldCount+' older leads':'No source scan available';
 }
 async function loadScannedJobs(){
@@ -2316,7 +2283,7 @@ async function scanSelectedProfile(e){
  const b=e?.currentTarget||document.getElementById('scanBtn');
  const p=profile();
  const roles=String(p.roles||'').trim();
- if(!roles){showSettings();profileFeedback('Please specify at least one target job title, then Save preferences.');return}
+ if(!roles){openSearchSettings('pRoles');document.getElementById('searchSaved').textContent='Add at least one job title, then run the scan.';return}
  b.disabled=true;b.textContent='Starting…';scanMeta.textContent='Requesting scan for '+p.name+'…';
  const id=activeProfileId;
  try{

@@ -49,19 +49,20 @@ try{
  console.log('PAGE ERRORS:',pageErrors);
  await page.waitForFunction(() => document.querySelector('#profileImportFeedback')?.textContent.includes('Imported and saved'));
  await page.waitForFunction(() => document.querySelector('#topProfileSelect')?.value === 'local-test-candidate-001');
- await page.locator('#pHomeCity').fill('Rennes, France');
  await page.getByRole('button',{name:'Save preferences'}).click();
  await page.locator('#settingsView button',{hasText:'Back to jobs'}).click();
+ await page.locator('#searchEdit summary').click();
+ if((await page.locator('#pRoles').inputValue())!==candidate.roles)throw Error('Imported job titles missing from the search settings');
+ await page.locator('#pHomeCity').fill('Rennes, France');await page.locator('#pHomeCity').blur();
  await page.waitForFunction(()=>document.querySelectorAll('#jobs .row.data').length===2);
  if(!await page.locator('#jobs').getByText('Food manufacturing').count())throw Error('industry absent');
  if(await page.locator('#jobs').getByText('Not verified').count()!==2)throw Error('vacancy status missing');
- await page.locator('#calculateDistances').click();
+ await page.locator('#withinRadius').check();
  await page.waitForFunction(()=>document.querySelector('#distanceStatus')?.textContent.includes('2 / 2'));
  const distances=await page.locator('#jobs .row.data').allTextContents();
  if(!distances.some(x=>x.includes('0 km'))||!distances.some(x=>x.includes(' km')))throw Error('distances missing');
  await page.locator('#sortBy').selectOption('nearest');
  if(!String(await page.locator('#jobs .row.data').first().textContent()).includes('Example Software'))throw Error('nearest sort failed');
- await page.locator('#withinRadius').check();
  if(await page.locator('#jobs .row.data').count()!==2)throw Error('radius filter unexpectedly removed jobs');
 
  // Tinder-like Job Matching must update the original Opportunities table.

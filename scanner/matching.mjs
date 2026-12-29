@@ -1,17 +1,13 @@
 /**
- * Matching, digest and application-brief logic for the dashboard.
+ * Matching and application-brief logic for the dashboard.
  *
  * Pure ES module (no Node or DOM imports), so it is unit tested in Node and
  * loaded by index.html. It works on the output of requirements.mjs and on the
  * active profile, both of which stay in the browser.
  *
- * Flexibility levels decide how firmly the chosen criteria apply:
- *   strict   – every criterion must be confirmed by the ad, and no gaps
- *   balanced – hide only what the ad says you can't take; unclear stays visible
- *   wide     – balanced, plus office roles in countries you'd move to
+ * Every criterion is one tick. `move` lets in office roles in countries the
+ * candidate would move to; `confirmed` also hides what the ad leaves unclear.
  */
-
-export const MODES = ['strict', 'balanced', 'wide'];
 
 /* ------------------------------------------------------------- locations */
 
@@ -48,16 +44,16 @@ export function inAcceptedPlace(location, profile = {}) {
  * @param {object} result evaluateJob() output
  * @param {object} criteria which criteria are switched on
  */
-export function hiddenReason(job, result, criteria, mode = 'balanced', profile = {}) {
+export function hiddenReason(job, result, criteria, profile = {}) {
   if (!result) return '';
-  const strict = mode === 'strict';
-  const canMove = mode === 'wide' && inAcceptedPlace(job?.location, profile);
+  const strict = Boolean(criteria.confirmed);
+  const canMove = criteria.move && inAcceptedPlace(job?.location, profile);
   const { work, language, country } = result.hard;
   if (criteria.work && !canMove && (work === 'fail' || (strict && work === 'unknown'))) return 'work';
   if (criteria.language && (language === 'fail' || (strict && language === 'unknown'))) return 'language';
   if (criteria.country && !canMove && (country === 'fail' || (strict && country === 'unknown'))) return 'country';
   if (criteria.industry && result.industryExcluded) return 'industry';
-  if ((criteria.gaps || strict) && result.gaps.length) return 'gaps';
+  if (criteria.gaps && result.gaps.length) return 'gaps';
   if (criteria.relationship && !result.relationshipLed) return 'relationship';
   return '';
 }
@@ -92,31 +88,7 @@ export function matchScore(baseFit, analysis, result, profile = {}) {
   return { score, reasons };
 }
 
-/* --------------------------------------------------------------- digest */
-
-const DAY = 86400000;
-const dayStart = ms => { const d = new Date(ms); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); };
-
-/**
- * Newly found jobs, best first. Dates may be day-only ("2026-12-28"), so the
- * window is counted in calendar days: days=1 means since yesterday.
- * @param {Array<{job:object, score:number}>} scored
- */
-export function digest(scored, { days = 1, now = Date.now(), limit = 8 } = {}) {
-  const from = dayStart(now) - days * DAY;
-  const fresh = scored.filter(({ job }) => {
-    const seen = Date.parse(job.firstSeenAt || '');
-    return Number.isFinite(seen) && seen >= from;
-  });
-  // One employer often lists the same role once per city: keep the best one.
-  const best = new Map();
-  for (const row of [...fresh].sort((a, b) => b.score - a.score)) {
-    const key = `${row.job.company}|${row.job.title}`.toLowerCase();
-    if (!best.has(key)) best.set(key, row);
-  }
-  const rows = [...best.values()];
-  return { total: rows.length, items: rows.slice(0, limit) };
-}
+/* ------------------------------------------------------------ freshness */
 
 /** 'fresh' within 30 hours, otherwise 'stale'; 'unknown' without a date. */
 export function freshness(generatedAt, now = Date.now()) {
@@ -175,6 +147,8 @@ export function applicationBrief(job, result, cv, description = '') {
     String(description || '').trim() || `(the ad text was not collected, open it here: ${job.applyUrl || job.sourceUrl || ''})`
   ].join('\n');
 }
+
+const DAY = 86400000;
 
 /** Follow up a week after applying, once. */
 export function followUp(entry, now = Date.now()) {

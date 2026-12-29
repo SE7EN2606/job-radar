@@ -1034,4 +1034,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/hays-2/jobs/account-manager-business-developer-it-h-f_paris | Hays | Account Manager / Business Developer IT H/F | Paris, France | 35000-45000 EUR | posted: 2026-12-29
 - [ ] https://www.welcometothejungle.com/en/companies/stormshield/jobs/regional-account-manager-poland-f-m_warszawa | Stormshield | Regional Account Manager Poland F/M | Warsaw, Poland | posted: 2026-12-29
 
+- [ ] https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-poland?utm_source=api | Okendo | Customer Success Manager - Remote, Poland | Poland | posted: 2026-12-29
+- [ ] https://himalayas.app/companies/nordic-investin-group/jobs/lawgent-account-executive?utm_source=api | Nordic Investin Group | Lawgent: Account Executive | Sweden | posted: 2026-12-29
+- [ ] https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-portugal?utm_source=api | Okendo | Customer Success Manager - Remote, Portugal | Portugal | posted: 2026-12-29
+
 ## Processed

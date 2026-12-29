@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T11:18:31.528Z",
+  "generatedAt": "2026-12-29T19:10:09.927Z",
   "source": "career-ops",
-  "count": 957,
+  "count": 959,
   "jobs": [
     {
       "id": "careerops-303bce05fc2f12f05c44",
@@ -16385,6 +16385,50 @@
       "locationEligibility": "Check work location and employment authorization",
       "trustScore": "",
       "language": ""
+    },
+    {
+      "id": "careerops-493199b7db5825f3eb8a",
+      "company": "Okendo",
+      "title": "Customer Success Manager - Remote, Portugal",
+      "fit": 74,
+      "domainFit": 74,
+      "hunter": "Low",
+      "location": "Portugal",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned growth",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: himalayas-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "himalayas.app · Career Ops",
+      "postingSite": "himalayas.app",
+      "discoveryMethod": "Career Ops himalayas-api",
+      "foundVia": "Career Ops · himalayas.app",
+      "provider": "himalayas-api",
+      "sourceUrl": "https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-portugal?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-portugal?utm_source=api",
+      "originalPostingUrl": "https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-portugal?utm_source=api",
+      "companyUrl": "https://himalayas.app",
+      "datePosted": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
+      "description": "",
+      "descriptionStatus": "unavailable",
+      "descriptionCheckedAt": "2026-12-29T19:10:09.997Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
+      "trustScore": "",
+      "language": "",
+      "descriptionAttempts": 1
     },
     {
       "id": "careerops-da775045e5a67e6b58ff",
@@ -34791,6 +34835,50 @@
       "language": ""
     },
     {
+      "id": "careerops-31c26593744b385be174",
+      "company": "Nordic Investin Group",
+      "title": "Lawgent: Account Executive",
+      "fit": 64,
+      "domainFit": 64,
+      "hunter": "Medium",
+      "location": "Sweden",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned ae",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: himalayas-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "himalayas.app · Career Ops",
+      "postingSite": "himalayas.app",
+      "discoveryMethod": "Career Ops himalayas-api",
+      "foundVia": "Career Ops · himalayas.app",
+      "provider": "himalayas-api",
+      "sourceUrl": "https://himalayas.app/companies/nordic-investin-group/jobs/lawgent-account-executive?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/nordic-investin-group/jobs/lawgent-account-executive?utm_source=api",
+      "originalPostingUrl": "https://himalayas.app/companies/nordic-investin-group/jobs/lawgent-account-executive?utm_source=api",
+      "companyUrl": "https://himalayas.app",
+      "datePosted": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
+      "description": "",
+      "descriptionStatus": "unavailable",
+      "descriptionCheckedAt": "2026-12-29T19:10:09.997Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
+      "trustScore": "",
+      "language": "",
+      "descriptionAttempts": 1
+    },
+    {
       "id": "careerops-0a1886cbce6c1b003d28",
       "company": "Obypay",
       "title": "Sales - Account Executive",
@@ -41158,7 +41246,7 @@
   ],
   "descriptions": {
     "withText": 956,
-    "total": 957,
-    "checkedAt": "2026-12-29T11:18:36.782Z"
+    "total": 959,
+    "checkedAt": "2026-12-29T19:10:12.710Z"
   }
 }

@@ -232,8 +232,6 @@ tracked_companies:
     careers_url: https://jobs.ashbyhq.com/glia
   - name: Lokalise
     careers_url: https://job-boards.greenhouse.io/lokalise
-  - name: Modash
-    careers_url: https://apply.workable.com/modash
 
   # --- Retail / ecommerce / product-data SaaS (your ProductsUp, SoCloz, Nosto background)
   - name: Wiser Solutions

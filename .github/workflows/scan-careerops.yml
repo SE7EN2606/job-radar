@@ -97,8 +97,8 @@ jobs:
           CAREER_OPS_DIR: /tmp/career-ops
           CAREER_OPS_ROOT: ${{ github.workspace }}/careerops/runtime
           CAREER_OPS_PORTALS: ${{ github.workspace }}/careerops/portals.yml
-          ENRICH_MAX: "150"
-          ENRICH_BUDGET_MS: "600000"
+          ENRICH_MAX: "1000"
+          ENRICH_BUDGET_MS: "1200000"
         run: |
           node careerops/enrich-descriptions.mjs data/careerops-jobs.json
 

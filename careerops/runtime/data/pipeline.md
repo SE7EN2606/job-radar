@@ -1041,4 +1041,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/culligan/jobs/key-account-manager-fidelisation-developpement_versailles | Culligan | Key Account Manager - Fidélisation & Développement | Versailles, France | posted: 2026-12-29
 - [ ] https://himalayas.app/companies/ohme/jobs/senior-business-development-manager-switzerland?utm_source=api | Ohme | Senior Business Development Manager - Switzerland | Switzerland | posted: 2026-12-30
 
+- [ ] https://www.welcometothejungle.com/en/companies/atawa/jobs/account-manager-h-f-cdi_nice | ATAWA | Account Manager (H/F) CDI | Nice, France | 36000 EUR | posted: 2026-12-30
+
 ## Processed

@@ -88,7 +88,7 @@ export const BOARDS = [
 export function titleMatch(raw) {
  const title=String(raw||'').toLowerCase();
  if(/(?:\b(?:bdr|sdr)\b|sales development rep|business development representative|internship|intern\b|working student|junior\b|graduate|apprentice|trainee|talent community|join our talent)/i.test(title))return false;
- return /\b(?:account executive|account manager|account director|account management|key accounts?|strategic accounts?|sales executive|enterprise sales|commercial sales|sales director|sales manager|commercial director|commercial manager|sales lead|sales specialist|sales engineer|solutions? sales|business solutions manager|business development manager|business development director|regional sales|territory sales|customer success manager|customer success director|customer success lead|customer success|client success|csm|renewals?|renewal specialist|relationship manager|partner success|customer partner|client partner|partner manager|partnerships manager|channel account|channel sales|alliances manager|revenue director|head of sales|sales leader|renewals? manager|customer growth|account growth|responsable grands comptes|directeur commercial|directeur de clientèle|directeur des ventes|ingénieur commercial|ing[eé]nieur d'affaires|commercial grands comptes)\b/i.test(title);
+ return /\b(?:account executive|account manager|account director|account management|key accounts?|strategic accounts?|sales executive|enterprise sales|commercial sales|sales director|sales manager|commercial director|commercial manager|sales lead|sales specialist|sales engineer|solutions? sales|business solutions manager|business development manager|business development director|regional sales|territory sales|customer success manager|customer success director|customer success lead|customer success|client success|csm|renewals?|renewal specialist|relationship manager|partner success|customer partner|client partner|partner manager|partnerships manager|channel account|channel sales|channel manager|alliances manager|revenue director|head of sales|sales leader|renewals? manager|customer growth|account growth|responsable grands comptes|directeur commercial|directeur de clientèle|directeur des ventes|ingénieur commercial|ing[eé]nieur d'affaires|commercial grands comptes)\b/i.test(title);
 }
 // Locale discovery MUST fail closed. Unknown "Remote", "Anywhere" or
 // unqualified "Global" is not an invitation to work from the EU.
@@ -100,9 +100,13 @@ const OUTSIDE_EUROPE=/\b(united states|usa|u\.s\.a?\.?|us\b|us[ -]only|us[ -]bas
 const REMOTE=/\b(remote|fully remote|work from home|home.?office|anywhere|distributed|t[eé]l[eé]travail)\b/i;
 /** Strict geographic discovery: only Europe / Switzerland; no US/Asia/unknown remote. */
 export function locationClass(location,title='',isRemote=false){
- const loc=String(location||'').trim();
+ const full=String(location||'').trim();
+ // One ad can list many hiring places ("Germany; Estonia; United Kingdom").
+ // Judge the European ones; a UK or US entry must not reject the whole ad.
+ const inside=full.split(';').map(x=>x.trim()).filter(x=>x&&!OUTSIDE_EUROPE.test(x));
+ const loc=inside.length?inside.join('; '):full;
  const remote=Boolean(isRemote)||REMOTE.test(loc)||REMOTE.test(String(title||''));
- // Named overseas region always wins, even if "Europe" also appears.
+ // Within one place, a named overseas region wins even if "Europe" also appears.
  if(OUTSIDE_EUROPE.test(loc))return {include:false,code:'outside-europe',bonus:0,warning:'Job location includes a country outside continental Europe.'};
  if(remote&&EUROPE.test(loc))return {include:true,code:'europe-remote',bonus:15,warning:'Confirm employer accepts applications from Estonia/France; EMEA or Europe wording is not country-specific authorization.'};
  if(ELIGIBLE_LOCAL.test(loc))return {include:true,code:remote?'eligible-country-remote':'eligible-office',bonus:remote?13:8,warning:remote?'Remote work may be restricted to the specified country.':''};

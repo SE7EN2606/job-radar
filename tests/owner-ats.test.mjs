@@ -57,3 +57,10 @@ test('failed sources retain old jobs as unverified, and all failures abort',asyn
  assert.equal(mixed.count,1);
  assert.equal(mixed.jobs[0].verificationStatus,'not-rechecked');
 });
+test('a UK or US entry in a multi-country ad does not reject the European ones',()=>{
+ assert.equal(locationClass('Germany; Estonia; Portugal; United Kingdom','Renewals Manager',true).include,true);
+ assert.equal(locationClass('Remote Ireland; Remote, France; Remote, United Kingdom','Senior Renewals Manager',true).include,true);
+ assert.equal(locationClass('United Kingdom; United States','Renewals Manager',true).include,false);
+ assert.equal(locationClass('Remote, United States - Europe','Renewals Manager',true).include,false);
+ assert.equal(titleMatch('Strategic Channel Manager | France | Remote'),true);
+});

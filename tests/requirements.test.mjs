@@ -134,3 +134,15 @@ test('"ideal candidate" stays a requirement; "is ideal" is a nice-to-have', () =
   const b = analyzeJob(job('Familiarity with MEDDICC is ideal.'));
   assert.equal(b.requirements.find(r => r.kind === 'method').required, false);
 });
+
+test('"hybrid" that is not about office days does not make a remote job hybrid', () => {
+  const mode = (text, extra) => analyzeJob(job(text, extra)).workMode.mode;
+  const loc = { location: 'Remote - Europe' };
+  assert.equal(mode('You have managed renewals with usage-based or hybrid pricing models.', loc), 'remote');
+  assert.equal(mode('Some roles, like sales in the US, are hybrid - please check the job description.', loc), 'remote');
+  assert.equal(mode('Wellness: with a large on-site gym we support employee fitness.', loc), 'remote');
+  assert.equal(mode('This role is on-site in our Paris office.', loc), 'onsite');
+  assert.equal(mode('This is a hybrid role reporting to the Regional Director.', loc), 'hybrid');
+  assert.equal(mode('You will grow our customer base.', { title: 'Customer Success Manager - Remote', location: 'Portugal' }), 'remote');
+  assert.equal(mode('You will grow our customer base.', { location: 'Portugal' }), 'onsite');
+});

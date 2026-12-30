@@ -205,9 +205,11 @@ const num = v => (/^\d+$/.test(v) ? Number(v) : NUM[String(v).toLowerCase()] ?? 
 const NUMBER = '(\\d{1,2}|one|two|three|four|five|un|une|deux|trois|quatre|cinq|ein|zwei|drei|vier)';
 const OFFICE_WORD = '(?:office|bureau|büro|buro|hq|headquarters|on[- ]?site|in[- ]person|présentiel|presentiel|sur site|locaux)';
 
-const HYBRID = /\bhybri(?:d|de)\b(?!\s*(?:cloud|multi|it\b|infrastructure|environments?|workloads?|data|solutions?|deployments?|saas|architecture|integration|events?|model of (?:ai|data)))/i;
+const HYBRID = /\bhybri(?:d|de)\b(?!\s*(?:cloud|multi|it\b|infrastructure|environments?|workloads?|data|solutions?|deployments?|saas|architecture|integration|events?|model of (?:ai|data)|pricing|(?:total )?compensation|product|sales|inside sales|account|customer|land-and-expand|motion))/i;
+// "Some roles are hybrid, check the ad" is company boilerplate, not this job.
+const SOME_ROLES_HYBRID = /\bsome (?:of our )?(?:roles|positions|jobs|teams)\b[^.;]*\bhybrid\b/i;
 const ONSITE = new RegExp(
-  '\\b(?:on[- ]?site|in[- ]office|office[- ]based|fully in[- ]person|in[- ]person role|work(?:ing)? from (?:our|the) [\\w -]{0,25}office|based (?:in|at|out of) our [\\w ,-]{0,30}(?:office|hq|headquarters)|100\\s*% (?:on[- ]?site|présentiel)|présentiel|sur site|vor ort)\\b(?!\\s*(?:visits?|meetings?|with (?:customers|clients)|customer|client|events?))',
+  '\\b(?:on[- ]?site|in[- ]office|office[- ]based|fully in[- ]person|in[- ]person role|work(?:ing)? from (?:our|the) [\\w -]{0,25}office|based (?:in|at|out of) our [\\w ,-]{0,30}(?:office|hq|headquarters)|100\\s*% (?:on[- ]?site|présentiel)|présentiel|sur site|vor ort)\\b(?!\\s*(?:visits?|meetings?|with (?:customers|clients)|customer|client|events?|(?:[\\w-]+ )?(?:gyms?|fitness|wellness|parking|childcare|cafeteria|canteen|restaurants?|catering|lunch(?:es)?|meals?|perks|amenities)))',
   'i'
 );
 const REMOTE_STRONG = /\b(?:fully[- ]remote|100\s*%\s*remote|remote[- ]first|full[- ]remote|work from anywhere|remote (?:role|position|job|opportunity)|(?:this|the) (?:role|position) is remote|t[eé]l[eé]travail (?:complet|total|à 100\s*%|100\s*%)|full[- ]time remote|work(?:ing)? remotely|home[- ]based|remote within|remote across|remote[- ]friendly|anywhere in (?:europe|the eu|emea))\b/i;
@@ -228,8 +230,8 @@ function officeDaysFrom(s) {
   return null;
 }
 
-function analyzeWorkMode(location, sents, hasDescription) {
-  const hybridSentence = firstMatch(sents, HYBRID) || sents.find(s => officeDaysFrom(s)) || '';
+function analyzeWorkMode(location, sents, hasDescription, title = '') {
+  const hybridSentence = firstMatch(sents.filter(s => !SOME_ROLES_HYBRID.test(s)), HYBRID) || sents.find(s => officeDaysFrom(s)) || '';
   const days = (hybridSentence && officeDaysFrom(hybridSentence)) || sents.map(officeDaysFrom).find(Boolean) || null;
   if (hybridSentence || days) {
     return { mode: 'hybrid', officeDaysPerWeek: days ? days.perWeek : null, evidence: evidence(hybridSentence || days.text), source: 'description' };
@@ -239,6 +241,7 @@ function analyzeWorkMode(location, sents, hasDescription) {
   if (onsiteSentence && !remoteSentence) return { mode: 'onsite', officeDaysPerWeek: 5, evidence: evidence(onsiteSentence), source: 'description' };
   if (remoteSentence) return { mode: 'remote', officeDaysPerWeek: 0, evidence: evidence(remoteSentence), source: 'description' };
   if (REMOTE_LOCATION.test(location)) return { mode: 'remote', officeDaysPerWeek: 0, evidence: 'Location field: ' + location, source: 'location' };
+  if (REMOTE_LOCATION.test(title)) return { mode: 'remote', officeDaysPerWeek: 0, evidence: 'Job title: ' + title, source: 'title' };
   if (location && !/^(unspecified|—|-|n\/a)$/i.test(location.trim())) {
     return {
       mode: 'onsite', officeDaysPerWeek: null, inferred: true, source: 'location',
@@ -445,7 +448,7 @@ export function analyzeJob(job) {
   const description = clean(raw);
   const hasDescription = description.length >= 200;
   const sents = hasDescription ? sentences(raw) : [];
-  const workMode = analyzeWorkMode(location, sents, hasDescription);
+  const workMode = analyzeWorkMode(location, sents, hasDescription, title);
   return {
     version: ANALYZER_VERSION,
     hasDescription,

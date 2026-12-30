@@ -5,6 +5,7 @@ on:
       - "index.html"
       - "scanner/requirements.mjs"
       - "scanner/matching.mjs"
+      - "scanner/linkedin.mjs"
       - "tests/ui-smoke.mjs"
       - "tests/owner-view-smoke.mjs"
       - ".github/workflows/test-ui.yml"
@@ -13,6 +14,7 @@ on:
       - "index.html"
       - "scanner/requirements.mjs"
       - "scanner/matching.mjs"
+      - "scanner/linkedin.mjs"
       - "tests/ui-smoke.mjs"
       - ".github/workflows/test-ui.yml"
 jobs:

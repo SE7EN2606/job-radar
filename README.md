@@ -33,6 +33,7 @@ Both feeds load into the **owner** Opportunities view, which deduplicates matchi
 
 - **Search settings** is one panel on the Opportunities page: one tick per criterion, saved per profile in the browser. Unclear ads stay visible unless "Confirmed by the job ad" is ticked. Places, languages and industries are edited below the ticks and apply at once. Logic and tests: `scanner/matching.mjs`, `tests/matching.test.mjs`.
 - The **Settings** page holds the rest: profiles, background, CV and LinkedIn text. The owner scan uses a fixed list of job titles in the scanners, so the owner sees no job title field.
+- **Paste LinkedIn list** reads a list copied from LinkedIn, removes jobs already in Job Radar, sorts the rest with the ticks and adds the ones you keep. Nothing is fetched from LinkedIn and the jobs stay in the browser. Pasting an ad's text in the job panel runs the full checks. Logic and tests: `scanner/linkedin.mjs`, `tests/linkedin.test.mjs`.
 - A warning appears under the page title when a scan is more than 30 hours old.
 - **Apply for this job** copies one brief (ad, CV, gaps, writing rules) to paste into an assistant, offers a quick letter and CV, and reminds you to follow up 7 days after you log an application. Nothing is submitted automatically.
 - Decisions are always kept in the browser. If the `GITHUB_TOKEN` in Vercel expires, the page says so instead of losing them.

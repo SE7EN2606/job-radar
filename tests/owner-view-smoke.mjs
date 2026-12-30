@@ -155,11 +155,32 @@ try{
  if(!clean)throw Error('Fresh ATS filter included historical sources');
  console.log('PASS pagination, page-scoped bulk selection, source filters');
 
+  // A pasted LinkedIn list: known jobs are recognised, new ones are added and checked once the ad is pasted.
+ const known=await page.evaluate(()=>{const j=filteredJobs()[0];return [j.title+j.title,j.company,j.location].join('\n')});
+ const list=known+'\nStrategic Account ManagerStrategic Account Manager\nPaste Test GmbH\nMunich (Remote)\nPosted 2 days ago\nPlumberPlumber\nPipes Ltd\nParis (Remote)';
+ const paste=async()=>{await page.locator('#pasteListButton').click();await page.locator('#pasteListText').fill(list);await page.locator('#pasteListGo').click();return (await page.locator('#pasteListResults').innerText())};
+ let groups=await paste();
+ for(const t of ['fits your ticks (1)','Other kinds of job (1)','Already in Job Radar (1)'])if(!groups.includes(t))throw Error('Pasted list wrongly sorted, missing: '+t+' in '+groups);
+ await page.locator('#pasteListGo').click();
+ const added=await page.evaluate(()=>filteredJobs().map(j=>[j.company,practicalFit(j)]));
+ if(added.length!==1||added[0][0]!=='Paste Test GmbH'||added[0][1]>66)throw Error('Pasted job not added or scored too high: '+JSON.stringify(added));
+ groups=await paste();
+ if(!groups.includes('Already in Job Radar (2)'))throw Error('Pasting twice created a duplicate');
+ await page.locator('#pasteListDialog [aria-label="Close"]').click();
+ await page.evaluate(()=>openDrawer(filteredJobs()[0].id));
+ await page.locator('#adText').fill('This is a hybrid role with 3 days per week in our Munich office. '.repeat(5));
+ await page.locator('#adTextSection button').click();
+ const read=await page.evaluate(()=>({tick:document.getElementById('hfWork').checked,work:jobCheck(allProfileJobs().find(j=>j.id===activeJobId)).result.hard.work,status:document.getElementById('adTextStatus').textContent}));
+ if(read.work!=='fail'||read.tick!==read.status.includes('office days'))throw Error('Pasted ad text was not checked: '+JSON.stringify(read));
+ await page.evaluate(()=>closeDrawer());
+ console.log('PASS pasted LinkedIn list: sorting, duplicates, score cap, ad text check');
+
   // Existing profile's data remains isolated.
  await page.locator('#topProfileSelect').selectOption('local-mw24lfrk-mu765');
  await page.waitForFunction(()=>document.querySelector('#topProfileSelect')?.value==='local-mw24lfrk-mu765');
  const other=await page.evaluate(()=>allProfileJobs().some(j=>j.company.startsWith('Mock IT')));
  if(other)throw Error('Owner ATS jobs leaked into Clément profile');
+ if(await page.evaluate(()=>allProfileJobs().some(j=>j.company==='Paste Test GmbH')))throw Error('Pasted jobs leaked into another profile');
  if(errs.length)throw Error('Page JS errors: '+errs.join(' | '));
  console.log('PASS owner IT roles, ATS ingestion, cross-feed dedup, Germany remote, new/posted sorting, refresh, profile isolation');
 }finally{await browser.close()}

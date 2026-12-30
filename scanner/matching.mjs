@@ -12,7 +12,7 @@
 /* ------------------------------------------------------------- locations */
 
 // City names that appear without their country in job boards.
-const CITY_COUNTRY = {
+export const CITY_COUNTRY = {
   France: ['paris', 'lyon', 'marseille', 'toulouse', 'bordeaux', 'lille', 'nantes', 'nice', 'strasbourg', 'rennes', 'montpellier', 'grenoble'],
   Estonia: ['tallinn', 'tartu'],
   Sweden: ['stockholm', 'gothenburg', 'göteborg', 'malmö', 'malmo'],

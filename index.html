@@ -317,6 +317,17 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
 .job-load-more{display:flex;align-items:center;justify-content:center;gap:14px;padding:18px 12px;margin:4px 0 20px;color:#64748b;font-size:12px}
 .job-load-more[hidden]{display:none}
 .add-job-dialog{border:1px solid #dae2ef;border-radius:16px;padding:0;width:min(670px,calc(100vw - 24px));max-height:min(90vh,900px);box-shadow:0 30px 90px rgba(19,36,67,.22);background:#fff;color:#1c2d44;overflow:auto}
+.paste-list textarea,#adText{border:1px solid #d6dfeb;border-radius:8px;padding:10px;font:inherit;font-size:13px;width:100%;resize:vertical;margin-bottom:8px}
+.paste-list textarea:focus-visible,#adText:focus-visible{outline:2px solid #546be5;outline-offset:1px}
+.paste-list ol{margin:0 0 14px;padding-left:20px;font-size:14px;line-height:1.6}
+.paste-list details,.paste-group{border-top:1px solid #ebeff5;padding:12px 0}
+.paste-list summary,.paste-group h3{font-size:14px;font-weight:700;margin:0;cursor:pointer}.paste-group h3{cursor:default}
+.paste-list ul{list-style:none;margin:8px 0 0;padding:0}
+.paste-list li label,.paste-list li>div{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:14px;line-height:1.4}
+.paste-list .paste-group p,.paste-list li,#adTextSection .muted{font-size:13px;margin:6px 0 0}.paste-list .add-job-actions{position:sticky;bottom:0;background:#fff;padding-bottom:14px;margin-bottom:-14px}
+#adTextSection textarea{margin-top:8px}
+.paste-list li input{margin-top:3px;width:16px;height:16px;flex:none}
+.paste-list li span{min-width:0;overflow-wrap:anywhere}.paste-list li small{display:block;color:#5b6b80;font-size:12px}
 .add-job-dialog::backdrop{background:rgba(9,20,37,.58)}
 .add-job-dialog form{padding:26px}
 .add-job-heading{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:22px}
@@ -456,7 +467,7 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
   </section>
   <div class="top">
     <div><div class="eyebrow">YOUR JOB SEARCH</div><h1>Opportunities<span class="headline-period">.</span></h1><p class="page-subtitle">Discover, qualify, and keep the right roles moving.</p><div class="muted" id="scanMeta" role="status" style="margin-top:5px">Loading scanner data…</div><span class="scan-stale" id="scanStale" hidden></span><a id="ownerFreshScanLink" href="https://github.com/SE7EN2606/job-radar/actions/workflows/scan-owner-ats.yml" target="_blank" rel="noopener noreferrer">Run fresh IT/SaaS scan on GitHub ↗</a><a id="manualScanLink" href="https://github.com/SE7EN2606/job-radar/actions/workflows/scan-profile.yml" target="_blank" rel="noopener noreferrer" hidden>Run the profile scan manually on GitHub Actions ↗</a></div>
-    <div class="top-actions"><button class="btn ghost" id="addJobButton" type="button" onclick="openAddJob()">+ Add job</button><button class="btn ghost" onclick="showSettings(event)">Manage profiles</button><button id="scanBtn" class="btn primary" onclick="scan(event)"><span aria-hidden="true">↻</span> Run scan</button></div>
+    <div class="top-actions"><button class="btn ghost" id="addJobButton" type="button" onclick="openAddJob()">+ Add job</button><button class="btn ghost" id="pasteListButton" type="button" onclick="openPasteList()">Paste LinkedIn list</button><button class="btn ghost" onclick="showSettings(event)">Manage profiles</button><button id="scanBtn" class="btn primary" onclick="scan(event)"><span aria-hidden="true">↻</span> Run scan</button></div>
   </div>
   <div id="syncNotice" class="sync-notice" role="status" hidden></div>
   <section class="search-panel" aria-labelledby="searchPanelTitle">
@@ -517,6 +528,7 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
       <option value="fresh">Fresh employer ATS</option>
       <option value="careerops">Career Ops leads</option>
       <option value="manual">Manually added</option>
+      <option value="linkedin">Pasted from LinkedIn</option>
     </select>
     <select id="sortBy" aria-label="Sort jobs" onchange="onSortChanged()">
       <option value="fit-desc">Sort: Fit high → low</option>
@@ -578,6 +590,22 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
 </section>
 </main>
 
+<dialog id="pasteListDialog" class="add-job-dialog paste-list" aria-labelledby="pasteListHeading">
+ <form onsubmit="event.preventDefault();pasteListStep==='sort'?sortPastedList():addPastedJobs()" autocomplete="off">
+  <div class="add-job-heading">
+   <div><h2 id="pasteListHeading">Paste a LinkedIn list</h2><p class="muted">Job Radar does not connect to LinkedIn. It only reads what you paste.</p></div>
+   <button class="btn ghost small" type="button" onclick="closePasteList()" aria-label="Close">×</button>
+  </div>
+  <div id="pasteListInput">
+   <ol><li>Open your job search or job alert on LinkedIn.</li><li>Select the list of jobs and copy it.</li><li>Paste it here. You can paste several pages, one after the other.</li></ol>
+   <textarea id="pasteListText" rows="9" aria-label="LinkedIn job list" placeholder="Paste the list here"></textarea>
+  </div>
+  <div id="pasteListResults" hidden></div>
+  <p id="pasteListFeedback" role="alert" class="add-job-feedback"></p>
+  <div class="add-job-actions"><button class="btn ghost" id="pasteListBack" type="button" onclick="pasteListBack()">Cancel</button><button class="btn primary" id="pasteListGo" type="submit">Sort the list</button></div>
+ </form>
+</dialog>
+
 <dialog id="addJobDialog" class="add-job-dialog" aria-labelledby="addJobHeading">
  <form id="addJobForm" onsubmit="submitManualJob(event)" autocomplete="off">
   <div class="add-job-heading">
@@ -620,6 +648,11 @@ select{background:#fff;color:#283a51;border:1px solid #d9e0e9}
   </div>
 
   <div class="section"><h3>Requirement check</h3><p class="muted check-note" id="dCheckNote"></p><div id="dChecks" class="check-list"></div></div>
+  <div class="section" id="adTextSection" hidden><h3>Check the full ad</h3>
+    <p class="muted">LinkedIn lists only give the title, company and place. Open the ad, copy its text and paste it here to check office days, languages and requirements.</p>
+    <textarea id="adText" rows="5" maxlength="12000" aria-label="Text of the job ad" placeholder="Paste the ad text here"></textarea>
+    <button class="btn ghost small" type="button" onclick="saveAdText()">Check this ad</button> <span id="adTextStatus" class="muted" role="status"></span>
+  </div>
   <div class="section" id="applyKit"><h3>Apply for this job</h3>
    <ol class="kit-steps">
     <li><div><strong>Tailor your CV and letter.</strong> Copies the ad, your CV, the gaps found and your writing rules as one brief. Paste it into Claude.<div class="toolbar"><button type="button" class="btn primary small" onclick="copyApplicationBrief()">Copy brief</button><a class="btn ghost small" href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude ↗</a></div></div></li>
@@ -1157,6 +1190,104 @@ function openAddJob(){
 }
 function closeAddJob(){document.getElementById('addJobDialog').close()}
 
+/* ---- A job list pasted from LinkedIn ---- */
+const fromLinkedin=j=>j?.source==='LinkedIn list';
+const addedByHand=j=>j.type==='manual'&&!fromLinkedin(j);
+const MANUAL_JOBS_LIMIT=1000;
+let pasteListStep='sort',pastedLinks=[],pastedEntries=[];
+document.getElementById('pasteListText').addEventListener('paste',e=>{
+ // The copied page also carries each job's link. Parsed as an inert document: nothing in it runs or loads.
+ const html=e.clipboardData?.getData('text/html');
+ if(html&&linkedinLib)pastedLinks.push(...linkedinLib.linkedinLinks(new DOMParser().parseFromString(html,'text/html')));
+});
+function openPasteList(){
+ pastedLinks=[];pastedEntries=[];
+ document.getElementById('pasteListText').value='';
+ showPasteInput();
+ document.getElementById('pasteListDialog').showModal();
+ document.getElementById('pasteListText').focus();
+}
+function closePasteList(){document.getElementById('pasteListDialog').close()}
+function pasteListBack(){if(pasteListStep==='sort')closePasteList();else showPasteInput()}
+function showPasteInput(){
+ pasteListStep='sort';
+ document.getElementById('pasteListInput').hidden=false;document.getElementById('pasteListResults').hidden=true;
+ document.getElementById('pasteListFeedback').textContent='';
+ document.getElementById('pasteListBack').textContent='Cancel';
+ const go=document.getElementById('pasteListGo');go.textContent='Sort the list';go.disabled=false;
+}
+function pastedEntry(job,index){
+ return {
+  id:'manual-li-'+Date.now().toString(36)+'-'+index+'-'+Math.random().toString(36).slice(2,8),
+  company:job.company,title:job.title,location:job.location,industry:'',salary:job.salary||'Undisclosed',description:'',
+  fit:linkedinLib.titleFit(job.title),domainFit:linkedinLib.titleFit(job.title),hunter:'Unknown',rating:'—',
+  status:'From LinkedIn · ad not read yet',statusTone:'warn',verificationStatus:'unverified',type:'manual',rec:'REVIEW',
+  source:'LinkedIn list',sourceDisplay:'LinkedIn',sourceUrl:job.url,applyUrl:job.url,
+  datePosted:job.datePosted,addedAt:new Date().toISOString(),
+  pros:['On your LinkedIn list'],cons:['Only the title, company and place are known until the ad text is added'],
+  diff:'Read the ad before tailoring.',cover:'Not generated.'
+ };
+}
+function sortPastedList(){
+ const feedback=document.getElementById('pasteListFeedback'),text=document.getElementById('pasteListText').value;
+ if(!linkedinLib||!reqLib||!matchLib){feedback.textContent='The page is still loading. Try again in a moment.';return}
+ if(!text.trim()){feedback.textContent='Paste the list first.';return}
+ const found=linkedinLib.parseLinkedinList(text,{links:pastedLinks});
+ if(!found.length){feedback.textContent='No jobs found in this text. Copy the list itself, with title, company and place for each job.';return}
+ const known=allProfileJobs(),ticks=activeHardFilters(),groups={fits:[],hidden:[],other:[],have:[]};
+ pastedEntries=found.map(pastedEntry);
+ found.forEach((job,i)=>{
+  const entry=pastedEntries[i],have=linkedinLib.alreadyListed(job,known);
+  if(have)groups.have.push([entry,isApplied(have)?'you applied':isHidden(have)?'you said not for me':failedHardFilter(have,ticks)?'hidden by your ticks: '+HARD_FILTER_NAMES[failedHardFilter(have,ticks)]:'in your list']);
+  else if(job.applied)groups.have.push([entry,'LinkedIn says you applied']);
+  else if(activeProfileId==='owner'&&!linkedinLib.isSalesRole(job.title))groups.other.push([entry,'title is not an account or sales role']);
+  else{const why=failedHardFilter(entry,ticks);groups[why?'hidden':'fits'].push([entry,why?HARD_FILTER_NAMES[why]:''])}
+ });
+ const row=([j,note],tick)=>{
+  const text='<span><b>'+escapeJobText(j.title)+'</b><small>'+escapeJobText([j.company,j.location,note].filter(Boolean).join(' · '))+'</small></span>';
+  return '<li>'+(tick===null?'<div>'+text+'</div>':'<label><input type="checkbox" value="'+escapeJobText(j.id)+'"'+(tick?' checked':'')+' onchange="countPasted()">'+text+'</label>')+'</li>';
+ };
+ const fold=(title,items,tick)=>items.length?'<details><summary>'+title+' ('+items.length+')</summary><ul>'+items.map(x=>row(x,tick)).join('')+'</ul></details>':'';
+ const box=document.getElementById('pasteListResults');
+ box.innerHTML='<div class="paste-group"><h3>New and fits your ticks ('+groups.fits.length+')</h3>'+(groups.fits.length?'<p class="muted">Office days and languages are not checked yet. "Remote" on LinkedIn often means remote inside that country only.</p><ul>'+groups.fits.map(x=>row(x,true)).join('')+'</ul>':'<p class="muted">Nothing new that fits in this list.</p>')+'</div>'+
+  fold('Does not fit your ticks',groups.hidden,false)+fold('Other kinds of job',groups.other,false)+fold('Already in Job Radar',groups.have,null);
+ pasteListStep='add';
+ document.getElementById('pasteListInput').hidden=true;box.hidden=false;feedback.textContent='';
+ document.getElementById('pasteListBack').textContent='Back';
+ document.getElementById('pasteListDialog').scrollTop=0;
+ countPasted();
+}
+function pickedJobs(){const ids=new Set([...document.querySelectorAll('#pasteListResults input:checked')].map(x=>x.value));return pastedEntries.filter(j=>ids.has(j.id))}
+function countPasted(){
+ const n=pickedJobs().length,go=document.getElementById('pasteListGo');
+ go.textContent=n?'Add '+n+(n===1?' job':' jobs'):'Add jobs';go.disabled=!n;
+}
+function addPastedJobs(){
+ const feedback=document.getElementById('pasteListFeedback'),picked=pickedJobs(),manual=manualJobsFor();
+ if(!picked.length)return;
+ if(manual.length+picked.length>MANUAL_JOBS_LIMIT){feedback.textContent='This browser can keep '+MANUAL_JOBS_LIMIT+' added jobs and has '+manual.length+'. Untick some.';return}
+ try{localStorage.setItem(MANUAL_JOBS_PREFIX+activeProfileId,JSON.stringify([...manual,...picked]))}
+ catch{feedback.textContent='Could not save: browser storage is unavailable or full.';return}
+ closePasteList();showOpportunities();
+ document.getElementById('jobSearch').value='';
+ document.getElementById('jobSourceFilter').value='linkedin';
+ setFilter('all');
+ const tab=document.querySelector('[data-tab="opportunities"]');if(tab)switchTab('opportunities',tab);
+ updateStats();renderCurrent();renderMatching();
+ document.getElementById('scanMeta').textContent='✓ Added '+picked.length+(picked.length===1?' job':' jobs')+' from LinkedIn, saved in this browser. The list now shows only these: choose "All sources" to see everything.';
+}
+function saveAdText(){
+ const status=document.getElementById('adTextStatus'),text=document.getElementById('adText').value.trim();
+ if(text.length<200){status.textContent='Paste the whole ad: this is too short to check.';return}
+ const saved=manualJobsFor(),job=saved.find(x=>x.id===activeJobId);if(!job)return;
+ job.description=text;job.status='From LinkedIn · checked on the text you pasted';
+ job.cons=['Checked on the text you pasted; confirm the ad is still open'];
+ try{localStorage.setItem(MANUAL_JOBS_PREFIX+activeProfileId,JSON.stringify(saved))}catch{status.textContent='Could not save in this browser.';return}
+ openDrawer(job.id);renderCurrent();updateStats();renderMatching();
+ const why=failedHardFilter(job,activeHardFilters());
+ status.textContent=why?'Checked. Your ticks now hide this job: '+HARD_FILTER_NAMES[why]+'.':'Checked. It still fits your ticks.';
+}
+
 const IMPORT_JOB_API_FALLBACK='https://job-radar-murex-eight.vercel.app/api/import-job';
 async function fetchManualJobDetails(){
  const url=document.getElementById('manualJobUrl').value.trim();
@@ -1211,7 +1342,7 @@ function submitManualJob(event){
  const url=rawUrl?jobUrlKey(rawUrl):'';
  if(rawUrl&&!url){feedback.textContent='Please enter a valid http:// or https:// job URL.';return}
  const manual=manualJobsFor();
- if(manual.length>=300){feedback.textContent='This browser has reached the 300 manually saved jobs limit.';return}
+ if(manual.length>=MANUAL_JOBS_LIMIT){feedback.textContent='This browser has reached the limit of '+MANUAL_JOBS_LIMIT+' added jobs.';return}
  const existing=allProfileJobs().find(j=>url&&jobUrlKey(j.applyUrl||j.sourceUrl)===url);
  if(existing){feedback.textContent='This job URL is already present for this profile. Use the existing entry instead.';return}
  const id='manual-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);
@@ -1263,6 +1394,7 @@ function ownerGeographyAllowed(job){
  return (remote&&europe.test(loc))||inScope.test(loc)||(remote&&countryRemote.test(loc));
 }
 function jobPostingSite(j){
+ if(fromLinkedin(j))return 'LinkedIn';
  if(j.type==='manual')return 'Manual import';
  if(j.postingSite)return String(j.postingSite);
  const host=(()=>{try{return new URL(j.originalPostingUrl||j.applyUrl||j.sourceUrl||'').hostname.toLowerCase()}catch{return ''}})();
@@ -1279,6 +1411,7 @@ function jobPostingSite(j){
  return host.replace(/^www\./,'')||'Original site unknown';
 }
 function jobDiscoveryLabel(j){
+ if(fromLinkedin(j))return 'Pasted by you';
  if(j.type==='manual')return 'Manually added';
  if(j.source==='owner-public-ats'||j.id?.startsWith('ownerats-'))return 'Direct employer feed';
  if(j.source==='career-ops'||j.id?.startsWith('careerops-'))return 'Career Ops collector';
@@ -1372,7 +1505,7 @@ function statusPill(j){
 /* Requirement checks. scanner/requirements.mjs reads each job ad (work mode,
    languages, countries, industry, requirements); matching it against the
    active profile happens here in the browser, so no candidate data is sent. */
-let reqLib=null,matchLib=null,checkProfile=null;
+let reqLib=null,matchLib=null,linkedinLib=null,checkProfile=null;
 const checkCache=new Map();
 function invalidateChecks(){checkCache.clear();checkProfile=null}
 function requirementProfile(){
@@ -1514,12 +1647,14 @@ function locationHtml(value){
  return '<span title="'+escapeJobText(all.join(' · '))+'">'+escapeJobText(all.slice(0,3).join(' · '))+' <span class="sub">+'+(all.length-3)+' more</span></span>';
 }
 let requirementLoadError='';
-Promise.all([import('./scanner/requirements.mjs'),import('./scanner/matching.mjs')]).then(([m,n])=>{reqLib=m;matchLib=n;invalidateChecks();renderCurrent();updateStats();if(activeJobId&&drawer.classList.contains('open')){const j=allProfileJobs().find(x=>x.id===activeJobId);if(j)renderChecks(j)}})
+Promise.all([import('./scanner/requirements.mjs'),import('./scanner/matching.mjs'),import('./scanner/linkedin.mjs')]).then(([m,n,l])=>{reqLib=m;matchLib=n;linkedinLib=l;invalidateChecks();renderCurrent();updateStats();if(activeJobId&&drawer.classList.contains('open')){const j=allProfileJobs().find(x=>x.id===activeJobId);if(j)renderChecks(j)}})
  .catch(e=>{requirementLoadError='Requirement checks unavailable ('+(location.protocol==='file:'?'open the site through a local server':String(e.message||e))+').';updateHardFilterStatus([])});
 function jobMatch(j){
   const base=basePracticalFit(j),c=jobCheck(j);
-  if(!c||!matchLib||j.type==='manual')return {score:base,reasons:[]};
+  if(!c||!matchLib||addedByHand(j))return {score:base,reasons:[]};
   const m=matchLib.matchScore(base,c.analysis,c.result,requirementProfile());
+  // Only a title is known until the ad text is pasted: never a top match.
+  if(fromLinkedin(j)&&!j.description)return {...m,score:Math.min(m.score,66)};
   // Remote but tied to another country: never presented as a top match.
   return {...m,score:j.locationCategory==='country-limited-remote'?Math.min(m.score,66):m.score};
 }
@@ -1544,7 +1679,8 @@ function filteredJobs(){
   const source=document.getElementById('jobSourceFilter')?.value||'all';
   if(source==='fresh')list=list.filter(j=>j.source==='owner-public-ats'||j.id.startsWith('ownerats-'));
   else if(source==='careerops')list=list.filter(j=>j.id.startsWith('careerops-'));
-  else if(source==='manual')list=list.filter(j=>j.type==='manual');
+  else if(source==='manual')list=list.filter(addedByHand);
+  else if(source==='linkedin')list=list.filter(fromLinkedin);
   // The "Show only" ticks, like the others, never hide a saved, applied or hidden job in its own tab.
   if(currentTab==='opportunities'){
   if(document.getElementById('withinRadius')?.checked)list=list.filter(j=>{const km=distanceKM(j);return km!==null&&km<=Number(profile().distanceRadius||150)});
@@ -1660,7 +1796,7 @@ function renderCurrent(){
     const sourceLink=url?'<a href="'+escapeJobText(url)+'" target="_blank" rel="noopener noreferrer" title="Open original posting">'+escapeJobText(sourceLabel)+' ↗</a>':'<span>'+escapeJobText(sourceLabel)+'</span>';
     r.innerHTML='<div class="c-check"><input type="checkbox" aria-label="Select '+escapeJobText(j.title+', '+j.company)+'" '+(selectedJobs.has(id)?'checked':'')+' onchange="toggleJobSelection(\''+id+'\',this.checked)"></div>'+
       '<div class="c-role"><div class="title">'+escapeJobText(j.title)+'</div><div class="company">'+escapeJobText(j.company)+(industry==='Not specified'?'':' <span class="industry">· '+escapeJobText(industry.replace(/^Likely: /,''))+'</span>')+'</div><div class="meta">'+(discoveredTimestamp(j)>Date.now()-7*86400000?'<span class="pill good">New</span>':'')+checkBadgesHtml(j)+followUpBadge(j)+'</div></div>'+
-      '<div class="c-score score">'+(j.type==='manual'?'—':score)+(bonus?'<div class="sub">+'+bonus+' near</div>':'')+'</div>'+
+      '<div class="c-score score">'+(addedByHand(j)?'—':score)+(bonus?'<div class="sub">+'+bonus+' near</div>':'')+'</div>'+
       '<div class="c-loc">'+locationHtml(j.location)+(km===null?'':'<div class="sub'+(inRadius?' proximity-near':'')+'">'+km.toLocaleString()+' km away</div>')+'</div>'+
       '<div class="c-post">'+escapeJobText(displayJobDate(j))+'<div class="source-column">'+sourceLink+'<small>'+escapeJobText(discoveryLabel)+'</small></div></div>'+
       '<div class="salary'+(salary?'':' none')+'">'+escapeJobText(salary||'—')+'</div>'+
@@ -1718,8 +1854,8 @@ function persistMatchingYes(ids){
 }
 function matchingQueue(){
  return allProfileJobs()
-  .filter(j=>ownerGeographyAllowed(j)&&!isHidden(j)&&!isApplied(j)&&!matchingYesIds().has(j.id)&&(j.type==='manual'||!failedHardFilter(j,activeHardFilters())))
-  .sort((a,b)=>(b.type==='manual'?1:0)-(a.type==='manual'?1:0)||practicalFit(b)-practicalFit(a)||String(b.datePosted||'').localeCompare(String(a.datePosted||'')));
+  .filter(j=>ownerGeographyAllowed(j)&&!isHidden(j)&&!isApplied(j)&&!matchingYesIds().has(j.id)&&(addedByHand(j)||!failedHardFilter(j,activeHardFilters())))
+  .sort((a,b)=>(addedByHand(b)?1:0)-(addedByHand(a)?1:0)||practicalFit(b)-practicalFit(a)||String(b.datePosted||'').localeCompare(String(a.datePosted||'')));
 }
 function refreshNavigation(){
  const isMatching=document.getElementById('radarView').classList.contains('matching-mode');
@@ -1797,7 +1933,7 @@ function renderMatching(){
   ['Vacancy status',vacancy.label],
  ];
  container.innerHTML='<div class="matching-card-top">'+
-  '<div class="matching-card-kicker"><span class="pill info">'+(j.type==='manual'?'Manually added · Not scored':'Match '+escapeJobText(practicalFit(j))+'/100')+'</span><span>'+escapeJobText(j.foundVia||j.sourceDisplay||j.source||'Source unknown')+'</span></div>'+
+  '<div class="matching-card-kicker"><span class="pill info">'+(addedByHand(j)?'Manually added · Not scored':'Match '+escapeJobText(practicalFit(j))+'/100')+'</span><span>'+escapeJobText(j.foundVia||j.sourceDisplay||j.source||'Source unknown')+'</span></div>'+
   '<h2 class="matching-card-title">'+escapeJobText(j.title)+'</h2><div class="matching-card-company">'+escapeJobText(j.company)+'</div></div>'+
   '<div class="matching-card-body"><dl class="matching-facts">'+facts.map(([label,value])=>'<div class="matching-fact"><dt>'+escapeJobText(label)+'</dt><dd>'+escapeJobText(value)+'</dd></div>').join('')+'</dl>'+
   '<h3>About the role</h3><div class="matching-description">'+summary+'</div>'+
@@ -1878,9 +2014,10 @@ async function enrichJobDetails(j){
 function openDrawer(id){
   const j=allProfileJobs().find(x=>x.id===id);if(!j)return;activeJobId=id;
   dCompany.textContent=j.company;dTitle.textContent=j.title;dRec.textContent=j.rec;dStatus.textContent=isHidden(j)?'Hidden':isApplied(j)?'Applied':j.status;
-  dFit.textContent=j.type==='manual'?'Not scored':practicalFit(j)+'/100';dDomainFit.textContent=j.type==='manual'?'Not scored':(j.domainFit??j.fit)+'/100';dHunter.textContent=j.hunter;dLocation.textContent=j.location;dDate.textContent=formatDate(j.datePosted);dSalary.textContent=j.salary||'Undisclosed';dSource.textContent=jobDiscoveryLabel(j);
+  dFit.textContent=addedByHand(j)?'Not scored':practicalFit(j)+'/100';dDomainFit.textContent=addedByHand(j)?'Not scored':(j.domainFit??j.fit)+'/100';dHunter.textContent=j.hunter;dLocation.textContent=j.location;dDate.textContent=formatDate(j.datePosted);dSalary.textContent=j.salary||'Undisclosed';dSource.textContent=jobDiscoveryLabel(j);
   const postedUrl=safeUrl(j.applyUrl)||safeUrl(j.sourceUrl);dPostedOn.innerHTML=escapeJobText(jobPostingSite(j))+(postedUrl?' · <a href="'+escapeJobText(postedUrl)+'" target="_blank" rel="noopener">open ad ↗</a>':'');
   renderChecks(j);
+  document.getElementById('adTextSection').hidden=!fromLinkedin(j);document.getElementById('adText').value=fromLinkedin(j)?j.description||'':'';document.getElementById('adTextStatus').textContent='';
   const domain=domainFromJob(j);const companyUrl=safeUrl(j.companyUrl)||(j.domain?'https://'+j.domain:'');dDomain.innerHTML=domain==='—'?'—':(companyUrl?'<a href="'+companyUrl+'" target="_blank" rel="noopener">'+domain+' ↗</a>':domain);
   const url=safeUrl(j.applyUrl)||safeUrl(j.sourceUrl);dLink.innerHTML=url?'<a href="'+url+'" target="_blank" rel="noopener">Open job ad ↗</a>':'No direct link';
   dPros.innerHTML=(j.pros||[]).map(x=>'• '+x).join('<br>');dCons.innerHTML=(j.cons||[]).map(x=>'• '+x).join('<br>');

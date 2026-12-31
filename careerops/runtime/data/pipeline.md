@@ -1043,4 +1043,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://www.welcometothejungle.com/en/companies/atawa/jobs/account-manager-h-f-cdi_nice | ATAWA | Account Manager (H/F) CDI | Nice, France | 36000 EUR | posted: 2026-12-30
 
+- [ ] https://jobicy.com/jobs/173757-strategic-account-manager-firefox-enterprise-2 | Mozilla | Strategic Account Manager, Firefox Enterprise | France | posted: 2026-12-31
+- [ ] https://jobicy.com/jobs/173718-customer-success-manager-apps-m-f-d-2 | Kayzen | Customer Success Manager- Apps (m/f/d) | EMEA | posted: 2026-12-31
+- [ ] https://jobicy.com/jobs/173716-regional-sales-director-nordics-sweden-2 | Kong Inc. | Regional Sales Director, Nordics (Sweden) | Sweden | posted: 2026-12-31
+- [ ] https://www.welcometothejungle.com/en/companies/gojob/jobs/key-account-manager-en-logistique-h-f-cdi-le-rheu-35_le-rheu | Gojob | Key Account Manager en Logistique (H/F) - CDI - Le Rheu (35) | Le Rheu, France | posted: 2026-12-30
+- [ ] https://www.welcometothejungle.com/en/companies/ringover-group/jobs/account-executive-smb-france-saas-sales_montrouge | RINGOVER GROUP | Account Executive SMB France - SaaS Sales | Montrouge, France | posted: 2026-12-31
+- [ ] https://www.welcometothejungle.com/en/companies/zeiss-france/jobs/account-manager-dispositifs-medicaux-ophtalmologie-lille-hauts-de-france-et-paris-f-h_paris_ZF_wR2oDDx | ZEISS France | Account Manager - Dispositifs Médicaux / Ophtalmologie (Lille, Hauts-de-France et Paris) F/H | Paris, France | posted: 2026-12-31
+- [ ] https://www.welcometothejungle.com/en/companies/deliveroo/jobs/senior-account-manager_paris_DELIV_ZA7momq | Deliveroo | Senior Account Manager | Paris, France | posted: 2026-12-30
+
 ## Processed

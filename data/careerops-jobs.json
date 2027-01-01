@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T11:24:35.866Z",
+  "generatedAt": "2027-01-01T19:03:08.125Z",
   "source": "career-ops",
-  "count": 973,
+  "count": 974,
   "jobs": [
     {
       "id": "careerops-303bce05fc2f12f05c44",
@@ -41668,11 +41668,11 @@
       "description": "",
       "descriptionStatus": "unavailable",
       "descriptionCheckedAt": "2027-01-01T11:24:35.944Z",
+      "descriptionAttempts": 1,
       "verificationStatus": "unverified",
       "locationEligibility": "Check work location and employment authorization",
       "trustScore": "",
-      "language": "",
-      "descriptionAttempts": 1
+      "language": ""
     },
     {
       "id": "careerops-760260372e6bb4a32d11",
@@ -41712,11 +41712,11 @@
       "description": "",
       "descriptionStatus": "unavailable",
       "descriptionCheckedAt": "2027-01-01T11:24:35.944Z",
+      "descriptionAttempts": 1,
       "verificationStatus": "unverified",
       "locationEligibility": "Check work location and employment authorization",
       "trustScore": "",
-      "language": "",
-      "descriptionAttempts": 1
+      "language": ""
     },
     {
       "id": "careerops-7c63bc0d75adf4159f69",
@@ -41848,11 +41848,55 @@
       "locationEligibility": "Check work location and employment authorization",
       "trustScore": "",
       "language": ""
+    },
+    {
+      "id": "careerops-fe1b492b670cc50dfe1f",
+      "company": "ZymoChem",
+      "title": "Sales Director, European Region",
+      "fit": 45,
+      "domainFit": 60,
+      "hunter": "Medium",
+      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "salary": "Undisclosed",
+      "rating": "—",
+      "status": "Unverified vacancy",
+      "statusTone": "warn",
+      "type": "careerops scanned ae",
+      "rec": "INVESTIGATE",
+      "pros": [
+        "Discovered by Career Ops",
+        "Collector: himalayas-api"
+      ],
+      "cons": [
+        "First-pass score; description-level evaluation follows after review"
+      ],
+      "diff": "Use the job description for controlled CV tailoring before applying.",
+      "cover": "Generate after job-description review.",
+      "source": "career-ops",
+      "sourceDisplay": "himalayas.app · Career Ops",
+      "postingSite": "himalayas.app",
+      "discoveryMethod": "Career Ops himalayas-api",
+      "foundVia": "Career Ops · himalayas.app",
+      "provider": "himalayas-api",
+      "sourceUrl": "https://himalayas.app/companies/zymochem/jobs/sales-director-european-region?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/zymochem/jobs/sales-director-european-region?utm_source=api",
+      "originalPostingUrl": "https://himalayas.app/companies/zymochem/jobs/sales-director-european-region?utm_source=api",
+      "companyUrl": "https://himalayas.app",
+      "datePosted": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
+      "description": "",
+      "descriptionStatus": "unavailable",
+      "descriptionCheckedAt": "2027-01-01T19:03:08.239Z",
+      "verificationStatus": "unverified",
+      "locationEligibility": "Check work location and employment authorization",
+      "trustScore": "",
+      "language": "",
+      "descriptionAttempts": 1
     }
   ],
   "descriptions": {
     "withText": 966,
-    "total": 973,
-    "checkedAt": "2027-01-01T11:24:41.380Z"
+    "total": 974,
+    "checkedAt": "2027-01-01T19:03:10.993Z"
   }
 }

@@ -1060,4 +1060,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://himalayas.app/companies/zymochem/jobs/sales-director-european-region?utm_source=api | ZymoChem | Sales Director, European Region | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands | posted: 2027-01-01
 
+- [ ] https://jobicy.com/jobs/174519-account-executive-german-speaking-2 | Supabase | Account Executive (German-Speaking) | EMEA | posted: 2027-01-02
+- [ ] https://jobicy.com/jobs/174503-account-manager-openran-africa | Parallel Wireless | Account Manager - OpenRAN (Africa) | EMEA | posted: 2027-01-02
+- [ ] https://himalayas.app/companies/infotree-global-solutions/jobs/customer-success-engineer-with-portuguese?utm_source=api | Infotree Global Solutions | Customer Success Engineer with Portuguese | Portugal | posted: 2027-01-01
+- [ ] https://www.welcometothejungle.com/en/companies/bulldozer/jobs/business-strategist-h-f-remote | Bulldozer | Account Executive B2B - Marketing & IA - H/F - Bordeaux | Bordeaux, France | 38000-45000 EUR | posted: 2026-12-28
+- [ ] https://www.welcometothejungle.com/en/companies/stormshield/jobs/regional-account-manager-italy-f-m_milan | Stormshield | Regional Account Manager North Italy F/M | Milan, Italy, Remote | posted: 2027-01-02
+- [ ] https://www.welcometothejungle.com/en/companies/sendinblue/jobs/account-executive-pro-bilingual-english-spanish_paris | Brevo | Account Executive Pro - English & Italian speaker | Paris, France | posted: 2027-01-01
+
 ## Processed
